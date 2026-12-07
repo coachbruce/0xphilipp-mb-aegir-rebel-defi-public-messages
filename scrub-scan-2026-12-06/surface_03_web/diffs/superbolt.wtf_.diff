@@ -1,0 +1,11 @@
+--- baseline_2026-12-02
++++ live_2026-12-06
+@@ -27,7 +27,7 @@
+ <!-- Favicon -->
+ <link rel="icon" type="image/x-icon" href="/assets/favicon-6ffe977736e066c656e203cfff71b040db11ee4b609b25856be4f2a77dfc0ced.png" />
+ <meta name="csrf-param" content="authenticity_token" />
+-<meta name="csrf-token" content="nkrmAUyZknDDWbYSmv9nMTHRwx_YgtAdJXLIX19wLkwTdGl3dQMoqhKke_w8GyLOLvW9d9s9NvEJdoYKn2i0kw" />
++<meta name="csrf-token" content="EfZqZfjeDsmnv5FqRb2qT5I9n6h71EasSBnmrNVGtQybCBmTIxE8jBQC_chNtvPzcITiY8prsXShZtKmowA0Yw" />
+ </head>
+ <body>
+ <div class='landing-container' style='background: url(https://d77-assets.s3.eu-west-2.amazonaws.com/superbolt-bg-16.jpg) no-repeat center center'>

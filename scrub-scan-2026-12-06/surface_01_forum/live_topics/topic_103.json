@@ -1,0 +1,650 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 454,
+        "name": "Lorddonkeykong",
+        "username": "Lorddonkeykong",
+        "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+        "created_at": "2026-12-02T19:34:10.271Z",
+        "cooked": "<p><strong>Proposal: Establishing a Self-Sustaining Revenue and Liquidity Incentive Model</strong></p>\n<p><strong>Network:</strong> Terra 2.0<br>\n<strong>Protocol:</strong> Astroport<br>\n<strong>Status:</strong> Proposed for community discussion</p>\n<h2><a name=\"p-454-h-1-executive-summary-1\" class=\"anchor\" href=\"#p-454-h-1-executive-summary-1\" aria-label=\"Heading link\"></a>1. Executive Summary</h2>\n<p>This proposal introduces a revised allocation model for Astroport\u2019s protocol trading fee revenue on Terra 2.0.</p>\n<p>The objective is to establish a sustainable economic model that simultaneously supports:</p>\n<ul>\n<li>ASTRO token value accrual through buybacks and burns.</li>\n<li>Revenue sharing for yASTRO stakers.</li>\n<li>Long-term protocol development and sustainability.</li>\n<li>Recurring LUNA purchases to support the Terra ecosystem.</li>\n<li>ampLUNA-funded incentives for Astroport liquidity pools.</li>\n<li>Liquidity Alliance voter participation through bribes.</li>\n</ul>\n<p>The central idea is simple: Astroport should use a portion of the revenue it generates to strengthen its own liquidity, increase demand for LUNA, reward its stakeholders and fund its continued development.</p>\n<p>Rather than relying exclusively on external liquidity incentives, Astroport can progressively finance its own growth through trading activity.</p>\n<h2><a name=\"p-454-h-2-proposed-revenue-allocation-and-trading-fee-adjustment-2\" class=\"anchor\" href=\"#p-454-h-2-proposed-revenue-allocation-and-trading-fee-adjustment-2\" aria-label=\"Heading link\"></a>2. Proposed Revenue Allocation and Trading Fee Adjustment</h2>\n<p>We propose dividing 100% of Astroport\u2019s protocol trading fee revenue into three equal allocations.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Allocation</th>\n<th>Revenue share</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ASTRO buybacks, burns and yASTRO rewards</td>\n<td>33.33%</td>\n</tr>\n<tr>\n<td>Astroport Development Fund</td>\n<td>33.33%</td>\n</tr>\n<tr>\n<td>LUNA buybacks for ampLUNA incentives</td>\n<td>33.33%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody>\n</table>\n</div><h3><a name=\"p-454-trading-fee-adjustment-3\" class=\"anchor\" href=\"#p-454-trading-fee-adjustment-3\" aria-label=\"Heading link\"></a>Trading Fee Adjustment</h3>\n<p>To accommodate the new three-way revenue distribution without diluting funding for existing initiatives, we propose proportionally increasing the protocol\u2019s share of trading fees.</p>\n<p>Under the existing standard XYK fee structure, the protocol receives 0.10% of trading volume, while liquidity providers receive 0.20%.</p>\n<p>We propose increasing the protocol fee by 50%, from 0.10% to 0.15%, while maintaining the existing 0.20% LP fee.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Fee component</th>\n<th>Current</th>\n<th>Proposed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>LP fee</td>\n<td>0.20%</td>\n<td>0.20%</td>\n</tr>\n<tr>\n<td>Protocol fee</td>\n<td>0.10%</td>\n<td>0.15%</td>\n</tr>\n<tr>\n<td><strong>Total trading fee</strong></td>\n<td><strong>0.30%</strong></td>\n<td><strong>0.35%</strong></td>\n</tr>\n</tbody>\n</table>\n</div><p>This generates a 50% increase in protocol revenue while preserving the existing LP fee allocation.</p>\n<p>The additional protocol revenue is divided equally between the three proposed initiatives.</p>\n<h3><a name=\"p-454-allocation-a-astro-buybacks-burns-and-yastro-rewards-4\" class=\"anchor\" href=\"#p-454-allocation-a-astro-buybacks-burns-and-yastro-rewards-4\" aria-label=\"Heading link\"></a>Allocation A: ASTRO Buybacks, Burns and yASTRO Rewards</h3>\n<p>33.33% of protocol revenue will be allocated to ASTRO token value accrual and yASTRO staker rewards.</p>\n<p>Proposed internal allocation:</p>\n<ul>\n<li>50% of this allocation for ASTRO buybacks and permanent burns.</li>\n<li>50% for yASTRO staking rewards.</li>\n</ul>\n<p>This creates two direct benefits for ASTRO stakeholders:</p>\n<ol>\n<li>Reduces the circulating ASTRO supply through market purchases and burns.</li>\n<li>Provides yASTRO holders with a recurring share of protocol-generated revenue.</li>\n</ol>\n<h3><a name=\"p-454-allocation-b-astroport-development-fund-5\" class=\"anchor\" href=\"#p-454-allocation-b-astroport-development-fund-5\" aria-label=\"Heading link\"></a>Allocation B: Astroport Development Fund</h3>\n<p>33.33% of protocol revenue will be allocated to the Astroport Development Fund.</p>\n<p>Funding will support:</p>\n<ul>\n<li>Protocol development and improvements.</li>\n<li>Security audits and infrastructure.</li>\n<li>New integrations and ecosystem partnerships.</li>\n<li>Liquidity growth initiatives.</li>\n<li>Long-term maintenance and sustainability.</li>\n</ul>\n<p>This ensures Astroport has a recurring source of funding that is directly connected to its commercial activity.</p>\n<h3><a name=\"p-454-allocation-c-luna-buybacks-and-ampluna-incentives-6\" class=\"anchor\" href=\"#p-454-allocation-c-luna-buybacks-and-ampluna-incentives-6\" aria-label=\"Heading link\"></a>Allocation C: LUNA Buybacks and ampLUNA Incentives</h3>\n<p>33.33% of protocol revenue will be used to purchase LUNA on the open market.</p>\n<p>The purchased LUNA will fund an ampLUNA incentive allocation dedicated to growing Astroport liquidity.</p>\n<p>These incentives will be directed toward eligible Astroport liquidity pools participating in the Liquidity Alliance.</p>\n<p>Rather than distributing incentives indiscriminately, this allocation will be used to support a competitive voter-bribe marketplace.</p>\n<h2><a name=\"p-454-h-3-liquidity-alliance-and-ampluna-bribe-mechanism-7\" class=\"anchor\" href=\"#p-454-h-3-liquidity-alliance-and-ampluna-bribe-mechanism-7\" aria-label=\"Heading link\"></a>3. Liquidity Alliance and ampLUNA Bribe Mechanism</h2>\n<p>A key component of this proposal is connecting Astroport\u2019s protocol revenue directly to the Liquidity Alliance.</p>\n<p>Astroport liquidity pools participating in the Liquidity Alliance will be eligible for ampLUNA incentives.</p>\n<p>The mechanism:</p>\n<ol>\n<li>Astroport generates trading fee revenue.</li>\n<li>One-third of protocol revenue purchases LUNA.</li>\n<li>Purchased LUNA funds the ampLUNA incentive allocation.</li>\n<li>ampLUNA is allocated to bribes for eligible Liquidity Alliance gauges.</li>\n<li>Voters receive incentives for directing their voting power toward participating Astroport pools.</li>\n<li>Pools attracting voting support receive additional liquidity incentives.</li>\n<li>Increased liquidity can improve trading conditions and attract additional trading volume.</li>\n</ol>\n<p>This establishes a recurring incentive market funded by Astroport\u2019s own revenue.</p>\n<p><strong>Important distinction:</strong> LPs continue earning their normal trading fees. ampLUNA bribes are a separate incentive mechanism for voters, and the resulting gauge rewards support the liquidity pools.</p>\n<h2><a name=\"p-454-h-4-economic-flywheel-8\" class=\"anchor\" href=\"#p-454-h-4-economic-flywheel-8\" aria-label=\"Heading link\"></a>4. Economic Flywheel</h2>\n<p>The proposed model creates a self-reinforcing economic cycle.</p>\n<p>text</p>\n<pre><code class=\"lang-auto\">        ASTROPORT TRADING ACTIVITY\n                   |\n                   v\n          PROTOCOL FEE REVENUE\n                   |\n          +--------+--------+\n          |        |        |\n          v        v        v\n        33.33%   33.33%   33.33%\n          |        |        |\n          v        v        v\n        ASTRO   DEVELOPMENT  LUNA\n       BUYBACK     FUND     BUYBACKS\n          |                   |\n     +----+----+              v\n     |         |           ampLUNA\n     v         v              |\n    BURN     yASTRO           v\n             REWARDS     ALLIANCE BRIBES\n                              |\n                              v\n                        VOTER REWARDS\n                              |\n                              v\n                      LIQUIDITY INCENTIVES\n                              |\n                              v\n                      DEEPER ASTROPORT LPs\n                              |\n                              v\n                       MORE TRADING VOLUME\n                              |\n                              +----&gt; REPEAT\n\n</code></pre>\n<p>The intended outcome is a system where protocol usage finances token value accrual, development and future liquidity growth.</p>\n<h2><a name=\"p-454-h-5-illustrative-financial-example-9\" class=\"anchor\" href=\"#p-454-h-5-illustrative-financial-example-9\" aria-label=\"Heading link\"></a>5. Illustrative Financial Example</h2>\n<p>Assuming $1 million in trading volume through a standard XYK pool:</p>\n<p><strong>Current fee structure:</strong></p>\n<ul>\n<li>LP fees: $2,000.</li>\n<li>Protocol fees: $1,000.</li>\n<li>Total fees: $3,000.</li>\n</ul>\n<p><strong>Proposed fee structure:</strong></p>\n<ul>\n<li>LP fees: $2,000.</li>\n<li>Protocol fees: $1,500.</li>\n<li>Total fees: $3,500.</li>\n</ul>\n<p>The proposed $1,500 in protocol revenue would be allocated as follows:</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Recipient</th>\n<th>Amount</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Liquidity providers</td>\n<td>$2,000</td>\n</tr>\n<tr>\n<td>ASTRO buybacks and burns</td>\n<td>$250</td>\n</tr>\n<tr>\n<td>yASTRO rewards</td>\n<td>$250</td>\n</tr>\n<tr>\n<td>Development Fund</td>\n<td>$500</td>\n</tr>\n<tr>\n<td>LUNA purchases for ampLUNA incentives</td>\n<td>$500</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>$3,500</strong></td>\n</tr>\n</tbody>\n</table>\n</div><p>This demonstrates how the revised fee structure maintains the existing LP revenue while increasing protocol revenue and funding three equally weighted initiatives.</p>\n<p>Actual revenue will depend on trading volume, pool fee configurations and realized protocol collections.</p>\n<h2><a name=\"p-454-h-6-expected-benefits-10\" class=\"anchor\" href=\"#p-454-h-6-expected-benefits-10\" aria-label=\"Heading link\"></a>6. Expected Benefits</h2>\n<p>This proposal aims to deliver benefits across the entire Astroport and Terra ecosystem.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Stakeholder</th>\n<th>Expected benefit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ASTRO holders</td>\n<td>Buybacks and permanent burns</td>\n</tr>\n<tr>\n<td>yASTRO holders</td>\n<td>Recurring protocol revenue</td>\n</tr>\n<tr>\n<td>Developers</td>\n<td>Sustainable development funding</td>\n</tr>\n<tr>\n<td>LUNA holders</td>\n<td>Recurring LUNA market purchases</td>\n</tr>\n<tr>\n<td>ampLUNA ecosystem</td>\n<td>Additional incentive utility</td>\n</tr>\n<tr>\n<td>Liquidity providers</td>\n<td>Additional pool incentives</td>\n</tr>\n<tr>\n<td>Liquidity Alliance voters</td>\n<td>ampLUNA bribe rewards</td>\n</tr>\n<tr>\n<td>Traders</td>\n<td>Potentially deeper liquidity and improved execution</td>\n</tr>\n</tbody>\n</table>\n</div><h2><a name=\"p-454-h-7-conclusion-11\" class=\"anchor\" href=\"#p-454-h-7-conclusion-11\" aria-label=\"Heading link\"></a>7. Conclusion</h2>\n<p>Astroport should aim to become a self-sustaining liquidity engine for the Terra ecosystem.</p>\n<p>By allocating one-third of protocol revenue to ASTRO value accrual, one-third to development and one-third to LUNA purchases for ampLUNA incentives, Astroport can align the interests of token holders, developers, liquidity providers and governance participants.</p>\n<p>The proposed fee adjustment from 0.30% to 0.35% on standard XYK pools ensures the additional revenue destination does not dilute the existing funding objectives or reduce the LP fee allocation.</p>\n<p>Most importantly, this model connects real protocol usage to the growth of the ecosystem.</p>\n<p>More trading generates more revenue. More revenue generates more ASTRO buybacks, more development funding and more LUNA-funded liquidity incentives. More competitive liquidity can attract more traders.</p>\n<p><strong>The ultimate vision is an Astroport that finances its own growth, supports LUNA demand and creates a sustainable economic relationship between ASTRO, ampLUNA and the Liquidity Alliance.</strong></p>\n<hr>\n<h2><a name=\"p-454-proposed-governance-decision-12\" class=\"anchor\" href=\"#p-454-proposed-governance-decision-12\" aria-label=\"Heading link\"></a>Proposed Governance Decision</h2>\n<p>Approve the following changes to Astroport Terra 2.0:</p>\n<ol>\n<li>Increase the standard XYK protocol trading fee from 0.10% to 0.15%, keeping the LP fee at 0.20%.</li>\n<li>Allocate 33.33% of protocol revenue to ASTRO buybacks, permanent burns and yASTRO rewards.</li>\n<li>Allocate 33.33% to the Astroport Development Fund.</li>\n<li>Allocate 33.33% to LUNA buybacks, with purchased LUNA funding ampLUNA incentives and Liquidity Alliance voter bribes.</li>\n</ol>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 1,
+        "updated_at": "2026-12-02T19:34:10.271Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 16.8,
+        "yours": false,
+        "topic_id": 103,
+        "topic_slug": "astroport-revenue-allocation-liquidity-growth-proposal",
+        "display_username": "Lorddonkeykong",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 94,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/astroport-revenue-allocation-liquidity-growth-proposal/103/1",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      }
+    ],
+    "stream": [
+      454
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      4
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Dynamic Minimum Validator Commission to Improve LUNA Decentralization and Nakamoto Coefficient",
+      "id": 33,
+      "title": "Dynamic Minimum Validator Commission to Improve LUNA Decentralization and Nakamoto Coefficient",
+      "slug": "dynamic-minimum-validator-commission-to-improve-luna-decentralization-and-nakamoto-coefficient",
+      "posts_count": 10,
+      "reply_count": 6,
+      "highest_post_number": 10,
+      "image_url": null,
+      "created_at": "2026-05-18T13:05:03.281Z",
+      "last_posted_at": "2026-09-25T00:10:54.452Z",
+      "bumped": true,
+      "bumped_at": "2026-09-25T00:10:54.452Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Dynamic Minimum Validator Commission to Improve LUNA Decentralization and Nakamoto Coefficient\n\nSummary\nThis discussion proposes that the Terra / LUNA community explore a Dynamic Minimum Validator Commission mechanism fo&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 2,
+          "name": "software-upgrade",
+          "slug": "software-upgrade"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 318,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 65,
+            "username": "OG_MAx",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/o/bb73d2/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 64,
+            "username": "libertalia",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/l/e19b73/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 61,
+            "username": "HighStakes",
+            "name": "Thomas",
+            "avatar_template": "/user_avatar/forum.phoenix.money/highstakes/{size}/46_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 74,
+            "username": "QuietWillow11",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/q/258eb7/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7,
+            "username": "rose",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "PFC_Validator. GraveDigger First: Accountability Before Calls for Foundation Leadership Removal",
+      "id": 78,
+      "title": "PFC_Validator. GraveDigger First: Accountability Before Calls for Foundation Leadership Removal",
+      "slug": "pfc-validator-gravedigger-first-accountability-before-calls-for-foundation-leadership-removal",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2026-11-17T22:31:31.855Z",
+      "last_posted_at": "2026-11-18T12:34:56.780Z",
+      "bumped": true,
+      "bumped_at": "2026-11-18T12:34:56.780Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Governance Proposal: Prioritize GraveDigger LST Remediation Before Pursuing Foundation Leadership Removal\nTo the Terra Community and Governance Participants, \nBefore pursuing the removal of a Foundation Director, I belie&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 130,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Establishing Independent Alliance Liquidity Infrastructure",
+      "id": 111,
+      "title": "Establishing Independent Alliance Liquidity Infrastructure",
+      "slug": "establishing-independent-alliance-liquidity-infrastructure",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2026-12-05T18:39:18.433Z",
+      "last_posted_at": "2026-12-05T23:02:40.929Z",
+      "bumped": true,
+      "bumped_at": "2026-12-05T23:02:40.929Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Summary \nThis proposal seeks to strengthen Terra\u2019s liquidity infrastructure by whitelisting two new liquidity pool tokens on Dungeon DEX through Terra\u2019s native Alliance module. \nThe objective is to establish an alternati&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 78,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 62,
+            "username": "PhoenixPinion",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/phoenixpinion/{size}/49_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 127,
+            "username": "Pedro_Palotes",
+            "name": "Pedro Palotes",
+            "avatar_template": "/user_avatar/forum.phoenix.money/pedro_palotes/{size}/161_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Temporary Suspension of Phoenix Directive Alliance Rewards",
+      "id": 62,
+      "title": "Temporary Suspension of Phoenix Directive Alliance Rewards",
+      "slug": "temporary-suspension-of-phoenix-directive-alliance-rewards",
+      "posts_count": 13,
+      "reply_count": 11,
+      "highest_post_number": 15,
+      "image_url": null,
+      "created_at": "2026-10-30T14:50:19.112Z",
+      "last_posted_at": "2026-12-05T18:37:28.020Z",
+      "bumped": true,
+      "bumped_at": "2026-12-05T18:37:28.020Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Temporary Suspension of Phoenix Directive Alliance Rewards \nI would like to propose temporarily suspending the Alliance inflation rewards currently allocated to the Phoenix Directive treasury. \nBackground \nThe Phoenix Di&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 12,
+      "views": 303,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 79,
+            "username": "Vegas",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "The Phoenix Directive",
+      "id": 45,
+      "title": "The Phoenix Directive",
+      "slug": "the-phoenix-directive",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_1024x715.png",
+      "created_at": "2026-10-04T12:41:25.283Z",
+      "last_posted_at": "2026-10-04T12:41:25.323Z",
+      "bumped": true,
+      "bumped_at": "2026-10-04T12:41:25.323Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": true,
+      "unpinned": null,
+      "excerpt": "2026-10-04: This proposal is a backup of the originally posted The Phoenix Directive Proposal on Commonwealth, which at the time of writing is offline: https://common.xyz/terra/discussion/23826-the-phoenix-directive, an&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 137,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "Astroport: Revenue Allocation &amp; Liquidity Growth Proposal",
+  "id": 103,
+  "title": "Astroport: Revenue Allocation & Liquidity Growth Proposal",
+  "posts_count": 1,
+  "created_at": "2026-12-02T19:34:10.240Z",
+  "views": 31,
+  "reply_count": 0,
+  "like_count": 1,
+  "last_posted_at": "2026-12-02T19:34:10.271Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "astroport-revenue-allocation-liquidity-growth-proposal",
+  "category_id": 4,
+  "word_count": 1152,
+  "deleted_at": null,
+  "user_id": 94,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_103",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 1,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 5,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 94,
+        "username": "Lorddonkeykong",
+        "name": "Lorddonkeykong",
+        "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 94,
+      "username": "Lorddonkeykong",
+      "name": "Lorddonkeykong",
+      "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png"
+    },
+    "last_poster": {
+      "id": 94,
+      "username": "Lorddonkeykong",
+      "name": "Lorddonkeykong",
+      "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png"
+    }
+  },
+  "bookmarks": [],
+  "_all_posts_hydrated": [
+    {
+      "id": 454,
+      "name": "Lorddonkeykong",
+      "username": "Lorddonkeykong",
+      "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+      "created_at": "2026-12-02T19:34:10.271Z",
+      "cooked": "<p><strong>Proposal: Establishing a Self-Sustaining Revenue and Liquidity Incentive Model</strong></p>\n<p><strong>Network:</strong> Terra 2.0<br>\n<strong>Protocol:</strong> Astroport<br>\n<strong>Status:</strong> Proposed for community discussion</p>\n<h2><a name=\"p-454-h-1-executive-summary-1\" class=\"anchor\" href=\"#p-454-h-1-executive-summary-1\" aria-label=\"Heading link\"></a>1. Executive Summary</h2>\n<p>This proposal introduces a revised allocation model for Astroport\u2019s protocol trading fee revenue on Terra 2.0.</p>\n<p>The objective is to establish a sustainable economic model that simultaneously supports:</p>\n<ul>\n<li>ASTRO token value accrual through buybacks and burns.</li>\n<li>Revenue sharing for yASTRO stakers.</li>\n<li>Long-term protocol development and sustainability.</li>\n<li>Recurring LUNA purchases to support the Terra ecosystem.</li>\n<li>ampLUNA-funded incentives for Astroport liquidity pools.</li>\n<li>Liquidity Alliance voter participation through bribes.</li>\n</ul>\n<p>The central idea is simple: Astroport should use a portion of the revenue it generates to strengthen its own liquidity, increase demand for LUNA, reward its stakeholders and fund its continued development.</p>\n<p>Rather than relying exclusively on external liquidity incentives, Astroport can progressively finance its own growth through trading activity.</p>\n<h2><a name=\"p-454-h-2-proposed-revenue-allocation-and-trading-fee-adjustment-2\" class=\"anchor\" href=\"#p-454-h-2-proposed-revenue-allocation-and-trading-fee-adjustment-2\" aria-label=\"Heading link\"></a>2. Proposed Revenue Allocation and Trading Fee Adjustment</h2>\n<p>We propose dividing 100% of Astroport\u2019s protocol trading fee revenue into three equal allocations.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Allocation</th>\n<th>Revenue share</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ASTRO buybacks, burns and yASTRO rewards</td>\n<td>33.33%</td>\n</tr>\n<tr>\n<td>Astroport Development Fund</td>\n<td>33.33%</td>\n</tr>\n<tr>\n<td>LUNA buybacks for ampLUNA incentives</td>\n<td>33.33%</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>100%</strong></td>\n</tr>\n</tbody>\n</table>\n</div><h3><a name=\"p-454-trading-fee-adjustment-3\" class=\"anchor\" href=\"#p-454-trading-fee-adjustment-3\" aria-label=\"Heading link\"></a>Trading Fee Adjustment</h3>\n<p>To accommodate the new three-way revenue distribution without diluting funding for existing initiatives, we propose proportionally increasing the protocol\u2019s share of trading fees.</p>\n<p>Under the existing standard XYK fee structure, the protocol receives 0.10% of trading volume, while liquidity providers receive 0.20%.</p>\n<p>We propose increasing the protocol fee by 50%, from 0.10% to 0.15%, while maintaining the existing 0.20% LP fee.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Fee component</th>\n<th>Current</th>\n<th>Proposed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>LP fee</td>\n<td>0.20%</td>\n<td>0.20%</td>\n</tr>\n<tr>\n<td>Protocol fee</td>\n<td>0.10%</td>\n<td>0.15%</td>\n</tr>\n<tr>\n<td><strong>Total trading fee</strong></td>\n<td><strong>0.30%</strong></td>\n<td><strong>0.35%</strong></td>\n</tr>\n</tbody>\n</table>\n</div><p>This generates a 50% increase in protocol revenue while preserving the existing LP fee allocation.</p>\n<p>The additional protocol revenue is divided equally between the three proposed initiatives.</p>\n<h3><a name=\"p-454-allocation-a-astro-buybacks-burns-and-yastro-rewards-4\" class=\"anchor\" href=\"#p-454-allocation-a-astro-buybacks-burns-and-yastro-rewards-4\" aria-label=\"Heading link\"></a>Allocation A: ASTRO Buybacks, Burns and yASTRO Rewards</h3>\n<p>33.33% of protocol revenue will be allocated to ASTRO token value accrual and yASTRO staker rewards.</p>\n<p>Proposed internal allocation:</p>\n<ul>\n<li>50% of this allocation for ASTRO buybacks and permanent burns.</li>\n<li>50% for yASTRO staking rewards.</li>\n</ul>\n<p>This creates two direct benefits for ASTRO stakeholders:</p>\n<ol>\n<li>Reduces the circulating ASTRO supply through market purchases and burns.</li>\n<li>Provides yASTRO holders with a recurring share of protocol-generated revenue.</li>\n</ol>\n<h3><a name=\"p-454-allocation-b-astroport-development-fund-5\" class=\"anchor\" href=\"#p-454-allocation-b-astroport-development-fund-5\" aria-label=\"Heading link\"></a>Allocation B: Astroport Development Fund</h3>\n<p>33.33% of protocol revenue will be allocated to the Astroport Development Fund.</p>\n<p>Funding will support:</p>\n<ul>\n<li>Protocol development and improvements.</li>\n<li>Security audits and infrastructure.</li>\n<li>New integrations and ecosystem partnerships.</li>\n<li>Liquidity growth initiatives.</li>\n<li>Long-term maintenance and sustainability.</li>\n</ul>\n<p>This ensures Astroport has a recurring source of funding that is directly connected to its commercial activity.</p>\n<h3><a name=\"p-454-allocation-c-luna-buybacks-and-ampluna-incentives-6\" class=\"anchor\" href=\"#p-454-allocation-c-luna-buybacks-and-ampluna-incentives-6\" aria-label=\"Heading link\"></a>Allocation C: LUNA Buybacks and ampLUNA Incentives</h3>\n<p>33.33% of protocol revenue will be used to purchase LUNA on the open market.</p>\n<p>The purchased LUNA will fund an ampLUNA incentive allocation dedicated to growing Astroport liquidity.</p>\n<p>These incentives will be directed toward eligible Astroport liquidity pools participating in the Liquidity Alliance.</p>\n<p>Rather than distributing incentives indiscriminately, this allocation will be used to support a competitive voter-bribe marketplace.</p>\n<h2><a name=\"p-454-h-3-liquidity-alliance-and-ampluna-bribe-mechanism-7\" class=\"anchor\" href=\"#p-454-h-3-liquidity-alliance-and-ampluna-bribe-mechanism-7\" aria-label=\"Heading link\"></a>3. Liquidity Alliance and ampLUNA Bribe Mechanism</h2>\n<p>A key component of this proposal is connecting Astroport\u2019s protocol revenue directly to the Liquidity Alliance.</p>\n<p>Astroport liquidity pools participating in the Liquidity Alliance will be eligible for ampLUNA incentives.</p>\n<p>The mechanism:</p>\n<ol>\n<li>Astroport generates trading fee revenue.</li>\n<li>One-third of protocol revenue purchases LUNA.</li>\n<li>Purchased LUNA funds the ampLUNA incentive allocation.</li>\n<li>ampLUNA is allocated to bribes for eligible Liquidity Alliance gauges.</li>\n<li>Voters receive incentives for directing their voting power toward participating Astroport pools.</li>\n<li>Pools attracting voting support receive additional liquidity incentives.</li>\n<li>Increased liquidity can improve trading conditions and attract additional trading volume.</li>\n</ol>\n<p>This establishes a recurring incentive market funded by Astroport\u2019s own revenue.</p>\n<p><strong>Important distinction:</strong> LPs continue earning their normal trading fees. ampLUNA bribes are a separate incentive mechanism for voters, and the resulting gauge rewards support the liquidity pools.</p>\n<h2><a name=\"p-454-h-4-economic-flywheel-8\" class=\"anchor\" href=\"#p-454-h-4-economic-flywheel-8\" aria-label=\"Heading link\"></a>4. Economic Flywheel</h2>\n<p>The proposed model creates a self-reinforcing economic cycle.</p>\n<p>text</p>\n<pre><code class=\"lang-auto\">        ASTROPORT TRADING ACTIVITY\n                   |\n                   v\n          PROTOCOL FEE REVENUE\n                   |\n          +--------+--------+\n          |        |        |\n          v        v        v\n        33.33%   33.33%   33.33%\n          |        |        |\n          v        v        v\n        ASTRO   DEVELOPMENT  LUNA\n       BUYBACK     FUND     BUYBACKS\n          |                   |\n     +----+----+              v\n     |         |           ampLUNA\n     v         v              |\n    BURN     yASTRO           v\n             REWARDS     ALLIANCE BRIBES\n                              |\n                              v\n                        VOTER REWARDS\n                              |\n                              v\n                      LIQUIDITY INCENTIVES\n                              |\n                              v\n                      DEEPER ASTROPORT LPs\n                              |\n                              v\n                       MORE TRADING VOLUME\n                              |\n                              +----&gt; REPEAT\n\n</code></pre>\n<p>The intended outcome is a system where protocol usage finances token value accrual, development and future liquidity growth.</p>\n<h2><a name=\"p-454-h-5-illustrative-financial-example-9\" class=\"anchor\" href=\"#p-454-h-5-illustrative-financial-example-9\" aria-label=\"Heading link\"></a>5. Illustrative Financial Example</h2>\n<p>Assuming $1 million in trading volume through a standard XYK pool:</p>\n<p><strong>Current fee structure:</strong></p>\n<ul>\n<li>LP fees: $2,000.</li>\n<li>Protocol fees: $1,000.</li>\n<li>Total fees: $3,000.</li>\n</ul>\n<p><strong>Proposed fee structure:</strong></p>\n<ul>\n<li>LP fees: $2,000.</li>\n<li>Protocol fees: $1,500.</li>\n<li>Total fees: $3,500.</li>\n</ul>\n<p>The proposed $1,500 in protocol revenue would be allocated as follows:</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Recipient</th>\n<th>Amount</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Liquidity providers</td>\n<td>$2,000</td>\n</tr>\n<tr>\n<td>ASTRO buybacks and burns</td>\n<td>$250</td>\n</tr>\n<tr>\n<td>yASTRO rewards</td>\n<td>$250</td>\n</tr>\n<tr>\n<td>Development Fund</td>\n<td>$500</td>\n</tr>\n<tr>\n<td>LUNA purchases for ampLUNA incentives</td>\n<td>$500</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>$3,500</strong></td>\n</tr>\n</tbody>\n</table>\n</div><p>This demonstrates how the revised fee structure maintains the existing LP revenue while increasing protocol revenue and funding three equally weighted initiatives.</p>\n<p>Actual revenue will depend on trading volume, pool fee configurations and realized protocol collections.</p>\n<h2><a name=\"p-454-h-6-expected-benefits-10\" class=\"anchor\" href=\"#p-454-h-6-expected-benefits-10\" aria-label=\"Heading link\"></a>6. Expected Benefits</h2>\n<p>This proposal aims to deliver benefits across the entire Astroport and Terra ecosystem.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Stakeholder</th>\n<th>Expected benefit</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ASTRO holders</td>\n<td>Buybacks and permanent burns</td>\n</tr>\n<tr>\n<td>yASTRO holders</td>\n<td>Recurring protocol revenue</td>\n</tr>\n<tr>\n<td>Developers</td>\n<td>Sustainable development funding</td>\n</tr>\n<tr>\n<td>LUNA holders</td>\n<td>Recurring LUNA market purchases</td>\n</tr>\n<tr>\n<td>ampLUNA ecosystem</td>\n<td>Additional incentive utility</td>\n</tr>\n<tr>\n<td>Liquidity providers</td>\n<td>Additional pool incentives</td>\n</tr>\n<tr>\n<td>Liquidity Alliance voters</td>\n<td>ampLUNA bribe rewards</td>\n</tr>\n<tr>\n<td>Traders</td>\n<td>Potentially deeper liquidity and improved execution</td>\n</tr>\n</tbody>\n</table>\n</div><h2><a name=\"p-454-h-7-conclusion-11\" class=\"anchor\" href=\"#p-454-h-7-conclusion-11\" aria-label=\"Heading link\"></a>7. Conclusion</h2>\n<p>Astroport should aim to become a self-sustaining liquidity engine for the Terra ecosystem.</p>\n<p>By allocating one-third of protocol revenue to ASTRO value accrual, one-third to development and one-third to LUNA purchases for ampLUNA incentives, Astroport can align the interests of token holders, developers, liquidity providers and governance participants.</p>\n<p>The proposed fee adjustment from 0.30% to 0.35% on standard XYK pools ensures the additional revenue destination does not dilute the existing funding objectives or reduce the LP fee allocation.</p>\n<p>Most importantly, this model connects real protocol usage to the growth of the ecosystem.</p>\n<p>More trading generates more revenue. More revenue generates more ASTRO buybacks, more development funding and more LUNA-funded liquidity incentives. More competitive liquidity can attract more traders.</p>\n<p><strong>The ultimate vision is an Astroport that finances its own growth, supports LUNA demand and creates a sustainable economic relationship between ASTRO, ampLUNA and the Liquidity Alliance.</strong></p>\n<hr>\n<h2><a name=\"p-454-proposed-governance-decision-12\" class=\"anchor\" href=\"#p-454-proposed-governance-decision-12\" aria-label=\"Heading link\"></a>Proposed Governance Decision</h2>\n<p>Approve the following changes to Astroport Terra 2.0:</p>\n<ol>\n<li>Increase the standard XYK protocol trading fee from 0.10% to 0.15%, keeping the LP fee at 0.20%.</li>\n<li>Allocate 33.33% of protocol revenue to ASTRO buybacks, permanent burns and yASTRO rewards.</li>\n<li>Allocate 33.33% to the Astroport Development Fund.</li>\n<li>Allocate 33.33% to LUNA buybacks, with purchased LUNA funding ampLUNA incentives and Liquidity Alliance voter bribes.</li>\n</ol>",
+      "post_number": 1,
+      "post_type": 1,
+      "posts_count": 1,
+      "updated_at": "2026-12-02T19:34:10.271Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 0,
+      "reads": 12,
+      "readers_count": 11,
+      "score": 16.8,
+      "yours": false,
+      "topic_id": 103,
+      "topic_slug": "astroport-revenue-allocation-liquidity-growth-proposal",
+      "display_username": "Lorddonkeykong",
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 1,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": "",
+      "bookmarked": false,
+      "actions_summary": [
+        {
+          "id": 2,
+          "count": 1
+        }
+      ],
+      "moderator": false,
+      "admin": false,
+      "staff": false,
+      "user_id": 94,
+      "hidden": false,
+      "trust_level": 2,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/astroport-revenue-allocation-liquidity-growth-proposal/103/1",
+      "reactions": [
+        {
+          "id": "heart",
+          "type": "emoji",
+          "count": 1
+        }
+      ],
+      "current_user_reaction": null,
+      "reaction_users_count": 1,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null,
+      "can_vote": false
+    }
+  ]
+}

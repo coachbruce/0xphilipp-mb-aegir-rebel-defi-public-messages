@@ -1,0 +1,3770 @@
+{
+  "captured_utc": "2026-12-07T16:01:15.445Z",
+  "source": "discord_terra_validators",
+  "guild": {
+    "id": "976127574252060703",
+    "name": "Terra Validators"
+  },
+  "actor": {
+    "key": "0xPhilipp",
+    "user_id": "690642399222825031",
+    "username": "0xphilipp",
+    "global_name": "0xPhilipp"
+  },
+  "total_reported": "215 Results",
+  "captured_count": 215,
+  "channels_seen": [
+    "issues",
+    "validator-architecture",
+    "🌉│relayers",
+    "👋🏼│newcomers",
+    "💬│general-chat",
+    "🔵│node-operators",
+    "🗯│governance-discussion",
+    "🚀│mainnet-bot"
+  ],
+  "messages": [
+    {
+      "id": "1579471140743680022",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-12-07T12:14:25.108Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "No they certainly apply, and a lot of the stuff on your slander page is just made up. It’s not evidence based at all.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1579471140743680022",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1579469944993620152",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-12-07T12:09:40.019Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "It was disclosed to PF.\n\nThanks for the ai hallucination and fabrications. If there is an issue, the supervisor can review it with the full context available.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1579469944993620152",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1578621021014200432",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-12-05T03:56:20.770Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "TLA is an Eris Protocol product, no authorisation required for managing it. The fee has been announced here with reasons given, but is not active.\n\nhttps://medium.com/@eris_protocol/eris-protocol-tla-ownership-transfer-470479a94ec7\n\nI have not been voted out of Phoenix Foundation “through the applicable lawful procedures” (quote from the removal proposal)",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1578621021014200432",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1578618333098414091",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-12-05T03:45:39.921Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1578618303964909570",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1578618333098414091",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1578618303964909570",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-12-05T03:45:32.975Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "For the benefit of <@&976153708175958056> @everyone, I would like to clarify several important points regarding Proposal 4863.\n\n**Asset ownership**\n\n- Assets deposited into TLA are user assets.\n- Assets held in the PF Treasury are Phoenix Foundation assets.\n- Chain-owned liquidity is deposited directly into Astroport, not TLA.\n\nDescribing the assets held within these contracts as chain-owned assets is therefore misleading.\n\n**Contract administration and security**\n\nThe administrative authority over both TLA and the PF Treasury contracts has historically been held by ERIS Protocol, which has also been responsible for maintaining them.\n\nThe recent transfer to a multisig was intended to improve security by moving away from single-key control. This also follows the agreement reached with SmartStake.\n\nNeither the ownership of nor the entitlement to any of the underlying assets has changed.\n\n**Current security concerns**\n\nPFC has used code upload permissions granted for bLUNA maintenance to upload and test additional contracts that appear capable of taking control of the PF Stewardship multisig via Terra governance vote.\n\nThese developments, alongside the ongoing disagreements within the Foundation's board, raise serious security concerns regarding the proposed transfer of administrative authority to the PF Stewardship multisig.\n\nAny disputes concerning Foundation assets must be resolved through the Foundation’s established governance procedures or referred to its Supervisor, respecting due process rather than bypassing it through Terra governance.\n\nTo facilitate the necessary legal review, the Foundation’s board still needs to approve the legal retainer currently up for voting.\n\nhttps://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A309",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1578618303964909570",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575885534063235235",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-27T14:46:29.858Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Why do you still lie in here?\n\nVirtual stake cannot vote and proposals are snapshot based.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1575850253414830151",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575885534063235235",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575825467544440894",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-27T10:47:48.884Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Proposal sizes just follow similar suggestions from the last time it was raised. LUNA price has dropped considerable since then.\n\nhttps://github.com/phoenix-directive/docs/blob/main/common_backup/2025-05-26_1269612_increase-minimum-deposit-amount-for-terra-governance-to-5000-luna.md\n\n100$ is not an amount that can be taken seriously. If a good proposal is written in the forum, there will always be someone who will champion and fund it. My opinion is 1000$ minimum for a governance proposal should be required, with some leeway in both directions. So 1000-2000$. \n\nIf anyone disagrees, just put up a second proposal with your values.",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1575825467347304499/image.png?ex=6b17e054&is=6b168ed4&hm=2265210c799fa30c67afeb43672264174e1aabaced41697765fb0672c050d4ef&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575825467544440894",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575618521767874642",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-26T21:05:29.166Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Both SmartStake and GP are still above the 4% threshold, and both will fall below it with the upcoming redelegation of ampLUNA stake.\n\nWhat I find remarkable is that instead of acknowledging that this stunt by PFC has already cost Terra around $200k in liquidity, we're immediately looking for the next point of contention.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1575614214901469268",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575618521767874642",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575582551731347519",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-26T18:42:33.241Z",
+      "edited_timestamp": "2026-11-26T18:42:39.975Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": ".\n**Onboarding a fifth PF director**\n\nThe board has already expressed support for onboarding a fifth director. The community can and should initiate this process through the forum.\n\nIdeally, interested candidates should create their own application threads, while a validator coordinates the process, structure and deadlines in a separate forum post. We are also happy to coordinate this if necessary.\n\nIt's time to return to constructive governance and focus on moving Terra forward.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575582551731347519",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575582540432146705",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-26T18:42:30.547Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "**TLA – Agreement and Next Steps**\n\nERIS has reached an agreement with SmartStake on restoring TLA delegation and management authority to the Phoenix Foundation (PF).\n\nThere were three primary reasons why ERIS withdrew this authority:\n\n1. Keeping deprecated assets listed despite deposits no longer being possible.\n2. Delegations not adhering to the delegation program guidelines, including delegations to inactive validators and allocations exceeding permitted limits.\n3. Politically motivated decisions regarding the listing and delisting of assets.\n\nAs part of the agreement, SmartStake's TLA delegations will be removed, bringing the delegation program back in line with its guidelines.\n\nThe third point still requires a sustainable solution. Several community members have made constructive suggestions for improving the governance structure, which I will summarize and bring forward for discussion on the forum.\n\nIn the best interest of the chain, ERIS has agreed to restore management authority to PF and prepare the transition of admin rights to a community multisig selected by ERIS, with ERIS retaining veto rights.\n\nTransaction: https://chainsco.pe/terra2/tx/3CD1342F3E31ECDE94BFF816CECB3A7439B84EF3FAA54139ED045A49E8C61745\n\nIn the long term, ERIS believes that delegation management authority should be independent of both validators and PF to minimize conflicts of interest. We will be working on a plan for this transition alongside the community.\n\nWe understand that not every validator may agree with this compromise. However, we believe it strikes a reasonable balance between addressing our concerns, restoring normal operations and resolving the dispute instead of escalating it further.\n\nWe still hope that our supervisor will be given the opportunity to independently review the internal structure and make recommendations for the future.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575582540432146705",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575252847753306166",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T20:52:25.687Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Good luck",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575252847753306166",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575252812290330807",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T20:52:17.232Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "of course, my bad that he just wings ai slop expedited gov proposals.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575252812290330807",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575252708686827574",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T20:51:52.531Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "PF deployed liquidity in accordance with its mandate. I did not direct any treasury funds. Your allegations of illegal self-dealing are baseless.\n\nTLA is owned by ERIS. Repeating false claims doesn't change ownership, and presenting your narrative as on-chain evidence doesn't make it factual.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575252708686827574",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575249762029150218",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T20:40:09.993Z",
+      "edited_timestamp": "2026-11-25T20:41:00.014Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Pretty dangerous, when ai slop proposals are being uploaded as expedited proposals, when the creator does not even understand the mechanism behind it. 😬 \n\n- \"disable its scheduled increases\" -> makes no sense there is no increase.\n- \"doesnt change anything of the existing delegations\" -> also wrong understanding of the alliance module.\n\nERIS's vote on 4858 is Abstain, as this is a legitimate control mechanism of TLA to shut it down. I'm only considering voting NWV because you're putting user assets at risk.\n\n- Misuse of expedited proposals.\n- Disregard for established governance procedures.\n- Putting user assets at risk due to no analysis of governance and chain impact.\n- Unstaking approximately 25% of all LUNA delegations. Has your AI properly assessed the resulting chain takeover risk? Estimates of $2–3M have been mentioned, potentially even less with this change, with a single Korean entity reportedly holding over 40M LUNA. But apparently, according to you, no existing delegations are affected. 😅\n- De facto defunding of PF without explicitly proposing it. Removing its funding would require the Board and Supervisor to assess the dissolution process.\n\nI hope you and the Yes voters are prepared to take responsibility for covering any resulting bad debt if Creda is forced into a disorderly shutdown due to the immediate withdrawal of liquidity. Users should not be left paying for the consequences of your proposal.\n\nAnyone who has been part of this ecosystem for longer than the recent smear campaigns knows the difference between actually building and operating protocols and simply winging governance with AI-generated slop.\n\nYou're pushing proposals without properly assessing or understanding their consequences, while actual users are left carrying the risk. This is how you drive away the last few hundred users Terra has left.",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1575249761425162310/image.png?ex=6b17c269&is=6b1670e9&hm=c227680924965467a5d1336c76b4ca4f394e7d77edc040f2841bb40427dfe212&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1575244992161521826",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575249762029150218",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575066390597992530",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T08:31:30.837Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Lol, TLA is still an Eris product, and management is done by the Eris team. Currently some members have suggested a hostile takeover of it, and expropriate it. Eris has full authorization to manage it as we see fit.\n\nIf you don’t like it being managed by Eris, you should stop the alliance weight to it, which is the valid control mechanism, and as long as an orderly shutdown is planned to allow liquidity to leave and allow an orderly shutdown the creda money market due to no liquidity, Eris will be voting abstain on such a prop.\n\nIt is just about following due process and using the control mechanisms that terra governance has.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575066390597992530",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575034618384621672",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:25:15.751Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "TLA is an Eris owned product. I ask you again to refer to the legal documents stating otherwise where ip and ownership was acquired if you make these statements.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575034618384621672",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575034437568176229",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:24:32.641Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "There is no A or B makes a decision, it is just either PF or PF doesn’t make a decision.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575034437568176229",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575034103558963293",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:23:13.007Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "It is a multi sig to execute PF board decisions. What dao? These are legally liable directors.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575034103558963293",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575033752340660225",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:21:49.270Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "There is no ‚dao‘. The roles were granted to PF and now they were revoked after mismanagement and notice for fixing the issues.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575033752340660225",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575032945578614816",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:18:36.923Z",
+      "edited_timestamp": "2026-11-25T06:18:52.120Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You are right, because one was an authorized action and one tries to remove a director from a foundation entity not following due and legal process",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575032945578614816",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575032307314589791",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:16:04.749Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Sure so you might not understand the implications of the removal proposal. Just let the legal supervisor review it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1575032006931386379",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575032307314589791",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575031616307200081",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:13:20.000Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Where has the handover happened? Where are the legal documents for ownership transfer?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575031616307200081",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575031099686522973",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:11:16.828Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You say it is unauthorized, which is not true, as you can see the chain authorized and approved the transaction. Otherwise refer me to the legal documents if you believe it is unauthorized.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575031099686522973",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575030792990625845",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:10:03.706Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You are continuing to make unbased statements",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575030792990625845",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575030357256831048",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T06:08:19.819Z",
+      "edited_timestamp": "2026-11-25T06:08:53.617Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Can you refer the signed contract where ip was transferred?\n\nWhere is your basis that this was an unauthorized change? Clearly the chain has approved it. Please refer me to legal documents on that. Also which dao is involved? \n\nSo when a delegation program is lead by two people of the dispute and 75% of yes votes comes from validators receiving delegations from this mechanism, you see no issues of CoI? Especially when receiving validators like Bigb dont want to make a statement if they were contacted by that side of the argument.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1575027168793329736",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575030357256831048",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575003044519878679",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:19:47.955Z",
+      "edited_timestamp": "2026-11-25T04:24:46.075Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "The direction you guys want is clear. Disable and shut down all defi on terra.That can be a valid Terra decision, but it is pretty incompatible with PFs mandate and also with Eris protocols products and should be done transparently and with intent instead of governance misuse and also with a proper timeline to allow an orderly shutdown.\n\nTherefore if you want to follow that path, you would need to put up proposals to stop the alliances and use the control structure given to terra governance.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575003044519878679",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575001585119928401",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:14:00.007Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "So when you just don’t understand the mechanism you deflect to something else?\n\nTLA needs to be managed properly as there are user funds in the protocol and leaving in unsafe assets can lead to users loosing funds. Literally fighting for terra to survive and not be exploited due to negligence, but spin it however you like it.\n\nIf you don’t hold assets on Terra or provide liquidity, many of these issues probably don’t matter to you, like loosing all astroport liquidity.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575001585119928401",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574999268534788240",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:04:47.690Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "??? TLA isn’t directing Luna.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574999268534788240",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574999011381870724",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:03:46.380Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "None there is no Luna being staked by TLA.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574999011381870724",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574998897892524053",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:03:19.322Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Terra funds incentives for TLA and therefor can stop these incentives.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574998897892524053",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574998748197691575",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:02:43.632Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "That’s the thing, Eris has maintained and covered operation costs over the last 2 years.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574998634829713509",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574998748197691575",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574998511383093259",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T04:01:47.171Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Which CoI are you talking about? It requires 3 directors to vote on everything and all Eris grants followed our defined coi procedures via think tank. \n\nOnly audit grants didn’t follow the due process.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574998511383093259",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574998039041544257",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:59:54.556Z",
+      "edited_timestamp": "2026-11-25T04:00:22.340Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Can you read pfc? TLA is an Eris owned and managed protocol. There has not been any ownership change.\n\nIf you don’t like it, you can shut it down, just like terra governance can stop funding PF if you don’t like it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574998039041544257",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574997692520595510",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:58:31.939Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "If the chain wants to go full-on communism and steal IP and ownership, it would fit very well with the suggestions and strategies pursued by other directors, while also creating potential legal liabilities for the directors involved.\n\nNot only that, but you have effectively claimed ownership of the delegation program and appear to have weaponized it to solicit governance votes. You repeatedly stated that the delegation program is yours and not Terra’s, only to portray yourself as the victim after your suggestions to assign massive delegation bonuses to friendly validators were rejected due to conflicts of interest. 75% of all Yes votes of my removal came from validators who received delegations through the program, and it remains unclear what kind of backchanneling took place, particularly with validators like BigB, who has repeatedly ignored questions about it.\n\nIt is very hypocritical of you to now actively try to circumvent due process and independent review when an alleged lack of due process was one of your made-up reasons for voting No on Vini’s removal.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574997692520595510",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574997462836449443",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:57:37.178Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You have been lying and misrepresenting stuff publicly way too much. Just let the supervisor do its job.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574997462836449443",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574997202135163003",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:56:35.022Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "‚Ransom demands‘ wtf is this slanderous message?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574996919409840270",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574997202135163003",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574996625321893969",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:54:17.499Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "It was put up after the notice period had already passed.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574995805117349910",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574996625321893969",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574995446533853286",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:49:36.454Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": ".\nPF has been informed with a written notice more than a week ago to correct the mismanagement issues however no action was taken, so the delegated authority has been revoked.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574995446533853286",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574993748595834941",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-25T03:42:51.634Z",
+      "edited_timestamp": "2026-11-25T03:46:56.654Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "TLA is an Eris owned, managed and maintained protocol.\n\nPF was given some delegated authority, but has not managed it in a responsible way over the last months with delegations to inactive validators and political based decision making. \n\nA305 after A294 shows one of these issues publicly with incoherent voting decisions.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574993748595834941",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574403500966805666",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T12:37:25.633Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You are continuing to misrepresent and misinterpret things. These otc are given to the whole community, it has been executed by community members, some by bots and other directors and sometimes also needs to be recreated because nobody takes them even with a discount. Raising funds with minimal discounts isn’t against the foundation or our fiduciary duty.\n\nHowever publicly disrupting due process and supporting defunding PF or going against director board decisions is a bigger issue that will properly be investigated by our supervisor.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574403500966805666",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574372600782651487",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T10:34:38.455Z",
+      "edited_timestamp": "2026-11-23T10:34:52.785Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "It’s literally just made up, slanderous allegations against me and PF",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574372600782651487",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574372335924805745",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T10:33:35.308Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What price manipulation? We have used upside price developments to raise treasury levels for PF, these are board decisions.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574372115593961513",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574372335924805745",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574372136317882503",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T10:32:47.718Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Deflecting would be if I would point out how less you have contributed to terra 2 and still riding the genesis delegation, while not being involved with terra at all.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574371788648091830",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574372136317882503",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574371377014640661",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T10:29:46.686Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "He is literally continuing to fabricating lies and misinterpretations. Probably reached being slanderous.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574370680537882655",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574371377014640661",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574337296252149821",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T08:14:21.199Z",
+      "edited_timestamp": "2026-11-23T08:14:31.337Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "This does not answer any of the raised issues or wrongdoings during the application process.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574336745200422972",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574337296252149821",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574317818453958667",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T06:56:57.330Z",
+      "edited_timestamp": "2026-11-23T09:15:25.022Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "1. This was the first proposal put up by a different director, not following our regular process (in over 250 props)\n2. You have ignored a written and verbal recusal by yourself to vote it through.\n3. Atrium Grant Application was internally denied already due to low usage and terra already having 3 nft marketplaces, before it was brought up again as audit only grant.  At the time it had 10 listings.\n4. It did not follow the defined CoI process of sharing director grants with the Think Tank\n5. There is no Grant Acceptence contract and also no invoice and it looks like the final report hasn’t been published.\n6. The put up audit grant amount doesn’t even match the amount from the grant application that I saw.\n\nRecusal is not mandatory due to the CoI process and 2 other directors needing to vote for it. The problem is explicitly saying that you recuse yourself, then still voting it through and not following the defined CoI process and pushing other directors to vote for it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574292633675759709",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574317818453958667",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574214727968628817",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T00:07:18.643Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "These are further false and misleading allegations, consistent with the broader smear campaign against myself, ERIS, and the Phoenix Foundation (PF). Personal strategies and opinions do not override PF’s mandate, against which its actions must be assessed.\n\nThe funds deployed in Creda are PF-controlled and consistent with its mandate, which explicitly includes “Incentivizing liquidity, the deployment of liquidity, and suggesting liquidity needs.” Individual deployments do not require separate Terra governance approval.\n\n<@&976153708175958056>, please distinguish verifiable facts from AI-generated allegations, fabricated claims, and selective interpretations.\n\nSerious allegations of internal misconduct, including directors acting against PF’s interests, must be examined by independent legal counsel and the appointed Supervisor using complete internal documentation, not selective public accusations.\n\nThe apparent objective of PFC and certain classic validators is a hostile takeover or defunding of PF. If validators seek to end PF’s support for DeFi without a viable alternative, they should openly propose defunding it. I oppose that outcome, which would effectively eliminate the chain’s remaining practical use cases.\n\nBased on preliminary verbal legal guidance, treating Terra governance proposals as binding instructions would effectively make participating voters de facto PF directors, exposing the Foundation and validators to significant legal and tax liabilities. Formal legal assessment is essential before any such action.\n\nI urge validators to set aside personal disagreements and allow the independent legal and supervisory review to proceed.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574214727968628817",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574205977945706656",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-22T23:32:32.475Z",
+      "edited_timestamp": "2026-11-22T23:33:34.655Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "So the goal is to change the chain to a non-defi chain? Can you tell me what your vision for terra is then? <@210410375752056834> , or is there just no plan?",
+      "attachments": [
+        {
+          "filename": "IMG_6793.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1574205977740189726/IMG_6793.png?ex=6b17ead0&is=6b169950&hm=f7d1cb2ba60749a84e99abcf427945f88a55aa961561a5b4c3be87e0d984c95b&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574205977945706656",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573359934459084841",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T15:30:39.989Z",
+      "edited_timestamp": "2026-11-20T15:43:04.013Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Just to clarify, I have not been involved in the active management of PF’s delegation program. Rose leads the program, with Vini also sharing responsibilities. MB and I only review potential conflicts of interest and provide feedback and recommendations. As with grants and other PF decisions, delegations require a majority board vote. I put up the technical proposal when a majority decision has been reached.\n\nRegarding A296, we didn’t have any legal input on it. The board has now received a preliminary verbal indication from our legal supervisor and is awaiting the final assessment. We will follow their legal recommendation.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573325042299838666",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573359934459084841",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572960740048904284",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T13:04:24.625Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Continuing with your smear campaign, I see.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572958998523543633",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572960740048904284",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572919186315943967",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T10:19:17.443Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Stop fabricating stuff. Terra Governance decided to deploy liquidity from the CP for the ecosystem.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572917785703489667",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572919186315943967",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572803329153699891",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T02:38:54.943Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "That is disingenuous. \n\nOur multi sig is mostly only used for things that require technical executions that has already majority board approval.\n\nDecisions are made in calls or written beforehand and if there is something that doesn’t find internal majority it is either revised or discarded and will not hit the chain.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572786945459880008",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572803329153699891",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572181564756860929",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:28:14.759Z",
+      "edited_timestamp": "2026-11-17T09:28:53.775Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Seems you still don’t understand how Amp Gov is voting and want to misrepresent it. 🤷‍♂️",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572181564756860929",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572180967383105607",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:25:52.334Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Cool, ai making up stuff again 🥴",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572180967383105607",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572179885219381290",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:21:34.326Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Please don’t misrepresent facts and fabricate stuff. Amp gov did not vote based on 2 wallets. \n\nYou can read more about how it works here: https://docs.erisprotocol.com/products/amp-governance/",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Amp Governance",
+          "url": "https://docs.erisprotocol.com/products/amp-governance/",
+          "description": "Amp Governance allows the protocol users to decide on how the protocol delegates funds and participates in chain governance votes."
+        }
+      ],
+      "referenced_message_id": "1572177371757285488",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572179885219381290",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1571078781727277057",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-14T08:26:10.796Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Raider, the PF Board makes decisions collectively, not based on whose personal interpretation you prefer.\n\nA majority agreed to seek legal guidance from the standing Supervisor. That's the Board's decision, regardless of individual disagreements.\n\nPortraying an agreed legal review process as \"deliberate obfuscation\" is disingenuous.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1571078781727277057",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1571059235192700999",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-14T07:08:30.539Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "PFC, at this point it feels like you're deliberately refusing to understand the distinction.\n\n**The PF Board has agreed to proceed with the community-led selection of a fifth Director. A296, however, involves bylaw amendments that cannot simply be voted through.**\n\nBoard decisions are made in Director meetings, not through public DAO proposals. **The Board has already agreed to seek legal guidance from our standing Supervisor and advisers, and that process is underway.**\n\nYour proposal was explicitly structured in a way that made approval within the one-week timeframe practically impossible, given the required legal review. In my view, this is a populist attempt to portray compliance with legal obligations as defiance of the community, while undermining the due process already agreed by the Board.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1571059235192700999",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1568083839308533903",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-06T02:05:20.880Z",
+      "edited_timestamp": "2026-11-06T02:14:04.015Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Still making up your unbased claims 🤔",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1568083839308533903",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567917082492797040",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T15:02:42.957Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Let’s not make stuff up",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567917082492797040",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567917050783867021",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T15:02:35.397Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Yup 11% control of the final vote 🤷‍♂️",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567917050783867021",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567910673021931633",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:37:14.820Z",
+      "edited_timestamp": "2026-11-05T15:16:28.780Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "No like I said Eris team has no control over the final vote",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567910673021931633",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567910510618476726",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:36:36.100Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Just like validators vote with dead genesis stake or PF delegations",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567910510618476726",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567909677860126842",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:33:17.555Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Like I said many times, ERIS Team doesn't have any control over the final outcome or vote of ampLUNA, but an involved validator would understand the mechanism. http://docs.erisprotocol.com/products/amp-governance/",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567909677860126842",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567908161069916173",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:27:15.924Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Look again at what I wrote",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567908161069916173",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567907865727996106",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:26:05.509Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "👆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567762848095010912",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567907865727996106",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567906865126572075",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:22:06.947Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I am just bound by the confidentiality of the bylaws, to present the issues.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567906865126572075",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567906714609651894",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:21:31.061Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I don't have anything to hide, otherwise I wouldn't ask for independent review. Lmao.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567906714609651894",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567906445280805097",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:20:26.848Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Just appoint an independent emergency supervisor, following the due process. Not that hard.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567906445280805097",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567903367655854171",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T14:08:13.085Z",
+      "edited_timestamp": "2026-11-05T14:08:57.431Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What are you talking about, I dont withhold anything. I am not responsible for paying people. Nobody put up the proposal for payment 🤷‍♂️. PF Board decides payments over a defined period.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567903000591343750",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567903367655854171",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567878312079138818",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T12:28:39.370Z",
+      "edited_timestamp": "2026-11-05T12:32:04.866Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You can make up whatever you want, but the prop is not compatible with the legal framework of PF.\n\nTerra Governance holds veto rights to stop funding, so this is the control mechanism Terra governance has.\n\nSo this proposal will be a NWV. If the proposal is to defund PF with specific reasons, then this is a completely different question.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567878312079138818",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567781344967393351",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T06:03:20.609Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Let’s not conflate Terra validators with the broader Terra community, including its users and LUNA holders. A majority of validator votes does not automatically represent the interests or wishes of the Terra community.\n\nERIS will always act in what we believe to be the best interests of Terra and its community, prioritizing the protection of user funds, responsible governance, and long-term ecosystem sustainability over political maneuvering or personal agendas.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567781344967393351",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567762881745780807",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T04:49:58.634Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "—\n\nWe are deeply concerned that an ad hoc, seemingly AI-generated governance proposal is being rushed forward without proper legal guidance. Terra should first obtain an independent legal assessment of what its governance can lawfully authorize within the Foundation’s existing framework, rather than voting on proposals whose legal enforceability remains unresolved.\n\nWe are also concerned about the proposer’s previous involvement in distributing material associated with a doxxing and harassment campaign. Given that history, we have serious doubts about the intentions behind this initiative.\n\nWe can see a legitimate role for Terra Governance in proposing or endorsing a shortlist of qualified candidates for consideration by the Foundation. However, community endorsement cannot replace the required eligibility checks, independent legal review, and formal appointment procedures. Community participation and legal compliance are not mutually exclusive.\n\nThere are serious allegations of misconduct and governance failures within PF that require independent legal assessment. The Foundation is already engaging its Supervisor for that purpose.\n\nAccountability must come before political maneuvering. Rushed governance proposals and popularity contests are no substitute for due process, and on-chain voting power does not override the Foundation’s legal obligations.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567762881745780807",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567762848095010912",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T04:49:50.611Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "ERIS will vote NO WITH VETO (NWV), independently of our opinion on the merits of the proposed governance changes. Our vote is based on fundamental concerns regarding legal compliance, due process, and the misuse of governance mechanisms.\n\nThis proposal raises serious legal and governance concerns:\n\n* Bylaw amendments: Terra Governance cannot unilaterally amend the Phoenix Foundation’s Bylaws. Amendments must follow the Foundation’s governing documents and applicable Cayman Islands law.\n* Director appointments: A community vote does not itself constitute a legally valid appointment. Director appointments require the prescribed System Upgrade process and compliance with the Foundation’s legal framework.\n* Treasury funds: Governance approval alone does not authorize Treasury expenditure. Funding candidate proposal deposits requires the applicable Treasury approvals, and we oppose using community funds for this purpose.\n* Accountability: Adding a fifth Director risks shifting the existing deadlock in favor of one faction without resolving the underlying issues. An election cannot substitute for independent investigation and due process.\n* Community process: The proposal was reportedly moved on-chain within just two days, without allowing sufficient time for meaningful community discussion, technical scrutiny, or legal review.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567762848095010912",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565580477589626891",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-30T04:17:52.936Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "In my view, repeated violations of community guidelines should be considered across communities.\n\nHe has been independently banned from multiple communities in the last few days for inappropriate behavior, despite prior and repeated warnings.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565577569271550022",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565580477589626891",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565351162209636543",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T13:06:39.889Z",
+      "edited_timestamp": "2026-10-29T13:06:52.050Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hostile takeover of what?\n\nI can just repeat myself. Eris team and me don’t control the final vote of ampLuna.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565351162209636543",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565348312637513810",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T12:55:20.498Z",
+      "edited_timestamp": "2026-10-29T12:57:12.489Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I have explained before, we don’t have any control over the final vote.\n\nEris team has already voted abstain. \n\nJust looking how our real users would like to vote, you know the real users of terra, of which some have 5 figures in Luna and use the chain daily. And provide most liquidity on terra (outside the cp).",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565344306762358947",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565348312637513810",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565308447900049501",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T10:16:56.004Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Just to clarify, I did mention the possibility of legal action, but that was specifically in relation to concerns about ongoing online harassment and the disclosure of my personal information, which I believed at the time only a handful had access to.\n\nThis had absolutely nothing to do with governance or how anyone chooses to vote. Everyone is free to disagree with me, question my decisions, or vote however they see fit.\n\nI'd appreciate it if you didn't turn questioning your involvement into a narrative about voter intimidation. Raising concerns about harassment is not the same as pressuring someone over their voting decisions.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565303746668396679",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565308447900049501",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565301674325835876",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T09:50:01.058Z",
+      "edited_timestamp": "2026-10-29T09:51:36.018Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "There was no threat of legal action. https://t.me/c/1767997115/241162\n\nRegarding ampCAPA, maintaining and operating it is simply not profitable for the ERIS team. It requires ongoing infrastructure and operational resources, and given the hostility directed at us by parts of the Solid community back then, there is no longer a viable business case for continuing to provide those services for free and also assuming potential smart contract exploit risks.\n\nThis was a business consideration, not a threat over anyone's voting decisions. That conversation also took place over a month ago, so not even related to any vote.\n\nWe also planned to desupport other LSTs and reached out to the corresponding parties aswell.",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1565301673759481907/image.png?ex=6b17d2c8&is=6b168148&hm=876fe6388b52d07847b45590941b249748638dad30c813fc108366c5b9360bba&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1565299845621874699",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565301674325835876",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565200719156351099",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T03:08:51.470Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "If that’s the theory, why don’t we simply appoint an independent Emergency Supervisor who can review all internal discussions and establish what actually happened? 🤷‍♂️\n\nInstead of speculating about people’s motives, we could have an independent party examine the facts.\n\nWhy is there so much resistance to that?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565198867056689353",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565200719156351099",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565193488063266938",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T02:40:07.443Z",
+      "edited_timestamp": "2026-10-29T02:40:13.400Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1565193487161233618/image.png?ex=6b1816c7&is=6b16c547&hm=e0f409faaa18621aaa2a9024f4b41cc0761971f8f82593c6e8de1e7e7995d52a&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565193488063266938",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565192551219077201",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T02:36:24.082Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "For the readers of this chat, I will be suggesting the removal of PFC from this discussion. He just sent me a death threat via DM, which he then later classified as \"not being confused with personal harm\".",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565192551219077201",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565191658402746389",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T02:32:51.218Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "No this is a serious allegation, that needs to be backed by evidence and reviewed independently.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565191658402746389",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565191363593769022",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T02:31:40.930Z",
+      "edited_timestamp": "2026-10-29T02:32:29.735Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Wtf? That is just made up. Lets get an Emergency Supervisor to review that allegation",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565191363593769022",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565190397867593869",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T02:27:50.683Z",
+      "edited_timestamp": "2026-10-29T02:30:38.961Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Let’s look at why No votes actually happen.\n\nVini (2 No votes, 1 before the current dispute):\n\n*** A55: Opposed adding LUNA-CAPA and ampCAPA to TLA.**\n* A258: Opposed the Estima Prediction Market grant (during the current dysfunction).\n\nRose (8 No votes, 1 substantive disagreements before the current dispute):\n\n* A28: Incorrect proposal setup, corrected and resubmitted as A29.\n* A59, A60, A205: OTC prices had moved, making the proposals outdated.\n*** A106: Genuine disagreement on removing WHALE from TLA.**\n* A110: I proposed a CAPA buyback after TFL dumped 7M CAPA to support the project. The price had already recovered, so execution was no longer necessary.\n* A258: Opposed the Estima Prediction Market grant (during the current dysfunction).\n* A272: Opposed Vini’s removal (during the current dysfunction).\n\nSo across 345 proposals spanning multiple multisigs, we’re talking about very few substantive disagreements before the recent dysfunction.\n\nIf MB voting Yes on nearly everything makes him a “Yes man”, then by exactly the same logic, Vini and Rose are also “Yes men”.\n\nThe reality is that proposals are discussed internally, disagreements are addressed, and what reaches a vote generally already has sufficient support, unless there’s a specific reason to put a disagreement to a formal vote.\n\nUsing identical voting outcomes as evidence of a lack of independence is simply a misrepresentation of how the process works.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565190397867593869",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565030666385756242",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-28T15:53:07.730Z",
+      "edited_timestamp": "2026-10-28T15:54:03.264Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You are completely ignoring what I just explained. It's called selection/survivorship bias.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565028051769622570",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565030666385756242",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565026343131807776",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-28T15:35:56.986Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "That's simply not true. Mb doesn't agree with everything I propose. We have extensive internal discussions before anything even reaches the chain or even the proposal state, and plenty of ideas never make it that far precisely because Mb isn't convinced or raises valid concerns.\n\nHis feedback is extremely valuable, and his business background makes him a very important member of PF. Just because we agree on proposals that eventually reach a vote doesn't mean we agreed on everything leading up to them.\n\nThat's what internal discussions are for.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565018972317815055",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565026343131807776",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565018048807567402",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-28T15:02:59.465Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Please explain how I could control the outcome of a 3-of-5 multisig when I have exactly one vote? Any decision would still require two other directors to agree.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565016993826865163",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565018048807567402",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565011133713088529",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-28T14:35:30.778Z",
+      "edited_timestamp": "2026-10-28T14:46:54.168Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Your response makes the fundamental disagreement quite clear. You favour retaining veto powers, while I strongly disagree with a structure where a small subset of directors can block decisions (and accountability), especially when those are the same people currently serving as PF directors.\n\nThis is precisely why Proposal 4853 was put forward: the internal disagreements cannot be resolved within the existing structure. The proposal does not prescribe an outcome, but asks for an independent review and resolution. A 5-of-7 multisig would again allow a minority to block decisions (and accountability), despite the bylaws providing for majority decision-making.\n\nI also don't see the practical justification for seven directors. PF has an annual budget of around $450k. Even at just $1,500/month for a basic signing role (which was already heavily contested), five directors would consume 20% of the budget, compared to 28% for seven. That's $126k annually before funding any actual operational work or chain developments. How is that a reasonable allocation of foundation funds?\n\nAnd the fundamental question remains: how would you implement any restructuring when two existing directors can block it?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565001746072338524",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565011133713088529",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564988364367855748",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-28T13:05:02.143Z",
+      "edited_timestamp": "2026-10-28T13:05:41.711Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Just to clarify, PF is a foundation, not a DAO. Adding board directors requires approval through the existing Stewardship multisig, not simply a Terra governance vote.\n\nThat is precisely why I put forward the current gov prop and the PF prop A291, committing to a minimum of five directors without allowing two individuals to retain veto power.\n\nYet even this commitment isn’t receiving support from those who would need to approve such a restructuring. So how exactly would your proposed expansion be implemented when 2 can block any restructuring that doesn’t fit them?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564969124231118940",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564988364367855748",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564546911493554238",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T07:50:51.576Z",
+      "edited_timestamp": "2026-10-27T07:55:37.789Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "It has been a busy year for ERIS Protocol and its team’s contributions to Terra.\n\nhttps://medium.com/@eris_protocol/eris-protocol-a-year-in-review-2025-2026-2973e303bed0",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564546911493554238",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564490484964003950",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T04:06:38.443Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A291\n\nI have voted yes on it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564484332045729936",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564490484964003950",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564483838648782919",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T03:40:13.838Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "\"directorship\"",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564483838648782919",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564483819795390516",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T03:40:09.343Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "read again",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564483819795390516",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564482282377449493",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T03:34:02.794Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Item 4 simply reiterates the powers already granted to the Emergency Supervisor under the bylaws, so that everyone voting understands the scope of those powers.\n\nRegarding the possibility of a three-person directorship, I understand why some may see this as a potential risk.\n\nI'm happy to put forward a Board vote right now stating that the Board will not support any Emergency Supervisor decision that would reduce the multisig to three members, and that the Supervisor should instead find a solution that respects the community's wishes to maintain more than three directors at all times.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564482282377449493",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564479940013981728",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T03:24:44.331Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "There is no seeking a removal in the proposal. It seeks the Appointment of Martin as an Emergency Supervisor.",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1564479939879768094/image.png?ex=6b18213c&is=6b16cfbc&hm=5a863bb044a1f53a9785bf9af2f0df01af94bdb7681ee84d2023a6aabc593d8e&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1564479101224353814",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564479940013981728",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564470398257463338",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:46:49.399Z",
+      "edited_timestamp": "2026-10-27T02:48:26.476Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "All that you are doing is stopping a proper review of real issues within the foundation, which was brought up in A272.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564470398257463338",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564470083546251307",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:45:34.366Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Are you voting even though you have a conflict of interest?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564469940537397350",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564470083546251307",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564469711045922898",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:44:05.555Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Lol, proper governance, by someone who has been actively sharing hate, doxxing and harassments.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564469541730525205",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564469711045922898",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564463322298982501",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:18:42.359Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Then you need to apply the same standards to every PF director, which you clearly aren't doing.\n\nYou're selectively scrutinizing my actions while ignoring those of other directors. If your concern is genuinely about impartiality, conflicts of interest and accountability, those principles must apply equally to everyone. **These issues should be examined by an independent party, not through personal vendettas, doxxing or harassment.**\n\nThat's precisely why I'm asking for an independent review.\n\n**Voting NO just means keeping the dysfunction, with no plan to move forward.**",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564463322298982501",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564437390028705893",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T00:35:39.624Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "No, PFC, you are the one making this about me.\n\nInstead of supporting an independent review to establish the facts, you keep shifting the discussion to personal allegations against me.\n\nThis smear campaign against one of the last protocols still actively building on Terra is doing real damage to the ecosystem.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564437390028705893",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564432401952804916",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T00:15:50.374Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "If you want to continue making allegations against me, at least make a fair and consistent comparison. Especially given your own history.\n\nCalling a single disputed commitment across 10–20 proposals I’ve submitted over the past four years an “established practice” is quite a stretch.\n\nWhy don’t we make a list of what every PF director has and hasn’t delivered? Better yet, extend it to every Terra governance grant and emergency allocation recipient. That list is long, includes your name, and raises far more serious questions than a project that was actually delivered.\n\nDidn’t you receive a LUNA grant, immediately swap it for ATOM, trade with those funds, and then return only part of the LUNA after being found out, while keeping the profits? 🤔\n\nIf we’re going to discuss accountability, let’s apply the same standards to everyone.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564429725512900732",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564432401952804916",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564428427187196066",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T00:00:02.716Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You said your goal is to get both vini and me removed. So this is the way towards it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564428427187196066",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564428332106260633",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T23:59:40.047Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "—\n\nIf you want a proper review and an investigation establishing facts, with the potential to remove vini and me or one of them or none of them, then you should also vote YES.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564428332106260633",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564427687022563441",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T23:57:06.247Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "The only one who I don’t understand or know his intentions is from <@400514913505640451> . <@727571567587885118> asked him if he was contacted by other PF directors, which hasn’t been answered.\n\nI know that <@875319025058594896> got pressured, and I know other validators also getting attacked and pressured to vote a certain way by a coordinated effort.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564424181582536775",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564427687022563441",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564426708566937713",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T23:53:12.965Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Yes, and the reasons why that vote failed is included in the review of the emergency supervisor too.\n\nI do not control how ampLUNA votes, regardless of how often you suggest otherwise.\n\nThe Emergency Supervisor is the only way to allow an independent third party to examine confidential internal information and establish the facts.\n\nI’m asking for an independent investigation, not a predetermined outcome.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564423903516954705",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564426708566937713",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564419010701951048",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T23:22:37.651Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "You have amplified and shared a website that doxxed me and is full of harassment and misrepresentations of facts. As I’ve said before, AI makes it incredibly easy to turn selective information, speculation and conspiracy theories into seemingly credible accusations.\n\nAnd now you’re demanding that I abstain from voting on an independent review?\n\nI urge you to vote YES instead. Let an independent supervisor establish the facts and hold everyone accountable, including me.\n\nI have nothing to gain from this conflict. An independent review will uncover the truth, which is exactly what I want.\n\nA handful of people with personal grievances are turning a request for accountability into a supposed “takeover.” But the consequences go far beyond me. This risks paralysing PF, driving ERIS away and ultimately causing enormous damage to Terra.\n\nWho actually benefits from preventing an independent review? Certainly not me, PF, ERIS or the Terra ecosystem.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564414760668373155",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564419010701951048",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564414479565983787",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T23:04:37.344Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "—\nI can just repreat again, I have no control over how ampluna votes and also no control over if it votes at all.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564414479565983787",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564413633440776384",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T23:01:15.612Z",
+      "edited_timestamp": "2026-10-26T23:01:39.975Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "We have reached out with an rfp for money market and also for a dex, to tfm, to big labs, to mars, to a10 capital. I don’t remember if we reached out to more.\n\nEither they weren’t interested, asked insane amounts, or offered developing it, but not operating it.\n\nSo any 6 figure grants we did RFPs with outreach.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564408676213588031",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564413633440776384",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564406369782730792",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T22:32:23.821Z",
+      "edited_timestamp": "2026-10-26T22:33:01.247Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Like I said, I have no control over it.\n\nWhat I find interesting is that the entire focus seems to be on smearing me, rather than ensuring accountability and a proper, independent review of A272 and all the circumstances involved. Does nobody find the timing and direction of these attacks strange? Does nobody question whether this is being instigated?\n\nhttps://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A272\n\nEspecially <@400514913505640451>’s vote makes little sense to me. He is free to disagree with appointing an Emergency Supervisor, although he explicitly says he doesn’t. Instead, he characterizes a text proposal as a “network takeover”, which I find extremely difficult to understand. Whenever I respond to his allegations with explanations or evidence, those responses seem to be ignored. This is behavior I have never seen from him on any previous proposal.\n\nAs for the other No votes, several come from people who have had disagreements with me in the past or belong to an established voting bloc. For the record, I am not part of the delegation program, which Rose has been leading.\n\nI get it. There is a long list of people who seem to think “Philipp bad”, regardless of what I actually do or contribute.\n\nBut this has gone far beyond ordinary governance disagreements. The personal attacks, harassment and doxxing have crossed a line.\n\nAll I am asking for is a fair, independent review of the facts, where every Director has an opportunity to present their side. Apparently, even that is too much to ask.\n\nI have spent an enormous amount of time and effort fighting for Terra and keeping things moving when nobody else would. But if this is the response, and validators are unwilling to support even an independent review, I genuinely don’t see why I should continue.\n\nAt some point, I will simply stop contributing, like so many others already have. (Including within PF)",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564406369782730792",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564400492640210985",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T22:09:02.601Z",
+      "edited_timestamp": "2026-10-26T22:11:58.346Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I have no control over how ampLUNA/vAMP votes.\n\nAs for TLA, I will not transfer contract ownership in the middle of an ongoing smear campaign and PF dispute. ERIS is actively developing and maintaining TLA, and I see no reason to hand over control of an ERIS product to a hostile party under these circumstances.\n\nWhat is happening here has become one-sided harassment rather than a constructive governance discussion. I am not going to keep accommodating demands made under these circumstances.\n\nIf you disagree with the current arrangement, you are free to submit a governance proposal to stop incentives or propose a takeover.\n\nYou should direct your review toward A272 and the public Vini proposals and funding received by SCV. I am asking only for an emergency supervisor to examine the facts from within the organization, with an opportunity for every director to share their perspective.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564381831195926560",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564400492640210985",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564298233923248229",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:22:42.223Z",
+      "edited_timestamp": "2026-10-26T15:23:06.924Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Or is this just a https://meatproxy.me/ kind of thing?",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Don't be a Meat Proxy.",
+          "url": "https://meatproxy.me/",
+          "description": "You have a brain. Use it. Someone thinks you might be forwarding AI answers and calling it work."
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564298233923248229",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564297915663392779",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:21:26.344Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I answered that ai generated text wall, if anything is open just let me know.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564297915663392779",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564297408811245722",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:19:25.501Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "👆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564288134869557401",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564297408811245722",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564297347960275055",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:19:10.993Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I answered them above already, why is this just copied again?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564297267706339390",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564297347960275055",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564296394615820343",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:15:23.698Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "The only thing misleading is your smear campaign from your ai slop site.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564296394615820343",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564296229918081245",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:14:44.431Z",
+      "edited_timestamp": "2026-10-26T15:16:13.993Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What is the question? Please repeat the question, I must have missed it or not understood it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564296229918081245",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564295349009383597",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:11:14.406Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Sure that is your personal opinion. This can also be one of the potential outcomes from the emergency supervisor.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564292289998622741",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564295349009383597",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564293311848521931",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T15:03:08.709Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Terra has a big issue, and that is that there is just not enough talented people who can do the job. If we had unlimited funding and unlimited quality resources, i would fully agree.\n\nIt’s just not the reality we live in.\n\nPF spends around 400-500k per year on chain maintenance, marketing, 1 flagship project a year, a couple of smaller activities and community incentives.\n\nThat is way less per year compared to something like Cosmos Labs. PF is more transparent and more efficient.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564293311848521931",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564291866965311700",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:57:24.222Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I have voted on a single grant for Eris myself, because I just have to put up so many props and also vote on them. \n\nThat doesn’t mean the proper process wasn’t followed. It was referred to the think tank for review (which is the only documented CoI requirement)\n\nThere is no official requirement to recuse oneself for them based on our founding documents. The difference with Vinis audit grant is that both Daniel as well as vini guaranteed a recusal from Vini, which did not happen. PF is a foundation and each action is done as a whole. \n\nThis process should be improved and I fully agreed tightened that a grant like the audit grant can’t just slip through without proper independent review.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564291866965311700",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564290711061405738",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:52:48.633Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "So we now have ai making more stuff up from ai.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564290533969633361",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564290711061405738",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564290341111074961",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:51:20.430Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "No it isn’t, like I said it is a smear campaign. If you just post evidence this should be posted neutral. You have however added your personal biased interpretations.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564289641354498160",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564290341111074961",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564289684446646325",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:48:43.869Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Let’s not derail this. I have answered your allegations.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564288134869557401",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564289684446646325",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564289549004443669",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:48:11.577Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Just as made up as many of the other things from ai.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564289357442191394",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564289549004443669",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564289119998181487",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:46:29.294Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What multi sig? I certainly don’t manage ‚gravedigger‘ or are involved in any way there",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564288754292883493",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564289119998181487",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564288134869557401",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:42:34.421Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "This is still defamatory in nature, filled with AI-generated interpretations and insinuations presented as facts. I understand that AI can make these claims sound convincing, but that doesn’t change what this is: a smear campaign with very little substance.\n\nConflicts of interest: The defined process is that potential conflicts are disclosed to the community members of the veto multisig, also known as the “Think Tank.” They independently review grants and have the power to veto them. As established in the Foundation’s founding framework, there are two levels of oversight: the veto multisig and Terra Governance, both of which can veto grants. If you believe a grant is inappropriate, you’re welcome to initiate a veto. But none of this addresses the actual issues raised in A272.\n\nThe same grant process has been followed throughout, with the exception of the NFT Marketplace audit grant. Of the 278 proposals, I submitted 277. I’ll let you guess which one I didn’t.\n\nTLA: TLA is an ERIS-developed and maintained product built on technology ERIS has been developing for four years. If you have concerns about ERIS maintaining it, the easiest solution is to submit a proposal to discontinue that arrangement or propose an alternative implementation yourself.\n\nA272 and the Emergency Supervisor: The current proposal is to appoint an independent Emergency Supervisor to investigate the dispute and recommend appropriate remedies. He will consider all perspectives, including the allegations and responses published on the forum. If he concludes that expanding the Board to five Directors is the appropriate solution, he can recommend exactly that. Nothing is predetermined.\n\nAI is a powerful tool, but unfortunately it also makes targeted smear campaigns incredibly easy to produce. Repackaging accusations into more carefully worded questions doesn’t automatically make the underlying insinuations credible.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564282484131364965",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564288134869557401",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564278217802780695",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:03:10.008Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "<@400514913505640451>: Network takeover by a text proposal? Not sure where you got that idea, but it feels like your opinion has been heavily influenced by private messages you may have received. The question from <@727571567587885118> about transparency on this matter remains unanswered. You have been alleging vote solicitation, while it looks like your own vote may have been solicited.\n\nIf Rose and Vini believe the Emergency Supervisor would not follow due and fair process, the Supervisor’s report would be submitted to Terra Governance anyway, as that would ultimately be the only way to remove a director.\n\nBut the “network takeover” argument stands on extremely weak footing. If you believe PF holds too much power over Terra, then Terra Governance should limit that power or even discontinue PF funding.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564278217802780695",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564272571535597680",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T13:40:43.833Z",
+      "edited_timestamp": "2026-10-26T13:42:03.122Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Interesting interpretation that appointing an independent Emergency Supervisor to resolve an internal Foundation deadlock is somehow a “network takeover.”\n\nThis dispute has been ongoing for months. The permanent supervisor was never proposed as a solution and, importantly, does not have the authority to remove directors or resolve the underlying structural deadlock. And also can’t even be contacted without a 3/4 vote.\n\nThe proposal was shared internally, and every PF Director had the opportunity to provide feedback. Instead, the need for intervention was disputed, resulting in yet another deadlock. All four directors have acknowledged the need for an Emergency Supervisor.\n\nI fully support an independent review of all directors, including myself. But if this level of scrutiny is applied to me, the same standards must apply to Vini and everyone else.\n\nFinally, I strongly disagree with characterizing moderation against doxxing, harassment, and personal vendettas as suppression of discussion. Legitimate criticism and accountability are welcome. Personal attacks that have gone far beyond reasonable governance debate are not.\n\nIf Smart Stake supports a comprehensive independent review, I struggle to understand why it would veto the very mechanism provided by PF’s Bylaws to resolve such disputes.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564267806487347222",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564272571535597680",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1408088626729979995",
+      "channel_id": "976127575158042650",
+      "timestamp": "2025-08-21T14:01:29.634Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "We have launched a Vote Aggregation Protocol on Terra!\nAmplification would be appreciated!\n\nhttps://x.com/votion_money/status/1957784032994857406",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/votion_money/status/1957784032994857406",
+          "description": "1/ 🚀 Introducing Votion: Cosmos’ Most Advanced Vote Aggregator\\!\n\nWe’re excited to launch Votion, a platform designed to revolutionize vote aggregation for Cosmos token holders\\.\n\n🌐https://t.co/WppttSjN1Y"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1408088626729979995",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1391851504834449522",
+      "channel_id": "979669124391272519",
+      "timestamp": "2025-07-07T18:40:58.103Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1391851504834449522",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1391851344515563744",
+      "channel_id": "979669124391272519",
+      "timestamp": "2025-07-07T18:40:19.880Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$consensus",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1391851344515563744",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1356289609545285672",
+      "channel_id": "979669124391272519",
+      "timestamp": "2025-03-31T15:30:41.558Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1356289609545285672",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1336338002984702063",
+      "channel_id": "979669124391272519",
+      "timestamp": "2025-02-04T14:10:07.871Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1336338002984702063",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1336337925180358757",
+      "channel_id": "979669124391272519",
+      "timestamp": "2025-02-04T14:09:49.321Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1336337925180358757",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1324819521453686866",
+      "channel_id": "976127575158042650",
+      "timestamp": "2025-01-03T19:19:47.871Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "The published binary has an issue. You need to manually build it on your machine, or make sure that your environment is alpine:3.18 or lower as a base image and using a custom install of go 1.22.3. Here are also the new binaries published: https://github.com/phoenix-directive/core/releases/tag/v2.13.2",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1324815172803493948",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1324819521453686866",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1324795045311676519",
+      "channel_id": "976143280800661524",
+      "timestamp": "2025-01-03T17:42:32.304Z",
+      "edited_timestamp": "2025-01-03T17:43:09.095Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "New release has been published.\n\nThis is only relevant for nodes, that have the mentioned issue, or use cosmovisor to auto download the version: https://github.com/phoenix-directive/core/releases/tag/v2.13.2",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1324790123807772683",
+      "url": "https://discord.com/channels/976127574252060703/976143280800661524/1324795045311676519",
+      "channel_name": "validator-architecture"
+    },
+    {
+      "id": "1324790123807772683",
+      "channel_id": "976143280800661524",
+      "timestamp": "2025-01-03T17:22:58.926Z",
+      "edited_timestamp": "2025-01-03T17:23:06.314Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "There is currently a build issue we investigate. \n\nThe published binary has an issue and we are in progress of rebuilding & testing it. You need to manually build it on your machine, or make sure that your environment is alpine:3.18 or lower as a base image and using a custom install of go 1.22.3\n\nI will update shortly when the new binary is available and tested.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1324781576755609700",
+      "url": "https://discord.com/channels/976127574252060703/976143280800661524/1324790123807772683",
+      "channel_name": "validator-architecture"
+    },
+    {
+      "id": "1324338027505385562",
+      "channel_id": "976127575158042650",
+      "timestamp": "2025-01-02T11:26:30.768Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Wow that looks really awesome 🔥",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1324332139336175678",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1324338027505385562",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1320809683036143688",
+      "channel_id": "976143718786682913",
+      "timestamp": "2024-12-23T17:46:07.893Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Did the burn work correctly on testnet?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1320760647990120489",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1320809683036143688",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1320376558095171669",
+      "channel_id": "976127575158042650",
+      "timestamp": "2024-12-22T13:05:02.860Z",
+      "edited_timestamp": "2024-12-22T13:05:20.677Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hi validators,\n\nPhoenix Directive has posted the on-chain governance proposal to ask the Axelar Multi-Sig to reenable IBC transfers to Terra. This is the required next step to resolve the Axelar IBC exploit to restore the asset missmatch between Terra and Axelar. If you are also validating on Axelar, we would appreciate your support!\n\nAs we are not in the Axelar Validator channel, sharing this message to the Axelar validator chat would also help!\n\n- https://axelarscan.io/proposal/276\n- https://www.mintscan.io/axelar/proposals/276\n- https://wallet.keplr.app/chains/axelar/proposals/276\n\n<@690929632634994798> <@376743930839957505> <@406845516266209280> <@870815090650263653> <@345183403529994242> <@889984708811849760> <@919895932315787264> <@1073588951505449001> <@600228608866385923> <@433603716931911691> <@595522084130652171> <@610653005682835478> <@828115529394815037> <@392674350039564297>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1320376558095171669",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1245020873358970940",
+      "channel_id": "976145389814157322",
+      "timestamp": "2024-05-28T14:28:27.578Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hey Validators, \n\nwe have just posted a proposal to build a ve(3,3) model to attract Liquidity back to Terra. Currently Commonwealth has some load issues, so if you can't display or read the proposal, we have put up a secondary source up on medium: https://medium.com/@eris_protocol/terra-liquidity-alliance-8502ae9a12dd. You can comment here if you have feedback, questions or suggestions.\n\nWould be great to get some feedback before putting it on the chain.\n\nCommonwealth: https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1245020873358970940",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1236359530615410688",
+      "channel_id": "976145389814157322",
+      "timestamp": "2024-05-04T16:51:22.548Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I believe the prop 4811 is wrong. The denom can't be a cw20, that will not work for a \"native alliance\".\n\n<@191557244159131648> pls confirm.\n\nhttps://station.terra.money/proposal/phoenix-1/4811",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1236359530615410688",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1217878748838236160",
+      "channel_id": "976143718786682913",
+      "timestamp": "2024-03-14T16:55:20.816Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "dont have it",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1217878330158874635",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1217878748838236160",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1201206586153107598",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-28T16:46:07.478Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1201206586153107598",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194038375812968570",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:02:12.954Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194038375812968570",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194038338148106300",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:02:03.974Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status @xPhilipp | Eris Protocol",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194038338148106300",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194038274214334596",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:01:48.731Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$terravaloper13fkxypqa0e3lvzu2fay7mslc2xsghv26a3a7jl delete",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194038274214334596",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194038218568519830",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:01:35.464Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$help",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194038218568519830",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194038014431744163",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:00:46.794Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194038014431744163",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194037944198123612",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:00:30.049Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194037944198123612",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194037892822077520",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T22:00:17.800Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194037892822077520",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1194037776778268732",
+      "channel_id": "979669124391272519",
+      "timestamp": "2024-01-08T21:59:50.133Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$help",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1194037776778268732",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1190066937028415518",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-12-28T23:01:08.162Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "lots of such messages on nodes: \n\"total size of proposal block parts exceeds maximum block bytes (1006464 > 1000000)\"\n\nis there a recommendation for updating max block bytes?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1189913582561927251",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1190066937028415518",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1164209541777457172",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-10-18T14:33:04.727Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "do your fixes still work for 2.5.2 then I manually apply them",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1164201962007449731",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1164209541777457172",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1164167758288801833",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-10-18T11:47:02.767Z",
+      "edited_timestamp": "2023-10-18T11:47:11.269Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "does it include the fix for the iavl asynchronicity issue?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1164167758288801833",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1164167622393331802",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-10-18T11:46:30.367Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "should normal nodes be upgraded to 2.5.2 or is 2.5.1 fine for them?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1164167622393331802",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1164165817932456007",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-10-18T11:39:20.150Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "damn nice",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1164165817932456007",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1138741542278922331",
+      "channel_id": "976145389814157322",
+      "timestamp": "2023-08-09T07:52:20.474Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I think we should move away from single project/team funding and better to fund TFL to run RFPs for project groups. \n\nE.g. look at how neutron is selecting audit vendors for their chain. It’s not based on clout but based on metrics and deliverables.\n\nTerra is like the Wild West and while we don’t have any kind of set rules like a constitution, many don’t follow basic structure like vesting, milestones, deliverables, RoI or Public Good.\n\nAnd we are setting precedent after precedent that it is okay for us.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1138741542278922331",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1138489395717099520",
+      "channel_id": "979669124391272519",
+      "timestamp": "2023-08-08T15:10:24.049Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1138489395717099520",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1130828819926880256",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-07-18T11:50:00.454Z",
+      "edited_timestamp": "2023-07-18T11:50:32.659Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I think \"v2.4\", please correct me if I am wrong. That is the name here: https://station.terra.money/proposal/phoenix-1/4737",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1128516641706217633",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1130828819926880256",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1116540358445240320",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-06-09T01:32:45.770Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What does that mean? \n\"This update is not consensus breaking. However, the bug and vulnerability during upgrade is consensus breaking.\" So the consensus can be broken until we have 33% VP with the new version?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1116505574021017601",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1116540358445240320",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1100466771972079758",
+      "channel_id": "979669124391272519",
+      "timestamp": "2023-04-25T17:02:04.122Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1100466771972079758",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1100440145662066688",
+      "channel_id": "979669124391272519",
+      "timestamp": "2023-04-25T15:16:15.915Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0 <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1100440145662066688",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1100440001382199346",
+      "channel_id": "979669124391272519",
+      "timestamp": "2023-04-25T15:15:41.516Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$help",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1100440001382199346",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1100437726517543073",
+      "channel_id": "979669124391272519",
+      "timestamp": "2023-04-25T15:06:39.146Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/1100437726517543073",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "1098490716709191731",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-04-20T06:09:55.834Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "😂  jk",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1098490716709191731",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1098490695498608660",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-04-20T06:09:50.777Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "<@394997549452492802> y u always need to break lcd api?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1098490695498608660",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1098488685017698315",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-04-20T06:01:51.441Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "its on",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1098488685017698315",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1098477543994175599",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-04-20T05:17:35.214Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "sorry I am still a noob, what tool is this?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1098477470375739482",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1098477543994175599",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1098475773758804051",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-04-20T05:10:33.157Z",
+      "edited_timestamp": "2023-04-20T05:11:09.619Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "for me it took only 1-2 min (for a normal node)",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1098475773758804051",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1098475649099907214",
+      "channel_id": "976143718786682913",
+      "timestamp": "2023-04-20T05:10:03.436Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "does it take differently long between nodes and validators?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1098475649099907214",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1095339201286910104",
+      "channel_id": "976145389814157322",
+      "timestamp": "2023-04-11T13:26:56.005Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "I have counted abstain votes as not voting, as it is an issue that we have more abstains than yes votes.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1095338499378516050",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1095339201286910104",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1095087139210920117",
+      "channel_id": "976145389814157322",
+      "timestamp": "2023-04-10T20:45:19.723Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What is up with all the validators? 106 not voting. Show some flag and vote yes or no.\n\nVoting abstain shows either that the prop is not convincing, or you are playing the validator game of \"best not make any decision\".\n\nThe ask size was increased (in LUNA amount) from the last prop and the scope is kept the same. An interesting address (terra1...4xws) vetoed the last prop and I would guess that the vote would be the same today.\n\nHere are the reasons why I vote NO, as I don't see a way to attract enough liquidity and users for real privacy based on the current market data. 24k RED-LUNA liquidity, ~6500 $ Protocol TVL, not a high usage. https://commonwealth.im/terra/discussion/10567-revised-redacted-grant-proposal?comment=58205\n\nVote YES or NO here: https://station.terra.money/proposal/phoenix-1/4714",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1095087139470970880/image.png?ex=6b17c39f&is=6b16721f&hm=bf52f5d9fa80d5c11131a3266841c2112d3624d5aaa4140b1c49ea4cf4ca9a1f&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1095087139210920117",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1095080765437517954",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-04-10T20:20:00.097Z",
+      "edited_timestamp": "2023-04-10T20:29:39.368Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "What is up with all the validators? 106 not voting. Show some flag and vote yes or no.\n\nVoting abstain shows either that the prop is not convincing, or you are playing the validator game of \"best not make any decision\".\n\nThe ask size was increased (in LUNA amount) from the last prop and the scope is kept the same. An interesting address (terra1...4xws) vetoed the last prop and I would guess that the vote would be the same today.\n\nHere are the reasons why I vote NO, as I don't see a way to attract enough liquidity and users for real privacy based on the current market data. 24k RED-LUNA liquidity, ~6500 $ Protocol TVL, not a high usage. https://commonwealth.im/terra/discussion/10567-revised-redacted-grant-proposal?comment=58205\n\nVote YES or NO here: https://station.terra.money/proposal/phoenix-1/4714",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976127575158042650/1095080765626273883/image.png?ex=6b17bdb0&is=6b166c30&hm=7b0856a384ccef946db45f481db5e96db585e38878675e0202bdb4136a8c32dd&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1095080765437517954",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1080390840775618631",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-03-01T07:27:29.132Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": ".:: ERIS | Vote and Earn!\n\nDear validators,\n\nit is time to vote again! \n\nNot on a governance proposal, but on your own delegations from ERIS Protocol.\n\nWe have launched the first market based delegation framework and you can participate and receive more delegations.\n\nIt is simple and you will still be able to get the best-in-class LSD APY while locking funds:\n\n1. Get ampLUNA\n2. Lock ampLUNA\n3. Cast Vote for yourself\n\nhttps://www.erisprotocol.com/terra/amp-governance/delegations\n\nVote until Sunday the 5th to be included in the epoch of March.\nYou can even get a small bonus for voting!\nhttps://coinhall.org/rewards/terra1pdzegx9kldlztr22yxh4mtn4quh78rm6vs2cky388fz8u39s5tesu9wthv\n\nIf you are not yet listed in our validators list, please contact me.\n\nBest regards\nERIS Protocol Team\n\nTG: https://t.me/philipp_erisprotocol\nTwitter: https://twitter.com/eris_protocol\nURL: www.erisprotocol.com",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1080390840775618631",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067553202414829669",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-24T21:15:17.635Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "https://tenor.com/view/worstdealever-gif-23135064",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://tenor.com/view/worstdealever-gif-23135064",
+          "description": ""
+        }
+      ],
+      "referenced_message_id": "1067544402744061972",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067553202414829669",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067544315116666921",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-24T20:39:58.738Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "thank you vini!",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1067544248200736878",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067544315116666921",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067512755801829416",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-24T18:34:34.411Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Can someone send me 10 k+ testnet luna to terra1l86ytzn2mt0h3t2sw7wks4amxvzfhw7xuv7unr? I need to test things around with proposals and need to fund them regularly.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067512755801829416",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067092474541117521",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-23T14:44:31.550Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Thank you, proposal is passing!",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067092474541117521",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067092031651983410",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-23T14:42:45.957Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "😄",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067092031651983410",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067091697797955666",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-23T14:41:26.360Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Jared has just deposited the funds.\n\nhttps://station.terra.money/proposal/pisco-1/57\n\n<@313971503945482240> <@456226577798135808> <@406845516266209280>\n\nCan you vote for the prop on testnet?\nI am checking if CW20 transfers can be executed through governance.",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Station",
+          "url": "https://station.terra.money/proposal/pisco-1/57",
+          "description": "Station is a web application to interact with Terra Core and other supported chains."
+        }
+      ],
+      "referenced_message_id": "1067089739359985784",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067091697797955666",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1067089739359985784",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-01-23T14:33:39.432Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hi all,\n\ncan someone deposit 512 LUNA on Testnet into this proposal: https://station.terra.money/proposal/pisco-1/57\nWe want to check if the governance has access to CW20 tokens that has been sent to the community pool address.\n\nBest Philipp",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1067089739359985784",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1050023809958297650",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-12-07T12:19:44.793Z",
+      "edited_timestamp": "2022-12-07T12:19:53.700Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hey Mb, \n\nour marketing calculation is based on quotes we have received from candidates that were perfectly fitting (ex-stader, ex-prism). It includes creating a marketing strategy, setup a user activation strategy, daily user interaction, community growth and includes multiple people. And in our honest opinion we would have spent more than that, as right now Terra is quite empty, so user acquisition will be very difficult in the current market and with the Terra branding.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1050013992896172062",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1050023809958297650",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1049748671702499389",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-12-06T18:06:26.721Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "We are live now: https://twitter.com/i/spaces/1OwxWwDyknwxQ?s=20",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1049748671702499389",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1046810550052593736",
+      "channel_id": "976143718786682913",
+      "timestamp": "2022-11-28T15:31:23.932Z",
+      "edited_timestamp": "2022-11-28T15:31:37.732Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "any way to get a terra testnet node up and running? Polkachu's testnet state sync is currently not working.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1046810550052593736",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1046808763149066400",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-11-28T15:24:17.901Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "all good",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1046807903841046558",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/1046808763149066400",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "1046806543116550155",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-11-28T15:15:28.604Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "normal CW20 relays are much cheaper: https://finder.terra.money/mainnet/address/terra1e0mrzy8077druuu42vs0hu7ugguade0cj65dgtauyaw4gsl4kv0qtdf2au\nThese are mostly to kujira.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1037204392677490698",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/1046806543116550155",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "1039304140922302494",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T22:23:36.533Z",
+      "edited_timestamp": "2022-11-07T22:24:00.099Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "👍🏻  okay, but this should fix the issue, that all requests through terra station and wallet connect do not work with the lower fee.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039304140922302494",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1039303341697675284",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T22:20:25.983Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "insufficient fees; got: 3399uluna required: 33990uluna: insufficient fee",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039303341697675284",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1039303319513997403",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T22:20:20.694Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "hit withdraw rewards",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039303319513997403",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1039303303802134590",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T22:20:16.948Z",
+      "edited_timestamp": "2022-11-07T22:20:57.532Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "same issue in terra station",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039303303802134590",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1039303294784372877",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T22:20:14.798Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "https://station.terra.money/rewards",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Terra Station",
+          "url": "https://station.terra.money/rewards",
+          "description": "Terra Station is a web application to interact with Terra Core."
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039303294784372877",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1039303030832648303",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T22:19:11.867Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "same issue",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1039293625504374875",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039303030832648303",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1039269398055235644",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-11-07T20:05:33.188Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Okay, so the endpoint https://phoenix-fcd.terra.dev/v1/txs/gas_prices has 0.015, but when using that price: insufficient fees; got: 13453uluna required: 134526uluna: insufficient fee",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1039269398055235644",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1031929074869862551",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-10-18T13:57:43.764Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hi all eris whitelisted validators,\n\nit would be great if you could setup the package filters as described in the referenced post. We do not expect high volume or infra load as we need it for some more stable testing.\n\nWhile we push for ICS20 adoption, this will help the Terra and Cosmos ecosystem, by allowing transfers of any CW20 token between chains in the future without needing projects on setting it up.\n\n<@400514913505640451> , <@146800061689495552> , <@737632895715246161> , <@870815090650263653> , <@828271729834459217> , <@394997549452492802> , <@214122148539662337> , <@550381559145037864> , <@228191281761746944> , <@696186010328891392> , <@743120422555353128> , <@392674350039564297> , <@690929632634994798> \n\nBest Philipp",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1031914015443660840",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/1031929074869862551",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "1031927694092423309",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-10-18T13:52:14.561Z",
+      "edited_timestamp": "2022-10-18T13:52:26.614Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Yeah I am doing that, could you still please allow the packages for better testing? We do not expect high transfer counts and infra load right now.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1031922707345981500",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/1031927694092423309",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "1031921880455721030",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-10-18T13:29:08.482Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Yeah I understand, that is why we will be using some of the Builder Mining Allocation if our application will be approved to run the infra, and try to get our whitelisted validators to support us. The only incentives I can provide you right now is, that you can fill out our application form and onboard you with the next wave.\n\nBut I also think, that this has a big advantage for the whole Terra Ecosystem, when CW20 can be imported / exported and I want to set it up, so that it is not project specific, but all chains at once, so nobody needs to redo all the work of setting it up and integrating it into their application.\n\nI think not funding relayers by some incentives is the biggest drawdown of IBC right now, and I think connected chains should commit funds to secure a stable relaying operation.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1031920342232469595",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/1031921880455721030",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "1031914015443660840",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-10-18T12:57:53.317Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hey all relayers. \n\nWe are currently working on bringing ampLuna to all cosmos chains. And it would be awesome if you could also setup your relaying operation for any CW20 ICS-20 Token Transfer.\n\nIn the first iteration we have onboarded transfers from Terra to: Kujira, Osmosis, Juno\n\nThese are the package filters, I will update it regularly, as we will add on more and more chains and also bring other amp[TOKEN]s back to Terra. While right now we are using our own deployment of the ICS-20 contract, we plan to transfer it to governance and open up any CW20 token to use it. That means all projects can use this ibc-ics20 soon without too much setup and bring their tokens to other chains. The package filters will be the same for all CW20 transferred out of Terra. \n\nWhile I also tried setting up CW20 transfers to Terra Classic, there is an issue with the IBC version on Terra Classic and with the next update in december it will probably be available.\n\nI have some small relayers running, but this is far from volume ready and would be really awesome if you could also add it to your hermes config.\n\nTransfers can be tested here: https://ics20-transfers.bridge-web-app.pages.dev/ , big thank you <@514341581554319361> for the integration!\n\nid = 'phoenix-1'\n# CW20 to Osmosis\n['wasm.terra1e0mrzy8077druuu42vs0hu7ugguade0cj65dgtauyaw4gsl4kv0qtdf2au', 'channel-26'],\n# CW20 to Kujira\n['wasm.terra1e0mrzy8077druuu42vs0hu7ugguade0cj65dgtauyaw4gsl4kv0qtdf2au', 'channel-28'],\n# CW20 to Juno\n['wasm.terra1e0mrzy8077druuu42vs0hu7ugguade0cj65dgtauyaw4gsl4kv0qtdf2au', 'channel-32'],\n# Juno-CW20 on Terra to Juno\n['transfer', 'channel-33'], \n\nid = 'kaiyo-1'\n# Terra-CW20 on Kujira to Terra\n['transfer', 'channel-36'], \n\nid = 'juno-1'\n# Terra-CW20 on Juno to Terra\n['transfer', 'channel-153'], \n# CW20 to Terra\n['wasm.juno1v4887y83d6g28puzvt8cl0f3cdhd3y6y9mpysnsp3k8krdm7l6jqgm0rkn','channel-154']\n\nid = 'osmosis-1'\n# Terra-CW20 on Osmosis to Terra\n['transfer', 'channel-341'],",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/1031914015443660840",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "1030582870646984814",
+      "channel_id": "976143718786682913",
+      "timestamp": "2022-10-14T20:48:23.666Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "ps who audited the code 😂",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1030581700029325373",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1030582870646984814",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1030581791255449730",
+      "channel_id": "976143718786682913",
+      "timestamp": "2022-10-14T20:44:06.319Z",
+      "edited_timestamp": "2022-10-14T20:44:29.849Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "man dont give me heart attacks 😂",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1030581700029325373",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/1030581791255449730",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "1021809297006534702",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-09-20T15:45:20.705Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "<@400514913505640451> <@263895744556040192> - is there some news about the gas price reduction? I would really prefer .007 luna. Currently a lot of small defi operations already cost 0,5 - 1 $ or more. And we need to bring more transactions to Terra without being too cheap for spam attacks.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1009501821699620907",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1021809297006534702",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "988910074749681674",
+      "channel_id": "976143085719400489",
+      "timestamp": "2022-06-21T20:55:34.881Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "There seems to be an issue with the pisco-lcd",
+      "attachments": [
+        {
+          "filename": "unknown.png",
+          "url": "https://cdn.discordapp.com/attachments/976143085719400489/988910074133114900/unknown.png?ex=6b17c606&is=6b167486&hm=07056e8b8fa96d628f494d5f8de2e438553e31be15ffda802f35229959fbce92&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143085719400489/988910074749681674",
+      "channel_name": "issues"
+    },
+    {
+      "id": "983817101162737705",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-07T19:37:55.355Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Hi all, \n\nI'm Philipp from Eris Protocol, and we are just in progress for starting our first onboarding round of new validators to our liquid staking protocol. Here is the application form - we did not want to rush it out and you have 10 days to fill it out:\nhttps://forms.gle/C1SodiUfUS6Bh9K27\n\nIf you have any questions, please let me know.\n\nBest Philipp",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "ERIS - Amplified LUNA - Terra 2 Validator application - Round 1",
+          "url": "https://forms.gle/C1SodiUfUS6Bh9K27",
+          "description": "We received a lot of requests from validators new and old in the community to be onboarded as whitelisted validators on our Liquid Staking Protocol. To streamline the process for us choosing the right validator we would like you to fill out this application.\n\nLiquid staking is a protocol benefitial "
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/983817101162737705",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "980761917717106728",
+      "channel_id": "976143280800661524",
+      "timestamp": "2022-05-30T09:17:42.859Z",
+      "edited_timestamp": "2022-05-30T09:18:19.671Z",
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "but 4 validators with each 25% will be a lot harder (100% voting power). Or is it really enough to just have validators with a total of more than 33% voting power to go offline?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143280800661524/980761917717106728",
+      "channel_name": "validator-architecture"
+    },
+    {
+      "id": "980759294591000586",
+      "channel_id": "976143280800661524",
+      "timestamp": "2022-05-30T09:07:17.457Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "Wouldn't it be possible to disallow new delegations to a validator that has more than 25% voting power? Sure they can reach more than 25% by others undelegating, but would reduce the risk of a chain halt like on testnet.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976143280800661524/980759294591000586",
+      "channel_name": "validator-architecture"
+    },
+    {
+      "id": "980561854483025980",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T20:02:44.067Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980561854483025980",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980561826527985674",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T20:02:37.402Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980561826527985674",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980543524913156187",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T18:49:53.957Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980543524913156187",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980499041177702450",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T15:53:08.208Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980499041177702450",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980498346387050596",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T15:50:22.557Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$terravaloper13fkxypqa0e3lvzu2fay7mslc2xsghv26a3a7jl <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980498346387050596",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980498202824417381",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T15:49:48.329Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$help",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980498202824417381",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980497928038789180",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T15:48:42.815Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$help",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980497928038789180",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980497884086681620",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T15:48:32.336Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status <@690642399222825031>",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980497884086681620",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980482103521198170",
+      "channel_id": "979669124391272519",
+      "timestamp": "2022-05-29T14:45:49.956Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "$status",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/979669124391272519/980482103521198170",
+      "channel_name": "🚀│mainnet-bot"
+    },
+    {
+      "id": "980399149734301816",
+      "channel_id": "976127575158042646",
+      "timestamp": "2022-05-29T09:16:12.232Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042646/980399149734301816",
+      "channel_name": "👋🏼│newcomers"
+    },
+    {
+      "id": "979635041128816680",
+      "channel_id": "976127575158042646",
+      "timestamp": "2022-05-27T06:39:54.544Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "690642399222825031",
+        "username": "0xphilipp",
+        "global_name": "0xPhilipp"
+      },
+      "content": "",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042646/979635041128816680",
+      "channel_name": "👋🏼│newcomers"
+    }
+  ]
+}

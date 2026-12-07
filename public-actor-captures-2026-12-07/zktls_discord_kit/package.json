@@ -1,0 +1,10 @@
+{
+  "name": "terra-zktls-discord-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@reclaimprotocol/attestor-core": "^5.2.0",
+    "@reclaimprotocol/tls": "^5.2.0"
+  }
+}

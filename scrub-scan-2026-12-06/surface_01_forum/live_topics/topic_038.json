@@ -1,0 +1,862 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 122,
+        "name": null,
+        "username": "rose",
+        "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+        "created_at": "2026-07-16T09:59:27.653Z",
+        "cooked": "<p>This chain upgrade contains important upgrades for blockchain stability and security.</p>\n<p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\" class=\"inline-onebox\">Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p>\n<p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9<br>\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8<br>\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0</p>\n<p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4849\">Proposal 4849</a><br>\n<strong>Upgrade height:</strong> 22,050,000<br>\n<strong>Estimated Time:</strong>  24/07/26 12:30 UTC - block height 22,050,000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/22055000\" class=\"inline-onebox\">Mintscan</a>)</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2026-07-17T07:36:19.556Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 106,
+        "reads": 8,
+        "readers_count": 7,
+        "score": 591.6,
+        "yours": false,
+        "topic_id": 38,
+        "topic_slug": "terra-chain-upgrade-2-20-0",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 5,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0",
+            "internal": false,
+            "reflection": false,
+            "title": "Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub",
+            "clicks": 44
+          },
+          {
+            "url": "https://www.mintscan.io/terra/proposals/4849",
+            "internal": false,
+            "reflection": false,
+            "title": "Mintscan",
+            "clicks": 35
+          },
+          {
+            "url": "https://www.mintscan.io/terra/block/22055000",
+            "internal": false,
+            "reflection": false,
+            "title": "Mintscan",
+            "clicks": 31
+          }
+        ],
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2
+          }
+        ],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 7,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/terra-chain-upgrade-2-20-0/38/1",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      },
+      {
+        "id": 123,
+        "name": null,
+        "username": "alaswad",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/df705f/{size}.png",
+        "created_at": "2026-07-18T16:19:12.377Z",
+        "cooked": "<p>good luck terra army</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 2,
+        "updated_at": "2026-07-18T16:19:12.377Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 7,
+        "readers_count": 6,
+        "score": 1.4,
+        "yours": false,
+        "topic_id": 38,
+        "topic_slug": "terra-chain-upgrade-2-20-0",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 67,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/terra-chain-upgrade-2-20-0/38/2",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      }
+    ],
+    "stream": [
+      122,
+      123
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      143
+    ],
+    [
+      2,
+      141
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "LIQUIDITY ALLIANCE RECALIBRATION: Removal of WBTC.axl-WBTC.osmo single asset pool",
+      "id": 30,
+      "title": "LIQUIDITY ALLIANCE RECALIBRATION: Removal of WBTC.axl-WBTC.osmo single asset pool",
+      "slug": "liquidity-alliance-recalibration-removal-of-wbtc-axl-wbtc-osmo-single-asset-pool",
+      "posts_count": 16,
+      "reply_count": 10,
+      "highest_post_number": 18,
+      "image_url": null,
+      "created_at": "2026-03-05T22:45:03.500Z",
+      "last_posted_at": "2026-03-13T22:36:45.972Z",
+      "bumped": true,
+      "bumped_at": "2026-03-13T22:36:45.972Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Summary \nThis proposal removes WBTC.axl\u2013WBTC.osmo from the Liquidity Alliance incentive program. \nThe goal is to stop liquidity extraction, reduce persistent sell pressure on LUNA, and redirect incentives toward Terra-al&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 1,
+          "name": "liquidity",
+          "slug": "liquidity"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 432,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 62,
+            "username": "PhoenixPinion",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/phoenixpinion/{size}/49_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 10,
+            "username": "Unhappy",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/unhappy/{size}/31_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 23,
+            "username": "dragon",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/dragon/{size}/50_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 12,
+            "username": "NoPeace4u",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/nopeace4u/{size}/30_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Phoenix Foundation: community selection of a fifth director and future appointments",
+      "id": 70,
+      "title": "Phoenix Foundation: community selection of a fifth director and future appointments",
+      "slug": "phoenix-foundation-community-selection-of-a-fifth-director-and-future-appointments",
+      "posts_count": 11,
+      "reply_count": 4,
+      "highest_post_number": 11,
+      "image_url": null,
+      "created_at": "2026-11-03T02:27:15.619Z",
+      "last_posted_at": "2026-11-06T23:47:41.169Z",
+      "bumped": true,
+      "bumped_at": "2026-11-06T23:47:41.169Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Phoenix Foundation: community selection of a fifth director and future appointments \nI propose that Terra governance select a fifth Phoenix Foundation director through open nominations and separate candidate votes. The r&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 11,
+      "views": 262,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Upgrade Terra to v2.23.0",
+      "id": 59,
+      "title": "Upgrade Terra to v2.23.0",
+      "slug": "upgrade-terra-to-v2-23-0",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-10-24T07:22:48.446Z",
+      "last_posted_at": "2026-10-24T07:22:48.471Z",
+      "bumped": true,
+      "bumped_at": "2026-10-24T07:22:48.471Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Summary\nThis proposal upgrades Terra to v2.23.0, introducing major dependency updates, improvements to IBC infrastructure, and additional security and stability enhancements. \nIt also removes three incorrectly classified&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 114,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Terra BD &amp; Growth Program: for discussion and to be read in conjunction with earlier proposal 24/1",
+      "id": 23,
+      "title": "Terra BD & Growth Program: for discussion and to be read in conjunction with earlier proposal 24/1",
+      "slug": "terra-bd-growth-program-for-discussion-and-to-be-read-in-conjunction-with-earlier-proposal-24-1",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-01-27T04:35:14.587Z",
+      "last_posted_at": "2026-01-27T04:35:14.711Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T04:35:14.711Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Terra BD &amp; Growth Program: for discussion. \nStrategic Pools + Competition Pools + Terra Pulse \nPart 1 \u2014 TL;DR \nThis is the business development companion to Proposal 1 (mechanics) posted on the forum by the same author. &hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 93,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Sustainable tokenomics and building on revenue generating POL deployment",
+      "id": 28,
+      "title": "Sustainable tokenomics and building on revenue generating POL deployment",
+      "slug": "sustainable-tokenomics-and-building-on-revenue-generating-pol-deployment",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2026-02-21T14:52:43.946Z",
+      "last_posted_at": "2026-02-26T12:43:12.198Z",
+      "bumped": true,
+      "bumped_at": "2026-02-26T12:43:12.198Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Proposal: Automated Burn &amp; Compound Mechanism with Inflation Adjustments\nOverview\nThis proposal builds upon the existing community pool deployment in the ampLUNA/USDC and LUNA/ampLUNA liquidity pools. Its primary objecti&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 1,
+          "name": "liquidity",
+          "slug": "liquidity"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 218,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 10,
+            "username": "Unhappy",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/unhappy/{size}/31_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": 2,
+      "name": "software-upgrade",
+      "slug": "software-upgrade"
+    }
+  ],
+  "tags_descriptions": {},
+  "fancy_title": "Terra Chain Upgrade 2.20.0",
+  "id": 38,
+  "title": "Terra Chain Upgrade 2.20.0",
+  "posts_count": 2,
+  "created_at": "2026-07-16T09:59:27.586Z",
+  "views": 408,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2026-07-18T16:19:12.377Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "terra-chain-upgrade-2-20-0",
+  "category_id": 5,
+  "word_count": 98,
+  "deleted_at": null,
+  "user_id": 7,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_38",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 7,
+        "username": "rose",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      },
+      {
+        "id": 67,
+        "username": "alaswad",
+        "name": null,
+        "avatar_template": "/letter_avatar_proxy/v4/letter/a/df705f/{size}.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 7,
+      "username": "rose",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png"
+    },
+    "last_poster": {
+      "id": 67,
+      "username": "alaswad",
+      "name": null,
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/df705f/{size}.png"
+    },
+    "links": [
+      {
+        "url": "https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0",
+        "title": "Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 44,
+        "user_id": 7,
+        "domain": "github.com",
+        "root_domain": "github.com"
+      },
+      {
+        "url": "https://www.mintscan.io/terra/proposals/4849",
+        "title": "Mintscan",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 35,
+        "user_id": 7,
+        "domain": "www.mintscan.io",
+        "root_domain": "mintscan.io"
+      },
+      {
+        "url": "https://www.mintscan.io/terra/block/22055000",
+        "title": "Mintscan",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 31,
+        "user_id": 7,
+        "domain": "www.mintscan.io",
+        "root_domain": "mintscan.io"
+      }
+    ]
+  },
+  "bookmarks": [],
+  "_all_posts_hydrated": [
+    {
+      "id": 122,
+      "name": null,
+      "username": "rose",
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+      "created_at": "2026-07-16T09:59:27.653Z",
+      "cooked": "<p>This chain upgrade contains important upgrades for blockchain stability and security.</p>\n<p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\" class=\"inline-onebox\">Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p>\n<p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9<br>\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8<br>\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0</p>\n<p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4849\">Proposal 4849</a><br>\n<strong>Upgrade height:</strong> 22,050,000<br>\n<strong>Estimated Time:</strong>  24/07/26 12:30 UTC - block height 22,050,000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/22055000\" class=\"inline-onebox\">Mintscan</a>)</p>",
+      "post_number": 1,
+      "post_type": 1,
+      "posts_count": 2,
+      "updated_at": "2026-07-17T07:36:19.556Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 106,
+      "reads": 8,
+      "readers_count": 7,
+      "score": 591.6,
+      "yours": false,
+      "topic_id": 38,
+      "topic_slug": "terra-chain-upgrade-2-20-0",
+      "display_username": null,
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 5,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "link_counts": [
+        {
+          "url": "https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0",
+          "internal": false,
+          "reflection": false,
+          "title": "Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub",
+          "clicks": 44
+        },
+        {
+          "url": "https://www.mintscan.io/terra/proposals/4849",
+          "internal": false,
+          "reflection": false,
+          "title": "Mintscan",
+          "clicks": 35
+        },
+        {
+          "url": "https://www.mintscan.io/terra/block/22055000",
+          "internal": false,
+          "reflection": false,
+          "title": "Mintscan",
+          "clicks": 31
+        }
+      ],
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [
+        {
+          "id": 2,
+          "count": 2
+        }
+      ],
+      "moderator": true,
+      "admin": true,
+      "staff": true,
+      "user_id": 7,
+      "hidden": false,
+      "trust_level": 2,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/terra-chain-upgrade-2-20-0/38/1",
+      "reactions": [
+        {
+          "id": "heart",
+          "type": "emoji",
+          "count": 2
+        }
+      ],
+      "current_user_reaction": null,
+      "reaction_users_count": 2,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null,
+      "can_vote": false
+    },
+    {
+      "id": 123,
+      "name": null,
+      "username": "alaswad",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/a/df705f/{size}.png",
+      "created_at": "2026-07-18T16:19:12.377Z",
+      "cooked": "<p>good luck terra army</p>",
+      "post_number": 2,
+      "post_type": 1,
+      "posts_count": 2,
+      "updated_at": "2026-07-18T16:19:12.377Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 0,
+      "reads": 7,
+      "readers_count": 6,
+      "score": 1.4,
+      "yours": false,
+      "topic_id": 38,
+      "topic_slug": "terra-chain-upgrade-2-20-0",
+      "display_username": null,
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 1,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": false,
+      "admin": false,
+      "staff": false,
+      "user_id": 67,
+      "hidden": false,
+      "trust_level": 1,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/terra-chain-upgrade-2-20-0/38/2",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "terraRes": {
+    "peerId": -1767997115,
+    "total": 25,
+    "deleted": [],
+    "edited": [
+      {
+        "mid": 220407,
+        "status": "PRESENT",
+        "date": "2025-03-29T14:33:10.000Z",
+        "edit_date": "2025-03-29T15:41:37.000Z",
+        "from_id": 554547296,
+        "text": "I dont buy the: token price down >> people are selling inflation argument, any more this happens on any other chain. Atom down 60% and Neutron 90% (no inflation) over a year, both "
+      },
+      {
+        "mid": 226639,
+        "status": "PRESENT",
+        "date": "2025-10-02T11:23:36.000Z",
+        "edit_date": "2025-10-02T11:37:01.000Z",
+        "from_id": 1571816874,
+        "text": "They have commited a good amount of \u201aairdrop\u2018 / \u201aincentives\u2018 for tla locks. \n\nMore projects is also good for the competition in the project section."
+      },
+      {
+        "mid": 229516,
+        "status": "PRESENT",
+        "date": "2025-12-06T15:23:42.000Z",
+        "edit_date": "2025-12-06T15:40:06.000Z",
+        "from_id": 1571816874,
+        "text": "OTC Portal has a more specific / complex setup (permissioned OTC creation), while Boostdao is permissionless for OTCs, simpler to setup. We are also thinking about providing some v"
+      },
+      {
+        "mid": 230419,
+        "status": "PRESENT",
+        "date": "2025-12-09T12:26:29.000Z",
+        "edit_date": "2025-12-09T12:26:45.000Z",
+        "from_id": 1571816874,
+        "text": "5-6 wallets, think it was around 1-1.5% profit they made, which is an efficient OTC for Terra. Often Market Makers charge much more fees."
+      },
+      {
+        "mid": 237765,
+        "status": "PRESENT",
+        "date": "2026-06-22T10:27:40.000Z",
+        "edit_date": "2026-06-22T10:28:06.000Z",
+        "from_id": 1571816874,
+        "text": "I think this is a ui display issue"
+      },
+      {
+        "mid": 245725,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:19:04.000Z",
+        "edit_date": "2026-11-25T01:54:17.000Z",
+        "from_id": 1571816874,
+        "text": "I answered that already somewhere, you will need to search the answer"
+      },
+      {
+        "mid": 245729,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:20:00.000Z",
+        "edit_date": "2026-11-25T00:20:09.000Z",
+        "from_id": 5169186790,
+        "text": "\u201cProbably\u201d doesn\u2019t require a wild inversion to get to where we are now"
+      },
+      {
+        "mid": 245714,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:10:12.000Z",
+        "edit_date": "2026-11-25T13:17:23.000Z",
+        "from_id": 5169186790,
+        "text": "I have no fear being one voice against many. \n\nI am right.\n\nYou refused to follow a proactive collegiate path\n\nYou were advised at least twice that your props could not achieve wha"
+      },
+      {
+        "mid": 245705,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:48:16.000Z",
+        "edit_date": "2026-11-24T23:48:32.000Z",
+        "from_id": 1672013879,
+        "text": "Whoever posts the prop and whoever votes for it, will cause it."
+      },
+      {
+        "mid": 245665,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:37:19.000Z",
+        "edit_date": "2026-11-24T23:37:44.000Z",
+        "from_id": 1672013879,
+        "text": "And now \u201cPhilipp is pressured to resign\u201d. \ud83d\ude02"
+      },
+      {
+        "mid": 245618,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:15:53.000Z",
+        "edit_date": "2026-11-24T23:16:09.000Z",
+        "from_id": 554547296,
+        "text": "You just banned a user. I dont see any warnings given to them first. \n\nIf you are going to play admin, then please try to be professional."
+      },
+      {
+        "mid": 245379,
+        "status": "PRESENT",
+        "date": "2026-11-24T22:15:59.000Z",
+        "edit_date": "2026-11-24T22:21:38.000Z",
+        "from_id": 554547296,
+        "text": "Yes but you are paraphrasing oc. \n\nThe mechanism provided to exercise this 'ultimate decision and veto power' is the power to defund PF."
+      },
+      {
+        "mid": 242503,
+        "status": "PRESENT",
+        "date": "2026-11-08T00:44:46.000Z",
+        "edit_date": "2026-11-08T02:00:51.000Z",
+        "from_id": 554547296,
+        "text": "Estima is coming which enables prediction market & maturities as future projects. https://t.me/c/1767997115/242474"
+      },
+      {
+        "mid": 245331,
+        "status": "PRESENT",
+        "date": "2026-11-24T21:56:57.000Z",
+        "edit_date": "2026-11-24T21:57:08.000Z",
+        "from_id": 1942506174,
+        "text": "Right but would it interest you to know that Vini may have actually been paid more than Phil overall, considering the security deal at end of 2022, + all the audit grants + salary"
+      }
+    ],
+    "items": [
+      {
+        "mid": 216838,
+        "status": "PRESENT",
+        "date": "2025-01-29T10:21:54.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "Testing the Ignite OTC desk and listed a Galactic Punk. https://fxtwitter.com/galactic_punks/status/1884545930927472969"
+      },
+      {
+        "mid": 220407,
+        "status": "PRESENT",
+        "date": "2025-03-29T14:33:10.000Z",
+        "edit_date": "2025-03-29T15:41:37.000Z",
+        "from_id": 554547296,
+        "text": "I dont buy the: token price down >> people are selling inflation argument, any more this happens on any other chain. Atom down 60% and Neutron 90% (no inflation) over a year, both "
+      },
+      {
+        "mid": 226639,
+        "status": "PRESENT",
+        "date": "2025-10-02T11:23:36.000Z",
+        "edit_date": "2025-10-02T11:37:01.000Z",
+        "from_id": 1571816874,
+        "text": "They have commited a good amount of \u201aairdrop\u2018 / \u201aincentives\u2018 for tla locks. \n\nMore projects is also good for the competition in the project section."
+      },
+      {
+        "mid": 226682,
+        "status": "PRESENT",
+        "date": "2025-10-02T14:04:59.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "For sure, is boost intern in here? Can\u2019t really tag him, but he probably can share more about their plan."
+      },
+      {
+        "mid": 229516,
+        "status": "PRESENT",
+        "date": "2025-12-06T15:23:42.000Z",
+        "edit_date": "2025-12-06T15:40:06.000Z",
+        "from_id": 1571816874,
+        "text": "OTC Portal has a more specific / complex setup (permissioned OTC creation), while Boostdao is permissionless for OTCs, simpler to setup. We are also thinking about providing some v"
+      },
+      {
+        "mid": 230418,
+        "status": "PRESENT",
+        "date": "2025-12-09T12:24:42.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "A whale or two seem to have snapped up the first few LUNA OTCs on Boost DAO\u2019s Ignite platform."
+      },
+      {
+        "mid": 230419,
+        "status": "PRESENT",
+        "date": "2025-12-09T12:26:29.000Z",
+        "edit_date": "2025-12-09T12:26:45.000Z",
+        "from_id": 1571816874,
+        "text": "5-6 wallets, think it was around 1-1.5% profit they made, which is an efficient OTC for Terra. Often Market Makers charge much more fees."
+      },
+      {
+        "mid": 237765,
+        "status": "PRESENT",
+        "date": "2026-06-22T10:27:40.000Z",
+        "edit_date": "2026-06-22T10:28:06.000Z",
+        "from_id": 1571816874,
+        "text": "I think this is a ui display issue"
+      },
+      {
+        "mid": 237766,
+        "status": "PRESENT",
+        "date": "2026-06-22T10:28:00.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "Somehow the price for fuel is not working sometimes. Think astroport not reporting it properly"
+      },
+      {
+        "mid": 241498,
+        "status": "PRESENT",
+        "date": "2026-10-27T13:40:07.000Z",
+        "edit_date": null,
+        "from_id": 554547296,
+        "text": "https://www.boostdao.io/ignite/permissionless-terra \ud83e\udd14\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f"
+      },
+      {
+        "mid": 245745,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:28:08.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "Yes and you can read the reasons here: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A272"
+      },
+      {
+        "mid": 245742,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:25:55.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "No again lying. I stated that I ask for an independent emergency supervisor making that decision."
+      },
+      {
+        "mid": 245735,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:23:02.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "https://t.me/c/1767997115/244246"
+      },
+      {
+        "mid": 245733,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:21:34.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "So let\u2019s get an independent review on the way that has access to the internal information \ud83d\udc4c"
+      },
+      {
+        "mid": 245725,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:19:04.000Z",
+        "edit_date": "2026-11-25T01:54:17.000Z",
+        "from_id": 1571816874,
+        "text": "I answered that already somewhere, you will need to search the answer"
+      },
+      {
+        "mid": 245729,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:20:00.000Z",
+        "edit_date": "2026-11-25T00:20:09.000Z",
+        "from_id": 5169186790,
+        "text": "\u201cProbably\u201d doesn\u2019t require a wild inversion to get to where we are now"
+      },
+      {
+        "mid": 245714,
+        "status": "PRESENT",
+        "date": "2026-11-25T00:10:12.000Z",
+        "edit_date": "2026-11-25T13:17:23.000Z",
+        "from_id": 5169186790,
+        "text": "I have no fear being one voice against many. \n\nI am right.\n\nYou refused to follow a proactive collegiate path\n\nYou were advised at least twice that your props could not achieve wha"
+      },
+      {
+        "mid": 245705,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:48:16.000Z",
+        "edit_date": "2026-11-24T23:48:32.000Z",
+        "from_id": 1672013879,
+        "text": "Whoever posts the prop and whoever votes for it, will cause it."
+      },
+      {
+        "mid": 245665,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:37:19.000Z",
+        "edit_date": "2026-11-24T23:37:44.000Z",
+        "from_id": 1672013879,
+        "text": "And now \u201cPhilipp is pressured to resign\u201d. \ud83d\ude02"
+      },
+      {
+        "mid": 245660,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:36:17.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "This gets to the crux of the matter. PFC developed boneLUNA. This is one of the reasons grudge against Philipp. ampLUNA is a more efficient LST.\n\nThere was the bOSMO exploit on Osm"
+      },
+      {
+        "mid": 245618,
+        "status": "PRESENT",
+        "date": "2026-11-24T23:15:53.000Z",
+        "edit_date": "2026-11-24T23:16:09.000Z",
+        "from_id": 554547296,
+        "text": "You just banned a user. I dont see any warnings given to them first. \n\nIf you are going to play admin, then please try to be professional."
+      },
+      {
+        "mid": 245379,
+        "status": "PRESENT",
+        "date": "2026-11-24T22:15:59.000Z",
+        "edit_date": "2026-11-24T22:21:38.000Z",
+        "from_id": 554547296,
+        "text": "Yes but you are paraphrasing oc. \n\nThe mechanism provided to exercise this 'ultimate decision and veto power' is the power to defund PF."
+      },
+      {
+        "mid": 242503,
+        "status": "PRESENT",
+        "date": "2026-11-08T00:44:46.000Z",
+        "edit_date": "2026-11-08T02:00:51.000Z",
+        "from_id": 554547296,
+        "text": "Estima is coming which enables prediction market & maturities as future projects. https://t.me/c/1767997115/242474"
+      },
+      {
+        "mid": 245331,
+        "status": "PRESENT",
+        "date": "2026-11-24T21:56:57.000Z",
+        "edit_date": "2026-11-24T21:57:08.000Z",
+        "from_id": 1942506174,
+        "text": "Right but would it interest you to know that Vini may have actually been paid more than Phil overall, considering the security deal at end of 2022, + all the audit grants + salary"
+      },
+      {
+        "mid": 245340,
+        "status": "PRESENT",
+        "date": "2026-11-24T21:58:23.000Z",
+        "edit_date": null,
+        "from_id": 1942506174,
+        "text": "if u have that report id like to see it"
+      }
+    ]
+  },
+  "erisRes": {
+    "peerId": -1410061465,
+    "total": 20,
+    "deleted": [],
+    "edited": [
+      {
+        "mid": 24172,
+        "status": "PRESENT",
+        "date": "2025-01-24T11:37:24.000Z",
+        "edit_date": "2025-01-24T11:39:20.000Z",
+        "from_id": 1571816874,
+        "text": "i havent had time to look fully into what they provide, but finally getting an LA lock marketplace is huge!"
+      },
+      {
+        "mid": 24173,
+        "status": "PRESENT",
+        "date": "2025-01-24T11:42:00.000Z",
+        "edit_date": "2025-01-24T17:38:18.000Z",
+        "from_id": 1672013879,
+        "text": "They\u2019ve got some decent features. I think you saw my thread about how we can pull NFTs from Enterprise staking with Ignite. Got some cool stuff for sure. I just like seeing new stu"
+      },
+      {
+        "mid": 24473,
+        "status": "PRESENT",
+        "date": "2025-01-31T22:08:47.000Z",
+        "edit_date": "2025-02-01T06:14:48.000Z",
+        "from_id": 1571816874,
+        "text": "If you checked out boost, let me know your opinion"
+      },
+      {
+        "mid": 25839,
+        "status": "PRESENT",
+        "date": "2025-02-15T15:53:48.000Z",
+        "edit_date": "2025-02-15T15:55:45.000Z",
+        "from_id": 1571816874,
+        "text": "please no larping, before TLA, a lot of incentives have been paid out to SWTH holders, very handsomly. I would expect that most of the locked up LUNA, was acquired at a close to 0 "
+      },
+      {
+        "mid": 30399,
+        "status": "PRESENT",
+        "date": "2025-11-22T14:36:44.000Z",
+        "edit_date": "2025-11-22T14:38:31.000Z",
+        "from_id": 1672013879,
+        "text": "Having looked at the PD Stewardship prop, there are loads of pools that are being incentivised (including FUEL-LUNA)."
+      },
+      {
+        "mid": 30401,
+        "status": "PRESENT",
+        "date": "2025-11-22T16:06:26.000Z",
+        "edit_date": "2025-11-22T16:20:03.000Z",
+        "from_id": 1571816874,
+        "text": "The pool has been listed as part of their terra deployment grant / agreement (we have just delayed listing them by 6 months and they agreed to migrate their liquidity to Terra). As"
+      },
+      {
+        "mid": 35297,
+        "status": "PRESENT",
+        "date": "2026-09-22T16:22:55.000Z",
+        "edit_date": "2026-09-22T16:36:13.000Z",
+        "from_id": 1672013879,
+        "text": "Maybe Boost DAO can cut its connection with Neutron."
+      },
+      {
+        "mid": 35298,
+        "status": "PRESENT",
+        "date": "2026-09-22T18:26:14.000Z",
+        "edit_date": "2026-09-23T02:07:19.000Z",
+        "from_id": 1146283965,
+        "text": "Anyone seen boostdao and rebel in the same room?\ud83e\udd23"
+      },
+      {
+        "mid": 35513,
+        "status": "PRESENT",
+        "date": "2026-10-04T07:54:34.000Z",
+        "edit_date": "2026-10-04T09:25:05.000Z",
+        "from_id": 1672013879,
+        "text": "It would be good if they could do a token migration to become a Terra token."
+      },
+      {
+        "mid": 35698,
+        "status": "PRESENT",
+        "date": "2026-10-15T00:00:41.000Z",
+        "edit_date": "2026-10-15T00:09:40.000Z",
+        "from_id": 1571816874,
+        "text": "We have asked every team for a roadmap back then and got some of them. But this could be renewed."
+      }
+    ],
+    "items": [
+      {
+        "mid": 24171,
+        "status": "PRESENT",
+        "date": "2025-01-24T11:35:53.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "oh wow, looks like it"
+      },
+      {
+        "mid": 24172,
+        "status": "PRESENT",
+        "date": "2025-01-24T11:37:24.000Z",
+        "edit_date": "2025-01-24T11:39:20.000Z",
+        "from_id": 1571816874,
+        "text": "i havent had time to look fully into what they provide, but finally getting an LA lock marketplace is huge!"
+      },
+      {
+        "mid": 24173,
+        "status": "PRESENT",
+        "date": "2025-01-24T11:42:00.000Z",
+        "edit_date": "2025-01-24T17:38:18.000Z",
+        "from_id": 1672013879,
+        "text": "They\u2019ve got some decent features. I think you saw my thread about how we can pull NFTs from Enterprise staking with Ignite. Got some cool stuff for sure. I just like seeing new stu"
+      },
+      {
+        "mid": 24470,
+        "status": "PRESENT",
+        "date": "2025-01-31T21:47:43.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "I havent checked it out yet, but heard Boost supports listing lock NFTs: https://www.boostdao.io/ignite/permissionless-terra"
+      },
+      {
+        "mid": 24473,
+        "status": "PRESENT",
+        "date": "2025-01-31T22:08:47.000Z",
+        "edit_date": "2025-02-01T06:14:48.000Z",
+        "from_id": 1571816874,
+        "text": "If you checked out boost, let me know your opinion"
+      },
+      {
+        "mid": 25839,
+        "status": "PRESENT",
+        "date": "2025-02-15T15:53:48.000Z",
+        "edit_date": "2025-02-15T15:55:45.000Z",
+        "from_id": 1571816874,
+        "text": "please no larping, before TLA, a lot of incentives have been paid out to SWTH holders, very handsomly. I would expect that most of the locked up LUNA, was acquired at a close to 0 "
+      },
+      {
+        "mid": 25840,
+        "status": "PRESENT",
+        "date": "2025-02-15T15:54:59.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "Ignite: https://www.boostdao.io/ignite/permissionless-terra"
+      },
+      {
+        "mid": 29971,
+        "status": "PRESENT",
+        "date": "2025-10-10T06:50:22.000Z",
+        "edit_date": null,
+        "from_id": 1571816874,
+        "text": "I just think the liquidity is not there yet as they are building it up a bit, so sells should most likely be done in multiple charges and not all at once."
+      },
+      {
+        "mid": 30398,
+        "status": "PRESENT",
+        "date": "2025-11-22T14:33:26.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "I\u2019d be surprised if Phoenix Foundation are incentivising this pool. Isn\u2019t it Boost DAO providing FUEL incentives?"
+      },
+      {
+        "mid": 30399,
+        "status": "PRESENT",
+        "date": "2025-11-22T14:36:44.000Z",
+        "edit_date": "2025-11-22T14:38:31.000Z",
+        "from_id": 1672013879,
+        "text": "Having looked at the PD Stewardship prop, there are loads of pools that are being incentivised (including FUEL-LUNA)."
+      },
+      {
+        "mid": 30400,
+        "status": "PRESENT",
+        "date": "2025-11-22T14:38:02.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "Maybe @philipp_erisprotocol can provide more details on the calculations, but it clearly looks like this is related to the title of the prop: Adding vote incentives based on tradin"
+      },
+      {
+        "mid": 30401,
+        "status": "PRESENT",
+        "date": "2025-11-22T16:06:26.000Z",
+        "edit_date": "2025-11-22T16:20:03.000Z",
+        "from_id": 1571816874,
+        "text": "The pool has been listed as part of their terra deployment grant / agreement (we have just delayed listing them by 6 months and they agreed to migrate their liquidity to Terra). As"
+      },
+      {
+        "mid": 31131,
+        "status": "PRESENT",
+        "date": "2026-01-12T01:10:13.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "I hear what you are saying. Not knowing does not mean it\u2019s definitely not happening. I think raising this issue with the individual teams could be useful."
+      },
+      {
+        "mid": 33629,
+        "status": "PRESENT",
+        "date": "2026-06-01T03:35:28.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "I get the feeling Boost DAO could be successful as the ecosystem grows. They seem to be charging fees for OTC trades. Theoretically this could come back to token holders."
+      },
+      {
+        "mid": 33631,
+        "status": "PRESENT",
+        "date": "2026-06-01T04:21:26.000Z",
+        "edit_date": null,
+        "from_id": 855292333,
+        "text": "Do we know how much OTC volume they're doing currently? That would be an interesting metric to track over time."
+      },
+      {
+        "mid": 35297,
+        "status": "PRESENT",
+        "date": "2026-09-22T16:22:55.000Z",
+        "edit_date": "2026-09-22T16:36:13.000Z",
+        "from_id": 1672013879,
+        "text": "Maybe Boost DAO can cut its connection with Neutron."
+      },
+      {
+        "mid": 35298,
+        "status": "PRESENT",
+        "date": "2026-09-22T18:26:14.000Z",
+        "edit_date": "2026-09-23T02:07:19.000Z",
+        "from_id": 1146283965,
+        "text": "Anyone seen boostdao and rebel in the same room?\ud83e\udd23"
+      },
+      {
+        "mid": 35512,
+        "status": "PRESENT",
+        "date": "2026-10-04T07:54:03.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "Boost DAO Ignite is live on Terra - https://www.boostdao.io/ignite/permissionless-terra"
+      },
+      {
+        "mid": 35513,
+        "status": "PRESENT",
+        "date": "2026-10-04T07:54:34.000Z",
+        "edit_date": "2026-10-04T09:25:05.000Z",
+        "from_id": 1672013879,
+        "text": "It would be good if they could do a token migration to become a Terra token."
+      },
+      {
+        "mid": 35698,
+        "status": "PRESENT",
+        "date": "2026-10-15T00:00:41.000Z",
+        "edit_date": "2026-10-15T00:09:40.000Z",
+        "from_id": 1571816874,
+        "text": "We have asked every team for a roadmap back then and got some of them. But this could be renewed."
+      }
+    ]
+  },
+  "lionRes": {
+    "peerId": -1973697638,
+    "total": 4,
+    "deleted": [],
+    "edited": [
+      {
+        "mid": 90537,
+        "status": "PRESENT",
+        "date": "2025-02-08T10:31:57.000Z",
+        "edit_date": "2025-02-08T10:32:09.000Z",
+        "from_id": 1672013879,
+        "text": "That\u2019s why many holders are voting for Boost DAO."
+      },
+      {
+        "mid": 90538,
+        "status": "PRESENT",
+        "date": "2025-02-08T10:32:13.000Z",
+        "edit_date": "2025-02-08T10:32:17.000Z",
+        "from_id": 1672013879,
+        "text": "Boost DAO completes the loop, to a certain extent."
+      },
+      {
+        "mid": 92537,
+        "status": "PRESENT",
+        "date": "2025-05-07T19:48:58.000Z",
+        "edit_date": "2025-05-07T19:53:56.000Z",
+        "from_id": 1910598865,
+        "text": "hi @philipp_erisprotocol has Lion DAO been getting its monthly share of Terra validator revenues? any revenues coming in yet from the Lion DAO Pryzm genesis validator?\n\nthanks for "
+      }
+    ],
+    "items": [
+      {
+        "mid": 90537,
+        "status": "PRESENT",
+        "date": "2025-02-08T10:31:57.000Z",
+        "edit_date": "2025-02-08T10:32:09.000Z",
+        "from_id": 1672013879,
+        "text": "That\u2019s why many holders are voting for Boost DAO."
+      },
+      {
+        "mid": 90538,
+        "status": "PRESENT",
+        "date": "2025-02-08T10:32:13.000Z",
+        "edit_date": "2025-02-08T10:32:17.000Z",
+        "from_id": 1672013879,
+        "text": "Boost DAO completes the loop, to a certain extent."
+      },
+      {
+        "mid": 92537,
+        "status": "PRESENT",
+        "date": "2025-05-07T19:48:58.000Z",
+        "edit_date": "2025-05-07T19:53:56.000Z",
+        "from_id": 1910598865,
+        "text": "hi @philipp_erisprotocol has Lion DAO been getting its monthly share of Terra validator revenues? any revenues coming in yet from the Lion DAO Pryzm genesis validator?\n\nthanks for "
+      },
+      {
+        "mid": 95627,
+        "status": "PRESENT",
+        "date": "2025-11-18T08:41:21.000Z",
+        "edit_date": null,
+        "from_id": 1672013879,
+        "text": "There\u2019s Boost DAO also bribing a pool. Solid bribes have run out. But there is discussion on their TG about refilling the bribes bucket."
+      }
+    ]
+  }
+}

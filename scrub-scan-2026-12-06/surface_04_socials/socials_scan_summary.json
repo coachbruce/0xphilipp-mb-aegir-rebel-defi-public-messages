@@ -1,0 +1,375 @@
+{
+  "scan_utc": "2026-12-06T21:51:54.902754+00:00",
+  "medium_feeds": [
+    {
+      "account": "boost.dao",
+      "url": "https://medium.com/feed/@boost.dao",
+      "status": 200,
+      "error": null,
+      "live_sha256": "3bdf3e56b590e381ca81c53329c3fe7c75e0fcdaf30f99df1b4ac6a2b6165c3c",
+      "baseline_count": 4,
+      "live_count": 4,
+      "deleted": [],
+      "added": [],
+      "edited": [],
+      "classification": "UNCHANGED"
+    },
+    {
+      "account": "eris_protocol",
+      "url": "https://medium.com/feed/@eris_protocol",
+      "status": 200,
+      "error": null,
+      "live_sha256": "6e6b3ea398fe745d1182ab5c2dc54536082b5a17b63949e5c563452206b26747",
+      "baseline_count": 9,
+      "live_count": 9,
+      "deleted": [],
+      "added": [],
+      "edited": [],
+      "classification": "UNCHANGED"
+    }
+  ],
+  "telegram_web_previews": [
+    {
+      "label": "t.me/s/boost_dao",
+      "url": "https://t.me/s/boost_dao",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Boost DAO",
+        "og_description": "The highest yield strategy for vxASTRO voters. A non-custodial inscription based protocol. Simply vote and receive.",
+        "post_ids": [
+          "boost_dao/1",
+          "boost_dao/2",
+          "boost_dao/3",
+          "boost_dao/4",
+          "boost_dao/5",
+          "boost_dao/6",
+          "boost_dao/7",
+          "boost_dao/8",
+          "boost_dao/9",
+          "boost_dao/10"
+        ]
+      },
+      "sha256": "a85abe6e0a3e52de6f5aebe006473ce77b038e264f99702a861f17aa4442f36a",
+      "error": null,
+      "baseline_meta": {
+        "og_title": "Boost DAO",
+        "og_description": "The highest yield strategy for vxASTRO voters. A non-custodial inscription based protocol. Simply vote and receive.",
+        "post_ids": [
+          "boost_dao/1",
+          "boost_dao/2",
+          "boost_dao/3",
+          "boost_dao/4",
+          "boost_dao/5",
+          "boost_dao/6",
+          "boost_dao/7",
+          "boost_dao/8",
+          "boost_dao/9",
+          "boost_dao/10"
+        ]
+      },
+      "removed_posts": [],
+      "added_posts": [],
+      "classification": "UNCHANGED"
+    },
+    {
+      "label": "t.me/boost_dao",
+      "url": "https://t.me/boost_dao",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Boost DAO",
+        "og_description": "The highest yield strategy for vxASTRO voters. A non-custodial inscription based protocol. Simply vote and receive.",
+        "post_ids": []
+      },
+      "sha256": "7b085d17ff13812eefbe4b2d21a06525f3ccac3fbb6f95aba8bbe15d1f91c997",
+      "error": null,
+      "baseline_meta": {
+        "og_title": "Boost DAO",
+        "og_description": "The highest yield strategy for vxASTRO voters. A non-custodial inscription based protocol. Simply vote and receive.",
+        "post_ids": []
+      },
+      "removed_posts": [],
+      "added_posts": [],
+      "classification": "UNCHANGED"
+    },
+    {
+      "label": "t.me/boost_intern",
+      "url": "https://t.me/boost_intern",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Chit Phyo wai Intern",
+        "og_description": "&#036;FUEL your life&#33;",
+        "post_ids": []
+      },
+      "sha256": "53e0b8bea635989cfd1c9c7c750a4f64ec24cf1efba44e4d6bdec91f37b7f9f1",
+      "error": null,
+      "baseline_meta": {
+        "og_title": "Chit Phyo wai Intern",
+        "og_description": "&#036;FUEL your life&#33;",
+        "post_ids": []
+      },
+      "removed_posts": [],
+      "added_posts": [],
+      "classification": "UNCHANGED"
+    },
+    {
+      "label": "t.me/eris_protocol",
+      "url": "https://t.me/eris_protocol",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Eris Protocol Chat",
+        "og_description": "You can view and join @eris_protocol right away.",
+        "post_ids": []
+      },
+      "sha256": "cd7850c835a50848478aed208cefa9f8d542a8e45a3445b2f39a68c16a3a3cd3",
+      "error": null,
+      "classification": "LIVE_200"
+    },
+    {
+      "label": "t.me/Lion_DAO",
+      "url": "https://t.me/Lion_DAO",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Lion DAO",
+        "og_description": "\ud83e\udd81https://discord.gg/PxwAS2FMFz\ud83e\udd81\tWebsite \u2014 https://liondao.money/\tTwitter \u2014 https://twitter.com/TheLionDAO\tTwitter Community \u2014 https://twitter.com/i/communities/1641903417684635649\tLinktree \u2014 https://linktr.ee/theliondao\tTelegram \u2014 https://t.co/nOsU2pmxZO",
+        "post_ids": []
+      },
+      "sha256": "d8b293ad7dfc5b3ad9a2623459add4e5f1c40485d4c3b26f82ea7f13ccf8b5e9",
+      "error": null,
+      "classification": "LIVE_200"
+    },
+    {
+      "label": "t.me/PhoenixDirective",
+      "url": "https://t.me/PhoenixDirective",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Telegram: Contact @PhoenixDirective",
+        "og_description": "",
+        "post_ids": []
+      },
+      "sha256": "0548abc1a66b2e490e74551f494ba344b5578d3faf40c25f9f6fe2e2c180aec7",
+      "error": null,
+      "classification": "LIVE_200"
+    },
+    {
+      "label": "t.me/TerraNetworkLobby",
+      "url": "https://t.me/TerraNetworkLobby",
+      "status": 200,
+      "live_meta": {
+        "og_title": "Terra Network Lobby",
+        "og_description": "Entry portal to the Terra Telegram Chat.\t\tDiscord: https://discord.phoenix.money\tTwitter: https://twitter.com/terra_money\tForum: https://commonwealth.im/terra\tMedium: https://medium.com/terra-money",
+        "post_ids": []
+      },
+      "sha256": "ad30af15547a4b4a8165232fc98d91c44ad8c38b88af107419386f7fcf60834c",
+      "error": null,
+      "classification": "LIVE_200"
+    }
+  ],
+  "twitter_profiles": [
+    {
+      "handle": "0xPhilipp",
+      "status": 404,
+      "error": "HTTP 404",
+      "sha256": "e90c995bbb8997e3d41050e933cf61e35a34d8e14b2695eba483f209c0bfbb9f",
+      "classification": "DELETED / PRIVATIZED / 404"
+    },
+    {
+      "handle": "eris_protocol",
+      "status": 404,
+      "error": "HTTP 404",
+      "sha256": "e90c995bbb8997e3d41050e933cf61e35a34d8e14b2695eba483f209c0bfbb9f",
+      "classification": "DELETED / PRIVATIZED / 404"
+    },
+    {
+      "handle": "phoenix_dir",
+      "status": 200,
+      "error": null,
+      "sha256": "244557b61e929d15eb2536c7ad611169034ade7c174f1f49bdfaac62a696d757",
+      "live_user": {
+        "name": "Terra Phoenix",
+        "screen_name": "phoenix_dir",
+        "description": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+        "tweets": 380,
+        "followers": 3263,
+        "website": {
+          "url": "https://phoenix.money/",
+          "display_url": "phoenix.money"
+        }
+      },
+      "diffs": {},
+      "classification": "UNCHANGED"
+    },
+    {
+      "handle": "Boost_DAO",
+      "status": 200,
+      "error": null,
+      "sha256": "54c21aa92d72a1f0cbd6e92f3e7bffa045c4d3ceeb5d50b8b8e2742c8530efea",
+      "live_user": {
+        "name": "Boost DAO",
+        "screen_name": "Boost_DAO",
+        "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+        "tweets": 210,
+        "followers": 242,
+        "website": {
+          "url": "https://www.boostdao.io/",
+          "display_url": "boostdao.io"
+        }
+      },
+      "classification": "LIVE_200"
+    },
+    {
+      "handle": "creda_finance",
+      "status": 200,
+      "error": null,
+      "sha256": "5cfa767e6ed8f720d820c9a2f822941c2a706eeceef238f7aa7476b2901ff1f5",
+      "live_user": {
+        "name": "creda.finance",
+        "screen_name": "creda_finance",
+        "description": "Premier Money Market on Terra Phoenix @phoenix_dir",
+        "tweets": 154,
+        "followers": 365,
+        "website": {
+          "url": "http://creda.finance",
+          "display_url": "creda.finance"
+        }
+      },
+      "classification": "LIVE_200"
+    },
+    {
+      "handle": "votion_money",
+      "status": 200,
+      "error": null,
+      "sha256": "fe8ab7754df67a2a11d9b9773df784a864298c3d9bc0dfe065840990af30da0b",
+      "live_user": {
+        "name": "Votion \ud83c\udf0a",
+        "screen_name": "votion_money",
+        "description": "Cosmos' Most Advanced Vote Aggregator",
+        "tweets": 21,
+        "followers": 116,
+        "website": {
+          "url": "http://votion.money",
+          "display_url": "votion.money"
+        }
+      },
+      "classification": "LIVE_200"
+    },
+    {
+      "handle": "superbolt_wtf",
+      "status": 200,
+      "error": null,
+      "sha256": "9d812b5864dfbbd144cf961ca253917b43668f63d3e1b4cbdde9bafdf23da187",
+      "live_user": {
+        "name": "Superbolt",
+        "screen_name": "superbolt_wtf",
+        "description": "Flagship NFT marketplace, launchpad and NFTfi platform - live on Neutron \ud83c\udf29\ufe0f\n\nTelegram \u27a1\ufe0f https://t.me/superbolt_wtf\nCreators \u27a1\ufe0f https://apply.superbolt.wtf",
+        "tweets": 368,
+        "followers": 878,
+        "website": {
+          "url": "https://superbolt.wtf",
+          "display_url": "superbolt.wtf"
+        }
+      },
+      "classification": "LIVE_200"
+    }
+  ],
+  "twitter_key_tweets": [],
+  "cross_chain_forums": [
+    {
+      "label": "osmosis_0xPhilipp",
+      "url": "https://forum.osmosis.zone/user_actions.json?offset=0&username=0xPhilipp&filter=4,5",
+      "status": 200,
+      "action_count": 10,
+      "sha256": "436aae6321e0662e71740ba7527340ec91b5fb370cb4a6eb7e0f7f93af1e9c40",
+      "error": null
+    },
+    {
+      "label": "cosmos_0xphilipp_eris",
+      "url": "https://forum.cosmos.network/user_actions.json?offset=0&username=0xphilipp_eris&filter=4,5",
+      "status": 200,
+      "action_count": 15,
+      "sha256": "22c0bb723a8ed6997c726c23bdaeeadf4c44ac6bd27f27fe2b6c26563751e773",
+      "error": null
+    }
+  ],
+  "commonwealth_sample": [
+    {
+      "thread_id": 7788,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/7788",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/7788",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 8789,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/8789",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/8789",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 11300,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/11300",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/11300",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 20123,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/20123",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/20123",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 23826,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/23826",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/23826",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 24385,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/24385",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/24385",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 24504,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/24504",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/24504",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 25019,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/25019",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/25019",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 25020,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/25020",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/25020",
+      "bytes": 6019
+    },
+    {
+      "thread_id": 26632,
+      "api_status": 403,
+      "web_url": "https://common.xyz/terra/discussion/26632",
+      "web_status": 403,
+      "web_final": "https://common.xyz/terra/discussion/26632",
+      "bytes": 6019
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/terra-gray.svg" />
+    <!-- href="/vite.svg" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Font Preloading - Critical for eliminating font flicker -->
+    <link
+      rel="preload"
+      href="/fonts/Gotham-Light.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Gotham-Book.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Gotham-Medium.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Gotham-Bold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <!-- Fallback Fonts Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Loading Script - Prevents font flicker -->
+    <script>
+      // Inline font loading detection to prevent FOUT (Flash of Unstyled Text)
+      // (function () {
+      //   "use strict";
+
+      //   // Check if fonts are already loaded (for subsequent page loads)
+      //   if (sessionStorage.getItem("fontsLoaded")) {
+      //     document.documentElement.classList.add("fonts-loaded");
+      //     console.log("Fonts already loaded from cache");
+      //     return;
+      //   }
+
+      //   // Add loading class initially
+      //   document.documentElement.classList.add("font-loading");
+      //   console.log("Starting font loading process...");
+
+      //   // Font loading detection using FontFace API if available
+      //   if ("fonts" in document) {
+      //     const fontPromises = [
+      //       new FontFace("Gotham", "url(/fonts/Gotham-Light.woff2)", {
+      //         weight: "300",
+      //       }),
+      //       new FontFace("Gotham", "url(/fonts/Gotham-Book.woff2)", {
+      //         weight: "400",
+      //       }),
+      //       new FontFace("Gotham", "url(/fonts/Gotham-Medium.woff2)", {
+      //         weight: "500",
+      //       }),
+      //       new FontFace("Gotham", "url(/fonts/Gotham-Bold.woff2)", {
+      //         weight: "700",
+      //       }),
+      //     ];
+
+      //     // Load all fonts
+      //     Promise.all(fontPromises.map((font) => font.load()))
+      //       .then((fonts) => {
+      //         // Add fonts to document
+      //         fonts.forEach((font) => document.fonts.add(font));
+
+      //         // Wait for fonts to be ready
+      //         return document.fonts.ready;
+      //       })
+      //       .then(() => {
+      //         // Remove loading class and add loaded class
+      //         document.documentElement.classList.remove("font-loading");
+      //         document.documentElement.classList.add("fonts-loaded");
+
+      //         console.log("✅ Gotham fonts loaded successfully!");
+      //         console.log(
+      //           "Available fonts:",
+      //           Array.from(document.fonts).map((f) => f.family)
+      //         );
+
+      //         // Cache the fact that fonts are loaded
+      //         sessionStorage.setItem("fontsLoaded", "true");
+      //       })
+      //       .catch((error) => {
+      //         console.warn(
+      //           "❌ Font loading failed, using fallback fonts:",
+      //           error
+      //         );
+      //         // Fallback: remove loading state and show content with system fonts
+      //         document.documentElement.classList.remove("font-loading");
+      //         document.documentElement.classList.add("fonts-loaded");
+      //       });
+      //   } else {
+      //     console.log("FontFace API not supported, using CSS fallback");
+      //     // Fallback for older browsers - just show content after a short delay
+      //     setTimeout(() => {
+      //       document.documentElement.classList.remove("font-loading");
+      //       document.documentElement.classList.add("fonts-loaded");
+      //     }, 100);
+      //   }
+
+      //   // Fallback timeout - ensure content is shown even if font loading fails
+      //   setTimeout(() => {
+      //     if (!document.documentElement.classList.contains("fonts-loaded")) {
+      //       console.warn(
+      //         "⚠️ Font loading timeout, showing content with fallback fonts"
+      //       );
+      //       document.documentElement.classList.remove("font-loading");
+      //       document.documentElement.classList.add("fonts-loaded");
+      //     }
+      //   }, 3000); // 3 second timeout
+      // })();
+    </script>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="keywords"
+      content="Terra, Luna, blockchain, cryptocurrency, DeFi, decentralized finance, staking, smart contracts, digital assets, Web3, cosmos, validators, delegation"
+    />
+    <meta name="author" content="Terra Phoenix" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="distribution" content="global" />
+    <meta name="rating" content="general" />
+
+    <!-- Geo Meta Tags -->
+    <meta name="geo.region" content="US" />
+    <meta name="geo.placename" content="Global" />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#f97316" />
+    <meta name="msapplication-navbutton-color" content="#f97316" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+
+    <!-- Primary Meta Tags -->
+    <title>Terra Phoenix - Blockchain Infrastructure & Ecosystem</title>
+    <meta
+      name="title"
+      content="Terra Phoenix - Blockchain Infrastructure & Ecosystem"
+    />
+    <meta
+      name="description"
+      content="Terra Phoenix is a leading blockchain platform with Luna as its native token, enabling decentralized applications and digital assets with innovative infrastructure solutions."
+    />
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://phoenix.money" />
+    <meta
+      property="og:title"
+      content="Terra Phoenix - Blockchain Infrastructure & Ecosystem"
+    />
+    <meta
+      property="og:description"
+      content="Terra Phoenix is a leading blockchain platform with Luna as its native token, enabling decentralized applications and digital assets with innovative infrastructure solutions."
+    />
+    <meta property="og:image" content="/social-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:site_name" content="Terra Phoenix" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:url" content="https://phoenix.money" />
+    <meta
+      name="twitter:title"
+      content="Terra Phoenix - Blockchain Infrastructure & Ecosystem"
+    />
+    <meta
+      name="twitter:description"
+      content="Terra Phoenix is a leading blockchain platform with Luna as its native token, enabling decentralized applications and digital assets with innovative infrastructure solutions."
+    />
+    <meta name="twitter:image" content="/social-preview.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Terra Phoenix Blockchain Platform Logo"
+    />
+    <meta name="twitter:creator" content="@terra_money" />
+    <meta name="twitter:site" content="@terra_money" />
+
+    <!-- Additional Meta Tags -->
+    <meta name="application-name" content="Terra Phoenix" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Terra Phoenix" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Terra Phoenix",
+        "description": "Terra is a leading blockchain platform with Luna as its native token, enabling decentralized applications and digital assets with innovative infrastructure solutions.",
+        "url": "https://phoenix.money",
+        "logo": "https://phoenix.money/terra.svg",
+        "foundingDate": "2018",
+        "sameAs": [
+          "https://twitter.com/terra_money",
+          "https://github.com/terra-money",
+          "https://discord.gg/terra-money"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "availableLanguage": "English"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-BVgWtOQj.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Cb8JR7-m.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

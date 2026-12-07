@@ -1,0 +1,1313 @@
+{
+  "schema_version": "3.0.0",
+  "compiled_date_utc": "2026-12-04",
+  "scope": "Public-record git repository origins, Internet Archive snapshots, HTTP SHA-256 baselines, compiled SPA JS bundle digests, and forum-wide Discourse revision & post-sequence records.",
+  "companion_captures_repository": "https://github.com/coachbruce/terra-public-captures",
+  "companion_captures_manifest_sha256": "ad63bfd21fca628169d9beec95b05ddb42a3a46c24ceb884e47ffe1dece6038b",
+  "git_repositories_28": [
+    {
+      "repository": "https://github.com/credafinance/creda-docs",
+      "head_commit_sha_2026_12_02": "7b331d79039c8f33645816b7e978ab96c905b4f8",
+      "bundle_sha256_2026_12_02": "65745788380352031f337eeda41a9beb69f1d1088fe6c85cb83dc12e8fefe959",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/credafinance/creda-docs"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/DefiLlama-Adapters",
+      "head_commit_sha_2026_12_02": "ca0d4c76f903b709b5fc33c7bde8b2db9811a4f4",
+      "bundle_sha256_2026_12_02": "2ad11d2c12dfab2bd105d4be877f9ba583ea32453abb3def2e77d4374503df9a",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/DefiLlama-Adapters"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/assets",
+      "head_commit_sha_2026_12_02": "03e14a926f11cb39c454a817d4277db83a1fc44e",
+      "bundle_sha256_2026_12_02": "9c4dd510171f8e85fa4883961463fac68f78eb0d3ace0f194ad33f9b60fceb3b",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/assets"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/bridge-sdk",
+      "head_commit_sha_2026_12_02": "aeae5a70039697f2317d1ba87db5ff18bd441a3b",
+      "bundle_sha256_2026_12_02": "674ef7dfd8ee97ea52670e7de735649b38b5daf101b08de85bed3b6e5d1cf32d",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/bridge-sdk"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/bridge-web-app",
+      "head_commit_sha_2026_12_02": "df7f87692cfc6a6c314e375fbbbedd1ca22cd3f3",
+      "bundle_sha256_2026_12_02": "2242829a01b697ff085ad1e80a0658347e49ee23d9dc754bc62a4d97c27875a9",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/bridge-web-app"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/contracts-cw20",
+      "head_commit_sha_2026_12_02": "83b5412df35dab1e7e17673606962b94a6f9c5c8",
+      "bundle_sha256_2026_12_02": "f588e75dd96e605e394ca813c0263b21e38d288459661c5a5dc9b11b820d4df3",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-cw20"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/contracts-juno",
+      "head_commit_sha_2026_12_02": "c25bf75b867762065a0d99fa99d0c771cb7b5242",
+      "bundle_sha256_2026_12_02": "f7e2221029169ef1d94fe43bbd69298c4ac85e0b58ffce223111e4c8ee4016d1",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-juno"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/contracts-kujira",
+      "head_commit_sha_2026_12_02": "8ac8cb36fed02f5807fd1140063393902f34c139",
+      "bundle_sha256_2026_12_02": "88f91b64d53ab2065cbcde48f998912959891760ea87898b16037457a96196d0",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-kujira"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/contracts-osmosis",
+      "head_commit_sha_2026_12_02": "1aaa12fdacee40269dafe3c33ccd534937638909",
+      "bundle_sha256_2026_12_02": "3a6103404fe7baff8733d3311a09032a976e2ecf96e6c804807d62262b838606",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-osmosis"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/contracts-terra",
+      "head_commit_sha_2026_12_02": "e74ae5fdbb6caf6461eed3ff62bdc3260b5f30bb",
+      "bundle_sha256_2026_12_02": "0ea74a68169e89b10c3f998154190376cc9557da5c05eec53944991055d64912",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-terra",
+      "software_heritage_save_request_id": 2721955
+    },
+    {
+      "repository": "https://github.com/erisprotocol/docs",
+      "head_commit_sha_2026_12_02": "f7e1f222ad1d5c48ea49127a5154058ee2c7da7c",
+      "bundle_sha256_2026_12_02": "fad228e3074e57548119497e5236312ded960203076c64d1bf654a6aa6c4d1ee",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/docs",
+      "software_heritage_save_request_id": 2721956
+    },
+    {
+      "repository": "https://github.com/erisprotocol/lpstaking-contracts",
+      "head_commit_sha_2026_12_02": "d4f20ac6e949b5c497d3b8cbb9e499b5a636b104",
+      "bundle_sha256_2026_12_02": "e6a744946132cb195689fd6edd801268930c0eb769103fea44588b6f3c7c5663",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/lpstaking-contracts"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/multisig-ui",
+      "head_commit_sha_2026_12_02": "2869e5191eebe7c9e7c2adb910a1c9f1457b241f",
+      "bundle_sha256_2026_12_02": "93c68b801e3456632eccff73af0fb06e68fd30eb526d5971064ce4ded811f0b2",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/multisig-ui"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/station-assets",
+      "head_commit_sha_2026_12_02": "f4612630a3bd8dfe2778fb8bb36676564d29f681",
+      "bundle_sha256_2026_12_02": "60720b62800475379bad38df6ecb120351d1cc201d6fed8ca3159165b9b5b601",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/station-assets"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/station-extension",
+      "head_commit_sha_2026_12_02": "2957f90c06600a5b5a00860a157838e6e5c8e3a6",
+      "bundle_sha256_2026_12_02": "0e94647a22f6978eed76e6b45cdff7f44bfea3af223865ebd7442d6f5d48a846",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/station-extension"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/validator-profiles",
+      "head_commit_sha_2026_12_02": "5f82e2211f6a4d63f91fddcbeb8c179cf76df22f",
+      "bundle_sha256_2026_12_02": "e4ac79dcb7af9a7076860380266000e0313b35874eb5e5acc2db1e31977965ee",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/validator-profiles"
+    },
+    {
+      "repository": "https://github.com/erisprotocol/votion-docs",
+      "head_commit_sha_2026_12_02": "465b249559d3a74aafe287d62591f2a8c41ee23e",
+      "bundle_sha256_2026_12_02": "0ab89e16787af0293a271e8f709dc36986e8cc995587d6dea3376501acd7d4ca",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/votion-docs",
+      "software_heritage_save_request_id": 2721957
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/alliance",
+      "head_commit_sha_2026_12_02": "c1311181237e91648364ff85d33c02480d179f75",
+      "bundle_sha256_2026_12_02": "8e13915f1e72f89e1d1236a14ca2ed217be9c8d38148b9facbe7bbddb0669410",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/alliance",
+      "software_heritage_save_request_id": 2721962
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/alliance-nft-collection",
+      "head_commit_sha_2026_12_02": "e27916e0eb3cdb269c921b42ca7d088cb6f3d063",
+      "bundle_sha256_2026_12_02": "0beac451746101d938bf59e7239037163152f29f4b9858be2c97104b5af599b9",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/alliance-nft-collection"
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/core",
+      "head_commit_sha_2026_12_02": "dcd854153469b9aa4b778fc3402ad143081c180d",
+      "bundle_sha256_2026_12_02": "3e5e68ca70a5cb9bc69a9a27710d01855ceb7c54a7ddf47ebbf3d311b204dec6",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/core",
+      "software_heritage_save_request_id": 2721961
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/cosmos-sdk",
+      "head_commit_sha_2026_12_02": "c9ae73dbe077df1fe33ec5b1067179f2c0491f15",
+      "bundle_sha256_2026_12_02": "81069f1ade9d02df3d676ad839047177e4e2e5b087d827263514d7c95f9bb8d4",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/cosmos-sdk"
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/cw3-fixed-multisig-dapp",
+      "head_commit_sha_2026_12_02": "9c7a6b18488a983c5ce2099d65d2ed690c9e7812",
+      "bundle_sha256_2026_12_02": "e4d340c5a067a2ae35ec32d4b78e6ca0afb639c4f6b98a65d435b2aa3f890fa5",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/cw3-fixed-multisig-dapp"
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/daodao-secondary-gui",
+      "head_commit_sha_2026_12_02": "4d5220d4e2b0340331921d01c647d61662c5000b",
+      "bundle_sha256_2026_12_02": "db50649ffadfea22f5682582ca284fef613cc8b73b247bbc3fece0362e1ab786",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/daodao-secondary-gui",
+      "software_heritage_save_request_id": 2721960
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/docs",
+      "head_commit_sha_2026_12_02": "ee361d66c5f9e3603ba2efa55376914caed2eb95",
+      "bundle_sha256_2026_12_02": "31f5e4cdaf42421da1f3c5bcfd2506fd680c4cc0f0f9411373071a20754baf07",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/docs",
+      "software_heritage_save_request_id": 2721958
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/enterprise-contracts",
+      "head_commit_sha_2026_12_02": "60f2fb438d283dc8dd28b94f54f2a49ffd6b8678",
+      "bundle_sha256_2026_12_02": "4ef00fa01f3ae62a84a4911b22252d2269a0e3d8c4288f7aafb61d93f1d63974",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/enterprise-contracts"
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/faucet",
+      "head_commit_sha_2026_12_02": "a5f5faeab2afc775947f4a24ed14eb01bf111453",
+      "bundle_sha256_2026_12_02": "3f165dbdf0f86300688ada260067a87d3a46681f1376fb31ef5446af156e890b",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/faucet"
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/legacy-docs",
+      "head_commit_sha_2026_12_02": "5f6aedd652dc2d58711801308e83bce617a661d1",
+      "bundle_sha256_2026_12_02": "c7193e475135b5d6816c55e94d9f09726dcc9e5e7ce3c91e73b739e9868b64b7",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/legacy-docs",
+      "software_heritage_save_request_id": 2721959
+    },
+    {
+      "repository": "https://github.com/phoenix-directive/pd-frontend-placeholder",
+      "head_commit_sha_2026_12_02": "5974928b19cb7a2c96b1b69bdb81e3cb06c1934b",
+      "bundle_sha256_2026_12_02": "a81cc3c2fa127a140ea99781fac920a2acb2b6dc2c8558ad1a8a23a65f8481fc",
+      "software_heritage_origin_url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/pd-frontend-placeholder"
+    }
+  ],
+  "wayback_snapshots": [
+    {
+      "captured_utc": "2023-09-30T15:02:16Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/products/arb-vault/",
+      "wayback_url": "https://web.archive.org/web/20230930150216/https://docs.erisprotocol.com/products/arb-vault/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20230930150216id_/https://docs.erisprotocol.com/products/arb-vault/"
+    },
+    {
+      "captured_utc": "2023-09-30T15:28:33Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/milestones/",
+      "wayback_url": "https://web.archive.org/web/20230930152833/https://docs.erisprotocol.com/milestones/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20230930152833id_/https://docs.erisprotocol.com/milestones/"
+    },
+    {
+      "captured_utc": "2023-09-30T16:51:30Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/products/amp-governance/",
+      "wayback_url": "https://web.archive.org/web/20230930165130/https://docs.erisprotocol.com/products/amp-governance/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20230930165130id_/https://docs.erisprotocol.com/products/amp-governance/"
+    },
+    {
+      "captured_utc": "2025-09-04T18:20:15Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/legal/disclaimer/",
+      "wayback_url": "https://web.archive.org/web/20250904182015/https://docs.erisprotocol.com/legal/disclaimer/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20250904182015id_/https://docs.erisprotocol.com/legal/disclaimer/"
+    },
+    {
+      "captured_utc": "2026-04-12T16:43:01Z",
+      "domain": "docs.phoenix.money",
+      "original_url": "http://docs.phoenix.money/",
+      "wayback_url": "https://web.archive.org/web/20260412164301/http://docs.phoenix.money/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20260412164301id_/http://docs.phoenix.money/"
+    },
+    {
+      "captured_utc": "2026-10-18T23:04:54Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md",
+      "wayback_url": "https://web.archive.org/web/20261018230454/https://raw.githubusercontent.com/phoenix-directive/docs/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261018230454id_/https://raw.githubusercontent.com/phoenix-directive/docs/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md"
+    },
+    {
+      "captured_utc": "2026-10-19T23:46:24Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/",
+      "wayback_url": "https://web.archive.org/web/20261019234624/https://forum.phoenix.money/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261019234624id_/https://forum.phoenix.money/"
+    },
+    {
+      "captured_utc": "2026-10-20T00:27:51Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59",
+      "wayback_url": "https://web.archive.org/web/20261020002751/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261020002751id_/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59"
+    },
+    {
+      "captured_utc": "2026-11-20T14:56:19Z",
+      "domain": "www.erisprotocol.com",
+      "original_url": "https://www.erisprotocol.com/main.c30b8423a3bd5f09.js",
+      "wayback_url": "https://web.archive.org/web/20261120145619/https://www.erisprotocol.com/main.c30b8423a3bd5f09.js",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261120145619id_/https://www.erisprotocol.com/main.c30b8423a3bd5f09.js"
+    },
+    {
+      "captured_utc": "2026-12-02T20:35:10Z",
+      "domain": "www.erisprotocol.com",
+      "original_url": "https://www.erisprotocol.com/",
+      "wayback_url": "https://web.archive.org/web/20261202203510/https://www.erisprotocol.com/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202203510id_/https://www.erisprotocol.com/"
+    },
+    {
+      "captured_utc": "2026-12-02T20:35:50Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/",
+      "wayback_url": "https://web.archive.org/web/20261202203550/https://docs.erisprotocol.com/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202203550id_/https://docs.erisprotocol.com/"
+    },
+    {
+      "captured_utc": "2026-12-02T21:29:15Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/legal/toc/",
+      "wayback_url": "https://web.archive.org/web/20261202212915/https://docs.erisprotocol.com/legal/toc/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202212915id_/https://docs.erisprotocol.com/legal/toc/"
+    },
+    {
+      "captured_utc": "2026-12-02T21:29:45Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/products/amplifier/",
+      "wayback_url": "https://web.archive.org/web/20261202212945/https://docs.erisprotocol.com/products/amplifier/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202212945id_/https://docs.erisprotocol.com/products/amplifier/"
+    },
+    {
+      "captured_utc": "2026-12-02T21:31:12Z",
+      "domain": "creda.finance",
+      "original_url": "https://creda.finance/assets/index-C2v_ut_I.css",
+      "wayback_url": "https://web.archive.org/web/20261202213112/https://creda.finance/assets/index-C2v_ut_I.css",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213112id_/https://creda.finance/assets/index-C2v_ut_I.css"
+    },
+    {
+      "captured_utc": "2026-12-02T21:31:12Z",
+      "domain": "creda.finance",
+      "original_url": "https://creda.finance/assets/index-D7VjX9DS.js",
+      "wayback_url": "https://web.archive.org/web/20261202213112/https://creda.finance/assets/index-D7VjX9DS.js",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213112id_/https://creda.finance/assets/index-D7VjX9DS.js"
+    },
+    {
+      "captured_utc": "2026-12-02T21:31:12Z",
+      "domain": "creda.finance",
+      "original_url": "https://creda.finance/legal",
+      "wayback_url": "https://web.archive.org/web/20261202213112/https://creda.finance/legal",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213112id_/https://creda.finance/legal"
+    },
+    {
+      "captured_utc": "2026-12-02T21:31:12Z",
+      "domain": "www.creda.finance",
+      "original_url": "https://www.creda.finance/assets/index-D7VjX9DS.js",
+      "wayback_url": "https://web.archive.org/web/20261202213112/https://www.creda.finance/assets/index-D7VjX9DS.js",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213112id_/https://www.creda.finance/assets/index-D7VjX9DS.js"
+    },
+    {
+      "captured_utc": "2026-12-02T21:31:36Z",
+      "domain": "creda.finance",
+      "original_url": "https://creda.finance/analytics",
+      "wayback_url": "https://web.archive.org/web/20261202213136/https://creda.finance/analytics",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213136id_/https://creda.finance/analytics"
+    },
+    {
+      "captured_utc": "2026-12-02T21:31:59Z",
+      "domain": "creda.finance",
+      "original_url": "https://creda.finance/",
+      "wayback_url": "https://web.archive.org/web/20261202213159/https://creda.finance/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213159id_/https://creda.finance/"
+    },
+    {
+      "captured_utc": "2026-12-02T21:33:19Z",
+      "domain": "phoenix.money",
+      "original_url": "https://phoenix.money/",
+      "wayback_url": "https://web.archive.org/web/20261202213319/https://phoenix.money/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213319id_/https://phoenix.money/"
+    },
+    {
+      "captured_utc": "2026-12-02T21:33:19Z",
+      "domain": "phoenix.money",
+      "original_url": "https://phoenix.money/assets/index-BVgWtOQj.js",
+      "wayback_url": "https://web.archive.org/web/20261202213319/https://phoenix.money/assets/index-BVgWtOQj.js",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213319id_/https://phoenix.money/assets/index-BVgWtOQj.js"
+    },
+    {
+      "captured_utc": "2026-12-02T21:34:04Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/47.json",
+      "wayback_url": "https://web.archive.org/web/20261202213404/https://forum.phoenix.money/t/47.json",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213404id_/https://forum.phoenix.money/t/47.json"
+    },
+    {
+      "captured_utc": "2026-12-02T21:34:20Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/87.json",
+      "wayback_url": "https://web.archive.org/web/20261202213420/https://forum.phoenix.money/t/87.json",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213420id_/https://forum.phoenix.money/t/87.json"
+    },
+    {
+      "captured_utc": "2026-12-02T21:35:47Z",
+      "domain": "github.com",
+      "original_url": "https://github.com/erisprotocol/docs",
+      "wayback_url": "https://web.archive.org/web/20261202213547/https://github.com/erisprotocol/docs",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213547id_/https://github.com/erisprotocol/docs"
+    },
+    {
+      "captured_utc": "2026-12-02T21:36:11Z",
+      "domain": "github.com",
+      "original_url": "https://github.com/phoenix-directive/docs",
+      "wayback_url": "https://web.archive.org/web/20261202213611/https://github.com/phoenix-directive/docs",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213611id_/https://github.com/phoenix-directive/docs"
+    },
+    {
+      "captured_utc": "2026-12-02T21:37:09Z",
+      "domain": "votion.money",
+      "original_url": "https://votion.money/assets/index-BshN2yU6.js",
+      "wayback_url": "https://web.archive.org/web/20261202213709/https://votion.money/assets/index-BshN2yU6.js",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213709id_/https://votion.money/assets/index-BshN2yU6.js"
+    },
+    {
+      "captured_utc": "2026-12-02T21:37:09Z",
+      "domain": "votion.money",
+      "original_url": "https://votion.money/legal",
+      "wayback_url": "https://web.archive.org/web/20261202213709/https://votion.money/legal",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213709id_/https://votion.money/legal"
+    },
+    {
+      "captured_utc": "2026-12-02T21:37:29Z",
+      "domain": "docs.creda.finance",
+      "original_url": "https://docs.creda.finance/",
+      "wayback_url": "https://web.archive.org/web/20261202213729/https://docs.creda.finance/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213729id_/https://docs.creda.finance/"
+    },
+    {
+      "captured_utc": "2026-12-02T21:37:56Z",
+      "domain": "docs.erisprotocol.com",
+      "original_url": "https://docs.erisprotocol.com/fees/",
+      "wayback_url": "https://web.archive.org/web/20261202213756/https://docs.erisprotocol.com/fees/",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202213756id_/https://docs.erisprotocol.com/fees/"
+    },
+    {
+      "captured_utc": "2026-12-02T22:06:46Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/executed-revenue-generating-pol-deployment-a-flywheel-for-terra-s-long-term-success/10",
+      "wayback_url": "https://web.archive.org/web/20261202220646/https://forum.phoenix.money/t/executed-revenue-generating-pol-deployment-a-flywheel-for-terra-s-long-term-success/10",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220646id_/https://forum.phoenix.money/t/executed-revenue-generating-pol-deployment-a-flywheel-for-terra-s-long-term-success/10"
+    },
+    {
+      "captured_utc": "2026-12-02T22:07:18Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/terra-chain-upgrade-2-21-0/42",
+      "wayback_url": "https://web.archive.org/web/20261202220718/https://forum.phoenix.money/t/terra-chain-upgrade-2-21-0/42",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220718id_/https://forum.phoenix.money/t/terra-chain-upgrade-2-21-0/42"
+    },
+    {
+      "captured_utc": "2026-12-02T22:07:46Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47",
+      "wayback_url": "https://web.archive.org/web/20261202220746/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220746id_/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47"
+    },
+    {
+      "captured_utc": "2026-12-02T22:08:12Z",
+      "domain": "forum.phoenix.money",
+      "original_url": "https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58",
+      "wayback_url": "https://web.archive.org/web/20261202220812/https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220812id_/https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58"
+    },
+    {
+      "captured_utc": "2026-12-02T22:09:03Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2022-11-19_7788_eris-protocol-grant-proposal.md",
+      "wayback_url": "https://web.archive.org/web/20261202220903/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2022-11-19_7788_eris-protocol-grant-proposal.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220903id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2022-11-19_7788_eris-protocol-grant-proposal.md"
+    },
+    {
+      "captured_utc": "2026-12-02T22:09:17Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2023-01-02_8789_revised-eris-grant-proposal.md",
+      "wayback_url": "https://web.archive.org/web/20261202220917/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2023-01-02_8789_revised-eris-grant-proposal.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220917id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2023-01-02_8789_revised-eris-grant-proposal.md"
+    },
+    {
+      "captured_utc": "2026-12-02T22:09:31Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2023-04-28_11300_unleashing-the-power-of-alliance-a-framework-for-economic-growth.md",
+      "wayback_url": "https://web.archive.org/web/20261202220931/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2023-04-28_11300_unleashing-the-power-of-alliance-a-framework-for-economic-growth.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202220931id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2023-04-28_11300_unleashing-the-power-of-alliance-a-framework-for-economic-growth.md"
+    },
+    {
+      "captured_utc": "2026-12-02T22:10:01Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md",
+      "wayback_url": "https://web.archive.org/web/20261202221001/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202221001id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md"
+    },
+    {
+      "captured_utc": "2026-12-02T22:10:16Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-09-26_25020_phoenix-directive-launching-treasury.md",
+      "wayback_url": "https://web.archive.org/web/20261202221016/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-09-26_25020_phoenix-directive-launching-treasury.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202221016id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-09-26_25020_phoenix-directive-launching-treasury.md"
+    },
+    {
+      "captured_utc": "2026-12-02T22:11:50Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-05-28_20123_terra-liquidity-alliance.md",
+      "wayback_url": "https://web.archive.org/web/20261202221150/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-05-28_20123_terra-liquidity-alliance.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202221150id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-05-28_20123_terra-liquidity-alliance.md"
+    },
+    {
+      "captured_utc": "2026-12-02T22:12:05Z",
+      "domain": "raw.githubusercontent.com",
+      "original_url": "https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md",
+      "wayback_url": "https://web.archive.org/web/20261202221205/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md",
+      "wayback_raw_id_url": "https://web.archive.org/web/20261202221205id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md"
+    }
+  ],
+  "live_http_sha256_baseline": [
+    {
+      "url": "https://www.erisprotocol.com/",
+      "http_status": 200,
+      "bytes": 14439,
+      "sha256": "9f2541862bb96bf60bb03f515bc816c63081af1f944759ef51dae9f7b57d234e",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/",
+      "http_status": 200,
+      "bytes": 20530,
+      "sha256": "de6688d00ceb81e98dda5b89c8b56c40ebb5b70dced04b3fcf6df06db1dd2340",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://phoenix.money/",
+      "http_status": 200,
+      "bytes": 9213,
+      "sha256": "84d9c20331fafdd4a7863f1d0911c532609a48e7128a7654c63515b031db33f2",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://forum.phoenix.money/categories.json",
+      "http_status": 200,
+      "bytes": 19620,
+      "sha256": "13c519b7f14bfc2e54c83fd9d159e496bda5e65394a304adb637101b1b34e999",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://forum.phoenix.money/latest.json",
+      "http_status": 200,
+      "bytes": 47741,
+      "sha256": "85f266eac2def34c12d1537dbaaf484791fa444f177f5a4724799504c4aed966",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://forum.phoenix.money/about.json",
+      "http_status": 200,
+      "bytes": 1945,
+      "sha256": "716e5d0b8db126cebf7bb2e536a51ad9de4319ec63939f8c00935340527e2ca0",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://medium.com/feed/@eris_protocol",
+      "http_status": 200,
+      "bytes": 51803,
+      "sha256": "2f0ecadc19d0fd97971427097f52a3a46971e6b72bd6b6b06ea12b1c7ed39ccb",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/amp-extractor/",
+      "http_status": 200,
+      "bytes": 24592,
+      "sha256": "7192b4a769ab8d31c0d187e443d12cd87f0828b2ac9127fa85f53393ec96e5b6",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/amp-compounder/",
+      "http_status": 200,
+      "bytes": 29265,
+      "sha256": "5a817094a7d2cb5fe3e812f4d226f64cf0111b2fa93932a34d5e695b89f020dd",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/amplifier/",
+      "http_status": 200,
+      "bytes": 25644,
+      "sha256": "0905d23e5dc3681009ec782cdef1833f0200e5161b28b045cc64996735a9b037",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/manual-arb/",
+      "http_status": 200,
+      "bytes": 25143,
+      "sha256": "9d73d45e7123aa82ab76291835c6101208e03c6721db663c259a6e22ab57a31f",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/amp-governance/",
+      "http_status": 200,
+      "bytes": 29570,
+      "sha256": "5ec88d899202705c8b7b4f7fe29b28f80177e806e0752cb06ed4297bd0b3ff6a",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/amp-z/",
+      "http_status": 200,
+      "bytes": 28012,
+      "sha256": "13e7a9abbc30f95debeb3286a77db63ff746dced91966b0e785eb1c0738460c1",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/arb-vault/",
+      "http_status": 200,
+      "bytes": 35299,
+      "sha256": "ae8886c05ca7b25ac814404b2aa5f2ca187ea0970236984cfbb9128e8b7fba93",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/products/liquidity-hub/",
+      "http_status": 200,
+      "bytes": 53146,
+      "sha256": "07d768f4054ab5a17b42888b3a99280a7f6ae5cdd48f14f3d65388ff2b3dfa7b",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/vision/",
+      "http_status": 200,
+      "bytes": 26475,
+      "sha256": "325fd66e22237f05044d068d0f735d706c119862b53026635f4372ccf82aea7b",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/tutorials/terra/",
+      "http_status": 200,
+      "bytes": 21071,
+      "sha256": "d64e416fd95e9a8719da24f5d8b4c32f76a29054652616e61e10e58991917b03",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/tutorials/terra-classic/",
+      "http_status": 200,
+      "bytes": 21164,
+      "sha256": "317b12dab7b84579e043ead761efe50856ead59187beaaa92440b09e6ef57b8d",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/tech/liquid-staking/",
+      "http_status": 200,
+      "bytes": 21169,
+      "sha256": "295cb89cc2484873820d139b54d0a7654f1515d56367ca380626c4056c6be9ce",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/legal/disclaimer/",
+      "http_status": 200,
+      "bytes": 25583,
+      "sha256": "bf812f0b3b9d3e6034e3db075dbcb0de30fa1cfac08166ab117b211bd24d41b0",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    },
+    {
+      "url": "https://docs.erisprotocol.com/legal/toc/",
+      "http_status": 200,
+      "bytes": 56283,
+      "sha256": "9fb921bb5fd644d8ccf1924fa893bb490edccb96634afca4a2d4f042708166ce",
+      "captured_at_utc": "2026-12-03",
+      "captured_date_utc": "2026-12-03"
+    }
+  ],
+  "compiled_spa_js_bundle_digests_2026_12_02": [
+    {
+      "domain": "www.erisprotocol.com",
+      "asset_path": "www.erisprotocol.com/main.c30b8423a3bd5f09.js.js",
+      "bytes": 11509623,
+      "sha256_2026_12_02": "bcabc7e67a064f0825bfc5ec38a9f34b939a62aa98fddace4c0e8bcb027b4fa8"
+    },
+    {
+      "domain": "phoenix.money",
+      "asset_path": "phoenix.money/assets/index-BVgWtOQj.js.js",
+      "bytes": 2106787,
+      "sha256_2026_12_02": "bfe505224c090fa6fae54abd26e91ef005a776aed6302b7cfcdea4b7b90bb666"
+    },
+    {
+      "domain": "dao.phoenix.money",
+      "asset_path": "dao.phoenix.money/assets/index-9KuqgnJP.js.js",
+      "bytes": 18705234,
+      "sha256_2026_12_02": "9fbe4ce9eb7755bd85be20a360adc66eec7a32d3b0d062c33112c1f2296b153d"
+    },
+    {
+      "domain": "creda.finance",
+      "asset_path": "creda.finance/assets/index-D7VjX9DS.js.js",
+      "bytes": 6057746,
+      "sha256_2026_12_02": "cbdd7700eb71c21864760962e779335451fca34859bcb0ede5e76156e36ca2d5"
+    },
+    {
+      "domain": "votion.money",
+      "asset_path": "votion.money/index-BshN2yU6.js",
+      "bytes": 626574,
+      "sha256_2026_12_02": "35a750b680eed36df6eb00c123685c49371bf05881e88d69236b30d2279da9ea"
+    }
+  ],
+  "forum_edited_opening_posts_all_20": [
+    {
+      "topic_id": 5,
+      "post_id": 6,
+      "author_username": "system",
+      "current_version": 3,
+      "title": "Welcome to Phoenix's Community Forum! :wave:"
+    },
+    {
+      "topic_id": 8,
+      "post_id": 9,
+      "author_username": "0xPhilipp",
+      "current_version": 2,
+      "title": "About the Proposals category"
+    },
+    {
+      "topic_id": 10,
+      "post_id": 11,
+      "author_username": "0xPhilipp",
+      "current_version": 4,
+      "title": "[EXECUTED] Revenue Generating POL Deployment - a flywheel for Terra’s long-term success"
+    },
+    {
+      "topic_id": 15,
+      "post_id": 33,
+      "author_username": "rose",
+      "current_version": 2,
+      "title": "Terra Chain Upgrade - v2.18"
+    },
+    {
+      "topic_id": 16,
+      "post_id": 34,
+      "author_username": "CharlesKim",
+      "current_version": 5,
+      "title": "Conditional, Gradual Reduction of Mint Inflation (Subject to Chain Health)"
+    },
+    {
+      "topic_id": 21,
+      "post_id": 60,
+      "author_username": "CharlesKim",
+      "current_version": 2,
+      "title": "Prerequisite Discussion: Reducing Dead Stake via Validator Set Right-Sizing"
+    },
+    {
+      "topic_id": 22,
+      "post_id": 61,
+      "author_username": "Elster",
+      "current_version": 2,
+      "title": "Discussion: Stabilising Core Liquidity and Reduce Churn and build POL on Terra"
+    },
+    {
+      "topic_id": 29,
+      "post_id": 87,
+      "author_username": "rose",
+      "current_version": 4,
+      "title": "[EXECUTED] Terra Chain Upgrade 2.19"
+    },
+    {
+      "topic_id": 30,
+      "post_id": 88,
+      "author_username": "PhoenixPinion",
+      "current_version": 2,
+      "title": "LIQUIDITY ALLIANCE RECALIBRATION: Removal of WBTC.axl-WBTC.osmo single asset pool"
+    },
+    {
+      "topic_id": 32,
+      "post_id": 108,
+      "author_username": "rose",
+      "current_version": 4,
+      "title": "Reduce Terra Active Validator Set from 130 to 100 to Improve Network Performance"
+    },
+    {
+      "topic_id": 38,
+      "post_id": 122,
+      "author_username": "rose",
+      "current_version": 5,
+      "title": "Terra Chain Upgrade 2.20.0"
+    },
+    {
+      "topic_id": 39,
+      "post_id": 124,
+      "author_username": "rose",
+      "current_version": 2,
+      "title": "About the Validator Profiles category"
+    },
+    {
+      "topic_id": 42,
+      "post_id": 127,
+      "author_username": "0xPhilipp",
+      "current_version": 4,
+      "title": "Terra Chain Upgrade 2.21.0"
+    },
+    {
+      "topic_id": 45,
+      "post_id": 136,
+      "author_username": "0xPhilipp",
+      "current_version": 2,
+      "title": "The Phoenix Directive"
+    },
+    {
+      "topic_id": 47,
+      "post_id": 139,
+      "author_username": "0xPhilipp",
+      "current_version": 5,
+      "title": "Phoenix Foundation: Appointment of an Emergency Supervisor"
+    },
+    {
+      "topic_id": 70,
+      "post_id": 289,
+      "author_username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+      "current_version": 2,
+      "title": "Phoenix Foundation: community selection of a fifth director and future appointments"
+    },
+    {
+      "topic_id": 72,
+      "post_id": 305,
+      "author_username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+      "current_version": 2,
+      "title": "[Discussion] Phoenix Foundation: remove 0xPhilipp and establish final on-chain governance authority"
+    },
+    {
+      "topic_id": 77,
+      "post_id": 333,
+      "author_username": "Vegas",
+      "current_version": 2,
+      "title": "Post-Quantum Era"
+    },
+    {
+      "topic_id": 83,
+      "post_id": 385,
+      "author_username": "leninluna",
+      "current_version": 2,
+      "title": "Incentivizing Alliance Virtual Token Staking via Monthly Burn Competitions"
+    },
+    {
+      "topic_id": 85,
+      "post_id": 387,
+      "author_username": "Igorsoares62",
+      "current_version": 2,
+      "title": "[Discussion] Hyperlane on Terra: community-owned LUNA routes to Ethereum, BNB Chain and Solana"
+    }
+  ],
+  "forum_opening_post_revision_records_36": [
+    {
+      "topic_id": 5,
+      "post_id": 6,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2025-09-28T02:23:23.502Z",
+      "username": "system",
+      "endpoint": "https://forum.phoenix.money/posts/6/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_5_post_1_id_6_v2.json",
+      "sha256": "3d66703dcde897409d7304ad34b9d8d44bc095e4de00f7b59854571cca0449bd"
+    },
+    {
+      "topic_id": 5,
+      "post_id": 6,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2025-09-30T10:54:57.028Z",
+      "username": "system",
+      "endpoint": "https://forum.phoenix.money/posts/6/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_5_post_1_id_6_v3.json",
+      "sha256": "a773f43ff6245aaed55e1d51713f5c004890ee55c25573fd0d380fe529fbc70f"
+    },
+    {
+      "topic_id": 10,
+      "post_id": 11,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2025-11-25T08:33:35.702Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/11/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_10_post_1_id_11_v2.json",
+      "sha256": "1c595347855bc3a4bd90e1d248fbd21031db718ec3c79afeb38a636ce80daea8"
+    },
+    {
+      "topic_id": 10,
+      "post_id": 11,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2025-11-27T10:48:27.199Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/11/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_10_post_1_id_11_v3.json",
+      "sha256": "4b2d0217bdb2dd86a9fa9fc8583c945e04f7d01d73091aa05681ac7c1a4f594c"
+    },
+    {
+      "topic_id": 10,
+      "post_id": 11,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2025-12-11T18:19:58.093Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/11/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_10_post_1_id_11_v4.json",
+      "sha256": "aeed8fb6b5fcec090dfa050fc5f4dcabbaf928531420646b229628060fe6a763"
+    },
+    {
+      "topic_id": 15,
+      "post_id": 33,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2025-11-27T10:57:00.261Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/33/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_15_post_1_id_33_v2.json",
+      "sha256": "7e9388d8ea9530458e4fcbd359e0a50e094fb3f3fb412d831506cb59666688ac"
+    },
+    {
+      "topic_id": 16,
+      "post_id": 34,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-01-19T08:15:32.141Z",
+      "username": "charleskim",
+      "endpoint": "https://forum.phoenix.money/posts/34/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_16_post_1_id_34_v2.json",
+      "sha256": "aca3de638bff5cefc74626dd3044ebaa0a73a3dad7af80e8b31087855463e26b"
+    },
+    {
+      "topic_id": 16,
+      "post_id": 34,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2026-01-19T08:16:14.803Z",
+      "username": "charleskim",
+      "endpoint": "https://forum.phoenix.money/posts/34/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_16_post_1_id_34_v3.json",
+      "sha256": "310e7af974e733b946f93331a381deec67c5616020f44c35acea0629680cb011"
+    },
+    {
+      "topic_id": 16,
+      "post_id": 34,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2026-01-20T04:24:34.338Z",
+      "username": "charleskim",
+      "endpoint": "https://forum.phoenix.money/posts/34/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_16_post_1_id_34_v4.json",
+      "sha256": "cd49075d0e91674269db51615713fd7227f38f59e81b34cafffe1474f96c9cbf"
+    },
+    {
+      "topic_id": 16,
+      "post_id": 34,
+      "post_number": 1,
+      "version": 5,
+      "created_at_utc": "2026-01-20T04:24:34.695Z",
+      "username": "charleskim",
+      "endpoint": "https://forum.phoenix.money/posts/34/revisions/5.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_16_post_1_id_34_v5.json",
+      "sha256": "64cf0dddaaa53f380387879148ff90fd56dea3b88a2235ba547052729a0cafdf"
+    },
+    {
+      "topic_id": 21,
+      "post_id": 60,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-01-24T08:09:41.893Z",
+      "username": "charleskim",
+      "endpoint": "https://forum.phoenix.money/posts/60/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_21_post_1_id_60_v2.json",
+      "sha256": "9bfb8ed8560fb4ce4ee0f1fa8c27f9c3a2fbb96f0d54e1b63beffcc7852f7107"
+    },
+    {
+      "topic_id": 22,
+      "post_id": 61,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-01-24T04:32:06.777Z",
+      "username": "elster",
+      "endpoint": "https://forum.phoenix.money/posts/61/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_22_post_1_id_61_v2.json",
+      "sha256": "6bfb427f276683a747adea442d26bd163f23dd5371b2bb2401e281ce9abb6d16"
+    },
+    {
+      "topic_id": 29,
+      "post_id": 87,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-03-05T07:24:24.576Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/87/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_29_post_1_id_87_v2.json",
+      "sha256": "c6c54c9b4e9521c434843ece376ec2e7fbc92aaf0e5a30f89f82d4266184eb97"
+    },
+    {
+      "topic_id": 29,
+      "post_id": 87,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2026-03-05T07:47:34.693Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/87/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_29_post_1_id_87_v3.json",
+      "sha256": "6aaa0129579e9942248a85c538b072591a98340fb60f325face8c2c925e0c681"
+    },
+    {
+      "topic_id": 29,
+      "post_id": 87,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2026-03-13T11:17:56.577Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/87/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_29_post_1_id_87_v4.json",
+      "sha256": "2dba48ed5dd601e945f5e1454cb2a5530f885f3c63f7293c0fa081b74846428f"
+    },
+    {
+      "topic_id": 30,
+      "post_id": 88,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-03-05T23:55:27.998Z",
+      "username": "phoenixpinion",
+      "endpoint": "https://forum.phoenix.money/posts/88/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_30_post_1_id_88_v2.json",
+      "sha256": "d2a2107dc9c3b619b227d7a33f79a5e1be729728a903d83db1103a45eff7633e"
+    },
+    {
+      "topic_id": 32,
+      "post_id": 108,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-04-20T04:45:23.687Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/108/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_32_post_1_id_108_v2.json",
+      "sha256": "f4db6e44961c6d9dccd4413c0774ee6933d8711bab54a4979a10c3b0272c382d"
+    },
+    {
+      "topic_id": 32,
+      "post_id": 108,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2026-04-20T11:57:54.835Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/108/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_32_post_1_id_108_v3.json",
+      "sha256": "628c8a85a35d01cf657ed407fefd06ff195387f9c7a7c559c278a9b7b86e227c"
+    },
+    {
+      "topic_id": 32,
+      "post_id": 108,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2026-08-29T00:53:46.994Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/108/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_32_post_1_id_108_v4.json",
+      "sha256": "05d02b0f1b77f70dce0f0b6d4603c04417772f4c4dcac9edc25e58490045f5ee"
+    },
+    {
+      "topic_id": 38,
+      "post_id": 122,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-07-16T10:01:37.774Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/122/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_38_post_1_id_122_v2.json",
+      "sha256": "d5d8e34d62df1516bbf1b10bf42611c60e6a8d02b6659a01570f8a1f54fdb4db"
+    },
+    {
+      "topic_id": 38,
+      "post_id": 122,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2026-07-16T10:02:46.107Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/122/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_38_post_1_id_122_v3.json",
+      "sha256": "cb82de3507c98c28456933f6cef0994858a99d5f84ec71e9665c674e5e765198"
+    },
+    {
+      "topic_id": 38,
+      "post_id": 122,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2026-07-16T10:03:31.759Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/122/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_38_post_1_id_122_v4.json",
+      "sha256": "f63f0fca9cb3f65d815a75f75bb1820164921fe22f17f0d0cf04d9ab5f8ab314"
+    },
+    {
+      "topic_id": 38,
+      "post_id": 122,
+      "post_number": 1,
+      "version": 5,
+      "created_at_utc": "2026-07-17T07:36:19.562Z",
+      "username": "rose",
+      "endpoint": "https://forum.phoenix.money/posts/122/revisions/5.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_38_post_1_id_122_v5.json",
+      "sha256": "6890bc2a91a9b6d7ccb340423c3b67f1c77d9ac3d32d666295a9a3e41fbc1986"
+    },
+    {
+      "topic_id": 42,
+      "post_id": 127,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-09-11T08:57:14.751Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/127/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_42_post_1_id_127_v2.json",
+      "sha256": "8f42dee80e75315a96660cf22d74640cb69aaa04d4fee545a7fae733f11198f9"
+    },
+    {
+      "topic_id": 42,
+      "post_id": 127,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2026-09-11T10:18:16.613Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/127/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_42_post_1_id_127_v3.json",
+      "sha256": "564fc0ee65a0a6fad3dab80f48b2c50ac67471910cd5d6e760d7027dae6ba917"
+    },
+    {
+      "topic_id": 42,
+      "post_id": 127,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2026-09-11T10:26:24.089Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/127/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_42_post_1_id_127_v4.json",
+      "sha256": "7d4278aa37b1aa71dd2dbf4dc21dedbd581631d469051b022d16233091d541ac"
+    },
+    {
+      "topic_id": 45,
+      "post_id": 136,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-10-06T01:04:59.723Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/136/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_45_post_1_id_136_v2.json",
+      "sha256": "8b12d443babf4fabbf94bbed3f47980fca74d3c966238acca1486dd9c666ebee"
+    },
+    {
+      "topic_id": 47,
+      "post_id": 139,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-10-16T12:20:08.973Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/139/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_47_post_1_id_139_v2.json",
+      "sha256": "51fb5f28e5bb52d0c61f2aa7527e2d1ac615395be960cd4c72f1ec265dd0ebbc"
+    },
+    {
+      "topic_id": 47,
+      "post_id": 139,
+      "post_number": 1,
+      "version": 3,
+      "created_at_utc": "2026-10-16T14:13:21.171Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/139/revisions/3.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_47_post_1_id_139_v3.json",
+      "sha256": "459c5d07db0b56576a059917ccd3cb6d315e0cfc3f25fd27d4bd6ce68273e8b8"
+    },
+    {
+      "topic_id": 47,
+      "post_id": 139,
+      "post_number": 1,
+      "version": 4,
+      "created_at_utc": "2026-10-19T09:11:56.264Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/139/revisions/4.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_47_post_1_id_139_v4.json",
+      "sha256": "6cf3317558c030d6445b5b0a2c6ad333d34b8546ef2193a3d1778e51ffec9bdb"
+    },
+    {
+      "topic_id": 47,
+      "post_id": 139,
+      "post_number": 1,
+      "version": 5,
+      "created_at_utc": "2026-10-23T02:20:07.043Z",
+      "username": "0xphilipp",
+      "endpoint": "https://forum.phoenix.money/posts/139/revisions/5.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_47_post_1_id_139_v5.json",
+      "sha256": "15557db9d781ff088ced771447867b29c3b6a96930af9e5ddd05813e6befeff9"
+    },
+    {
+      "topic_id": 70,
+      "post_id": 289,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-11-04T00:22:08.478Z",
+      "username": "vini",
+      "endpoint": "https://forum.phoenix.money/posts/289/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_70_post_1_id_289_v2.json",
+      "sha256": "76536a85f29955acb0542db56b83d43ef67ba9d9ff16ead9896b6df3e8f0738f"
+    },
+    {
+      "topic_id": 72,
+      "post_id": 305,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-11-14T02:06:14.979Z",
+      "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+      "endpoint": "https://forum.phoenix.money/posts/305/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_72_post_1_id_305_v2.json",
+      "sha256": "21adfc5b122bc4769f2a0dfc2519ad0ededc535a978dfe73ca983e732fa39b9c"
+    },
+    {
+      "topic_id": 77,
+      "post_id": 333,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-11-17T09:19:48.611Z",
+      "username": "vegas",
+      "endpoint": "https://forum.phoenix.money/posts/333/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_77_post_1_id_333_v2.json",
+      "sha256": "e2768f869e08867dd082af603890910da701c3bd456d3856894aabb1e4513379"
+    },
+    {
+      "topic_id": 83,
+      "post_id": 385,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-11-27T10:20:40.867Z",
+      "username": "leninluna",
+      "endpoint": "https://forum.phoenix.money/posts/385/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_83_post_1_id_385_v2.json",
+      "sha256": "057c927b83a85228e9b90bc655caeb9836eb98160d713dd42fb8ca421452a91a"
+    },
+    {
+      "topic_id": 85,
+      "post_id": 387,
+      "post_number": 1,
+      "version": 2,
+      "created_at_utc": "2026-11-27T11:15:28.886Z",
+      "username": "igorsoares62",
+      "endpoint": "https://forum.phoenix.money/posts/387/revisions/2.json",
+      "capture_file_in_companion_repo": "captures/forum-phoenix-money/revisions/topic_85_post_1_id_387_v2.json",
+      "sha256": "4add3d3dedecde5a3d4ecc8364ed9b97715249ab62a012e973932f3209f073db"
+    }
+  ],
+  "forum_total_captured_revision_files": 123,
+  "forum_post_sequence_gaps_all_10": [
+    {
+      "topic_id": 16,
+      "title": "Conditional, Gradual Reduction of Mint Inflation (Subject to Chain Health)",
+      "captured_posts_in_stream": 22,
+      "posts_count_reported": 22,
+      "highest_post_number": 23,
+      "post_numbers_not_in_public_stream": [
+        18
+      ]
+    },
+    {
+      "topic_id": 30,
+      "title": "LIQUIDITY ALLIANCE RECALIBRATION: Removal of WBTC.axl-WBTC.osmo single asset pool",
+      "captured_posts_in_stream": 16,
+      "posts_count_reported": 16,
+      "highest_post_number": 18,
+      "post_numbers_not_in_public_stream": [
+        13,
+        15
+      ]
+    },
+    {
+      "topic_id": 34,
+      "title": "Help m'y airdrop",
+      "captured_posts_in_stream": 2,
+      "posts_count_reported": 1,
+      "highest_post_number": 2,
+      "post_numbers_not_in_public_stream": []
+    },
+    {
+      "topic_id": 35,
+      "title": "Luna terra airdrop",
+      "captured_posts_in_stream": 2,
+      "posts_count_reported": 1,
+      "highest_post_number": 2,
+      "post_numbers_not_in_public_stream": []
+    },
+    {
+      "topic_id": 45,
+      "title": "The Phoenix Directive",
+      "captured_posts_in_stream": 2,
+      "posts_count_reported": 1,
+      "highest_post_number": 2,
+      "post_numbers_not_in_public_stream": []
+    },
+    {
+      "topic_id": 47,
+      "title": "Phoenix Foundation: Appointment of an Emergency Supervisor",
+      "captured_posts_in_stream": 92,
+      "posts_count_reported": 92,
+      "highest_post_number": 100,
+      "post_numbers_not_in_public_stream": [
+        64,
+        68,
+        69,
+        70,
+        77,
+        93,
+        94,
+        99
+      ]
+    },
+    {
+      "topic_id": 62,
+      "title": "Temporary Suspension of Phoenix Directive Alliance Rewards",
+      "captured_posts_in_stream": 8,
+      "posts_count_reported": 8,
+      "highest_post_number": 10,
+      "post_numbers_not_in_public_stream": [
+        4,
+        6
+      ]
+    },
+    {
+      "topic_id": 64,
+      "title": "Phoenix Foundation Changes: five changes to how funding is approved and overseen",
+      "captured_posts_in_stream": 5,
+      "posts_count_reported": 5,
+      "highest_post_number": 6,
+      "post_numbers_not_in_public_stream": [
+        4
+      ]
+    },
+    {
+      "topic_id": 80,
+      "title": "Validator Self-Bonding and Economic Alignment Upgrade",
+      "captured_posts_in_stream": 2,
+      "posts_count_reported": 1,
+      "highest_post_number": 2,
+      "post_numbers_not_in_public_stream": []
+    },
+    {
+      "topic_id": 87,
+      "title": "Preserve TLA liquidity incentives while removing validator stake and ending PD Treasury Alliance funding",
+      "captured_posts_in_stream": 19,
+      "posts_count_reported": 19,
+      "highest_post_number": 20,
+      "post_numbers_not_in_public_stream": [
+        7
+      ]
+    }
+  ]
+}

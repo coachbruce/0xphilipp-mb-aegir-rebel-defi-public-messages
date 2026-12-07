@@ -1,0 +1,1229 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 387,
+        "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "username": "Igorsoares62",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+        "created_at": "2026-11-27T11:13:13.910Z",
+        "cooked": "<p>Author: Igor Soares \u00b7 Pre-proposal for discussion \u00b7 2026-11-27</p>\n<p><em>*The forum limits a post to 10,000 characters, so the proposal is in three posts: this one has the summary, payment, timeline and the questions for you; the next two have the technical design, ownership, costs, budget, my track record and the risks.*</em></p>\n<p><strong>## Summary</strong></p>\n<p>Terra reaches other Cosmos chains through IBC, and Ethereum through third-party infrastructure. It has no bridge that the Terra community itself owns, and no direct route to BNB Chain or Solana. This proposal deploys Hyperlane, the permissionless messaging network that links more than 150 chains across EVM, Solana and Cosmos, on Terra (`phoenix-1`). It sets up a validator set drawn from Terra\u2019s own validators, opens canonical LUNA routes to Ethereum, BNB Chain and Solana, and operates the deployment for twelve months.</p>\n<p>Requested: <strong>**US$ 75,000**</strong> for the work, paid in LUNA from the community pool (about 2,310,000 LUNA at US$ 0.0325 per LUNA, 1.45% of the pool) in three milestone proposals. Nothing is paid before a working deployment on the testnet is shown. Network fees for the mainnet deployment (up to US$ 1,500) are separate, paid at cost and advanced together with the first milestone.</p>\n<p>Every contract on Terra ends up owned and administered by Terra governance. The contracts on Ethereum, BNB Chain and Solana are owned and administered by a multisig formed by the bridge\u2019s validators. The deployer keeps no key with any power.</p>\n<p>This is the same stack I built and operate on Terra Classic, which shares Terra\u2019s code family: Cosmos SDK, CosmWasm and `terra` addresses. Because the contracts, the configuration and the tooling already exist, the mainnet deployment is delivered within <strong>**60 days**</strong> of this proposal being approved.</p>\n<p><strong>## Why</strong></p>\n<p>- <strong>**Reach.**</strong> One Hyperlane deployment gives Terra direct routes to Ethereum, BNB Chain and Solana and, later, to any of the other networks Hyperlane connects.</p>\n<p>- <strong>**Owned by the community.**</strong> Today every path out of the Cosmos ecosystem depends on infrastructure run by someone else. Hyperlane is permissionless: Terra chooses its own validators and governance owns the contracts.</p>\n<p>- <strong>**Assets for Terra DeFi.**</strong> The same deployment can bring outside assets in. On Terra Classic it brought WBTC, WETH and tokenized gold onto the chain.</p>\n<p>- <strong>**No vendor dependency.**</strong> Everything is open source. If this team disappears, Terra still owns and can operate the bridge.</p>\n<p><strong>## What this is not</strong></p>\n<p>It is not a trustless bridge and does not claim to be. A message is accepted when a threshold of validators signs it. The design below makes that trust wide, visible and bounded.</p>\n<p><strong>## Milestones and payment</strong></p>\n<p>- <strong>**M1**</strong>: Deliverable: Testnet deployment, both directions; Evidence: transaction hashes, public repository, recorded demo; Payment: US$ 22,500 (30%), plus the US$ 1,500 advance for mainnet deployment fees</p>\n<p>- <strong>**M2**</strong>: Deliverable: Mainnet core, at least 3 validators live, LUNA routes open with caps and pause, ownership handed over, UI, registry submission; Evidence: addresses, validator announcements, ownership readings, first delivered messages; Payment: US$ 37,500 (50%)</p>\n<p>- <strong>**M3**</strong>: Deliverable: Six months of operation, inbound asset routes, explorer and dashboard; Evidence: uptime and volume report, incident log; Payment: US$ 15,000 (20%)</p>\n<p>Each milestone is its own community pool spend proposal, submitted only after its evidence is public. The LUNA amount is fixed at the 7-day average price on the day each proposal is submitted. Operation continues until twelve months after M2 with no further payment.</p>\n<p>If a proposal is rejected, work stops there and everything delivered stays open source and community-owned.</p>\n<p>The mainnet deployment fees (up to US$ 1,500, separate from the US$ 75,000) are detailed in the next post.</p>\n<p><strong>## Timeline: delivery in 60 days</strong></p>\n<p>Day 0 is the day this proposal is approved.</p>\n<p>- <strong>**1 to 20**</strong>: Work: testnet deployment and transfers in both directions; validator recruitment and onboarding; multisigs created; code upload authorization submitted to governance; Result: M1 evidence published on day 20</p>\n<p>- <strong>**21 to 27**</strong>: Work: M1 payment proposal in voting; mainnet configuration prepared; Result: deployment fees in hand</p>\n<p>- <strong>**28 to 50**</strong>: Work: mainnet core on Terra; contracts on Ethereum, BNB Chain and Solana; validators announce; relayer live; LUNA routes tested with small amounts; Result: bridge working on mainnet</p>\n<p>- <strong>**51 to 60**</strong>: Work: caps and pause set; ownership handed to governance and to the validator multisig; UI live; registry submission; M2 evidence published; Result: <strong>**project delivered on day 60**</strong></p>\n<p>- <strong>**after day 60**</strong>: Work: twelve months of operation; inbound asset routes, explorer and dashboard; six-month report; Result: M3</p>\n<p>The 60 days depend on two things outside my control: three validators confirmed by day 20, and the governance votes (code upload authorization and the M1 payment) passing on their first submission. If either slips, the delivery date moves by the same number of days, and I report it in the discussion thread.</p>\n<p><strong>## Questions for the community</strong></p>\n<p>1. Which validators are willing to run a Hyperlane validator (server, AWS account, S3 bucket)?</p>\n<p>2. Are Ethereum, BNB Chain and Solana the right first destinations, and which two outside assets should come to Terra?</p>\n<p>3. Should the pause switch stay with the validator multisig while governance owns everything else?</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-11-27T11:15:28.879Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 8,
+        "readers_count": 7,
+        "score": 1.6,
+        "yours": false,
+        "topic_id": 85,
+        "topic_slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+        "display_username": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 102,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana/85/1",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      },
+      {
+        "id": 388,
+        "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "username": "Igorsoares62",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+        "created_at": "2026-11-27T11:16:06.440Z",
+        "cooked": "<p><strong>**Part 2 of 3: design, ownership, scope and costs**</strong></p>\n<p><strong>## How it works, and what each role needs</strong></p>\n<p>- <strong>**Validators**</strong> watch the Terra mailbox contract. For every outgoing message each validator signs a checkpoint and publishes the signature. A validator never moves funds and never submits transactions for users.</p>\n<p>- <strong>**Checkpoint storage.**</strong> Each validator needs an AWS account with one S3 bucket. The bucket holds two kinds of public files: the validator\u2019s announcement (which tells the network where its signatures are) and the signed checkpoints. The bucket must be publicly readable; only the validator writes to it. The cost is a few dollars a month.</p>\n<p>- <strong>**Relayer.**</strong> It reads the signatures from the validators\u2019 buckets, waits until the required number agree (the quorum), and delivers the message to the destination chain. It cannot forge a message: without the quorum of signatures the destination contract rejects it. One relayer is enough; more can run in parallel for redundancy.</p>\n<p>- <strong>**Minimum to open the routes:**</strong> 3 independent validators (2 of 3 must sign) and 1 relayer. The target is 5 validators (3 of 5). Routes do not open on mainnet with fewer than 3.</p>\n<p><strong>## Ownership</strong></p>\n<p>- <strong>**Terra: mailbox, security modules, hooks, gas paymaster, LUNA route (owner and CosmWasm admin of each contract)**</strong>: Owner and admin: Terra governance (the governance module account)</p>\n<p>- <strong>**Ethereum and BNB Chain: synthetic LUNA contracts and their proxy admins**</strong>: Owner and admin: a Safe multisig whose signers are the bridge\u2019s validators</p>\n<p>- <strong>**Solana: synthetic LUNA program, including upgrade authority**</strong>: Owner and admin: a Squads multisig whose signers are the bridge\u2019s validators</p>\n<p>Why a validator multisig on the other chains: Terra governance cannot sign transactions on Ethereum, BNB Chain or Solana. If one of those contracts ever needs a change (a new validator, a fix, an upgrade), several independent operators must approve it together, and no single person can do it alone. The multisig threshold matches the validator threshold.</p>\n<p>After handover the on-chain ownership readings for every contract are published, so anyone can check that the deployer holds nothing.</p>\n<p><strong>### How governance ownership works</strong></p>\n<p>Any change to the Terra contracts is a governance proposal that carries the contract call, exactly like other proposals that execute or migrate a contract. If it passes, the chain executes it; nobody signs afterwards. Changing the accepted validators, the security module, the gas paymaster or the contract code all go through a vote.</p>\n<p>This model is already in production on Terra Classic, where governance took ownership of the Hyperlane contracts by proposal <span class=\"hashtag-raw\">#12229</span>.</p>\n<p>Two consequences the community should weigh:</p>\n<p>- <strong>**Owner actions take a full voting period.**</strong> Replacing a validator is a proposal with a 7-day vote.</p>\n<p>- <strong>**The emergency pause cannot wait 7 days.**</strong> The proposal is that governance owns everything except the pause switch, which the validator multisig holds. A pauser can stop messages; it cannot move funds, change validators or upgrade code. This split is one of the questions for the community below.</p>\n<p><strong>## Security controls</strong></p>\n<p>- <strong>**Validator set**</strong>: What is delivered: minimum 3 at threshold 2, target 5 at threshold 3, independent Terra validators, to be confirmed during this discussion</p>\n<p>- <strong>**Key separation**</strong>: What is delivered: validator, relayer and owner keys are different keys on different machines</p>\n<p>- <strong>**Volume caps**</strong>: What is delivered: per-route rate limit, so no single event can empty a route</p>\n<p>- <strong>**Emergency pause**</strong>: What is delivered: pausable security module; the pause switch is held by the validator multisig (see Ownership)</p>\n<p>- <strong>**Code**</strong>: What is delivered: the Hyperlane CosmWasm contracts already running on Terra Classic, and the upstream audited EVM and Solana releases; any change needed for Terra is published before mainnet</p>\n<p><strong>## Technical fit</strong></p>\n<p>- Terra runs Cosmos SDK with CosmWasm and uses `terra` addresses, as Terra Classic does. The Hyperlane CosmWasm contracts, the agents and the tooling used on Terra Classic apply directly, and the configuration is the same: security modules, gas paymaster and oracle, hooks, routes and agent settings. This is what makes a 60-day delivery realistic.</p>\n<p>- Contract uploads on Terra are restricted to governance and whitelisted addresses (proposal <span class=\"hashtag-raw\">#4854</span>). The deployment therefore includes one governance step: authorizing the deployment address to upload the Hyperlane code, as proposal <span class=\"hashtag-raw\">#4859</span> did for another project, or storing the code by proposal.</p>\n<p>- Still to be confirmed on the testnet: the contract build against Terra\u2019s current CosmWasm version, and gas and fee settings for the agents.</p>\n<p><strong>## Scope</strong></p>\n<p>1. <strong>**Testnet**</strong>: full stack on the Terra testnet against Sepolia and Solana devnet, with transfers in both directions. If the public testnet is not usable, a public local package that anyone can run.</p>\n<p>2. <strong>**Mainnet core**</strong> on Terra: mailbox, multisig security module, gas paymaster with oracle, hooks, validator announcements.</p>\n<p>3. <strong>**Validators**</strong>: setup guide (server, AWS account, S3 bucket, keys), onboarding and support for each operator.</p>\n<p>4. <strong>**Relayer**</strong>: configured and operated for twelve months, with a public status page.</p>\n<p>5. <strong>**LUNA routes**</strong> from Terra to Ethereum, BNB Chain and Solana.</p>\n<p>6. <strong>**Inbound asset routes**</strong>: up to two outside assets brought onto Terra (for example WBTC and WETH from Ethereum), chosen by the community.</p>\n<p>7. <strong>**Limits and pause**</strong> configured on every route before it opens.</p>\n<p>8. <strong>**Ownership handover**</strong> as in the table above, with published readings.</p>\n<p>9. <strong>**Interface and visibility**</strong>: hosted bridge UI with fees quoted on-chain, a message explorer and a public monitoring dashboard, all open source.</p>\n<p>10. <strong>**Registry and documentation**</strong>: Terra and its routes submitted to the official Hyperlane registry; runbooks for validators, relayer and multisig signers; one public report per milestone.</p>\n<p>Out of scope of the US$ 75,000: mainnet network fees (see \u201cMainnet deployment fees\u201d), servers for validators and relayer (see \u201cInfrastructure\u201d), liquidity for the tokens on destination chains, exchange listings, audits of Hyperlane itself.</p>\n<p><strong>## Mainnet deployment fees (separate from the US$ 75,000)</strong></p>\n<p>Creating the contracts on mainnet costs network fees that must be paid at the moment of deployment. They are not part of the price of the work. They are advanced with the M1 payment, so the funds are in hand when the mainnet deployment starts, and they are accounted for transaction by transaction.</p>\n<p>- <strong>**Solana**</strong>: What is paid: program deployment and account rent, about 12 SOL, budgeted at US$ 100 per SOL; Estimate: US$ 1,200</p>\n<p>- <strong>**Ethereum**</strong>: What is paid: contract creation and configuration, budgeted at 0.1 ETH; Estimate: US$ 175</p>\n<p>- <strong>**BNB Chain**</strong>: What is paid: contract creation and configuration, budgeted at 0.1 BNB; Estimate: US$ 55</p>\n<p>- <strong>**Terra**</strong>: What is paid: code upload and contract creation, budgeted at 1,000 LUNA; Estimate: US$ 35</p>\n<p>- <strong>**Total (rounded up)**</strong>: Estimate: <strong>**US$ 1,500**</strong></p>\n<p>Prices of 2026-11-27: SOL US$ 73.33, ETH US$ 1,727.43, BNB US$ 562.91, LUNA US$ 0.0325. SOL is budgeted at US$ 100, not at today\u2019s price, because the price can rise between this proposal and the day the tokens are bought. Ethereum and BNB Chain fees are very low today; the budget leaves room for a fee spike. Most of the Solana amount is account rent, which stays locked in the live programs.</p>\n<p>A public report lists every transaction generated by the deployment, with its hash and its cost, and the price paid for the tokens. Whatever is not spent is refunded to the community pool.</p>\n<p>The relayer needs no gas budget from the community pool: the gas paymaster charges each user the delivery cost, and that is what pays the relayer operator.</p>\n<p><strong>## Infrastructure: who runs the servers</strong></p>\n<p>The preferred model is that Terra validators run the Hyperlane validators themselves, at their own cost. That is also what makes the validator set independent.</p>\n<p>If there are no volunteers, the servers can be contracted. One server costs about US$ 150 per month.</p>\n<p>- <strong>**Minimum: 3 validators + 1 relayer**</strong>: Servers: 4; Per month: US$ 600; Six months: US$ 3,600; Twelve months: US$ 7,200</p>\n<p>- <strong>**Target: 5 validators + 1 relayer**</strong>: Servers: 6; Per month: US$ 900; Six months: US$ 5,400; Twelve months: US$ 10,800</p>\n<p>This cost is <strong>**not**</strong> part of the US$ 75,000. If needed it is requested as a separate six-month item, and only for the servers the community does not provide. Contracted validators are a fallback: validators run by one contractor are less independent than validators run by separate operators, so each contracted one should be replaced by a Terra validator as soon as one is available.</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-11-27T11:16:06.440Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 10,
+        "readers_count": 9,
+        "score": 7.0,
+        "yours": false,
+        "topic_id": 85,
+        "topic_slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+        "display_username": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 102,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana/85/2",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      },
+      {
+        "id": 389,
+        "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "username": "Igorsoares62",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+        "created_at": "2026-11-27T11:16:37.792Z",
+        "cooked": "<p><strong>**Part 3 of 3: delivery risks, budget, who I am, and risks**</strong></p>\n<p><strong>## What can delay delivery</strong></p>\n<p>- <strong>**Validators not ready**</strong>: Why it matters: routes cannot open with fewer than 3 independent validators; each operator must set up a server, an AWS account and an S3 bucket; Mitigation: recruitment starts during this discussion; step-by-step guide and direct support; contracted servers as fallback</p>\n<p>- <strong>**Code upload authorization**</strong>: Why it matters: the Hyperlane code cannot be uploaded on mainnet until governance authorizes it (a 7-day vote); Mitigation: the authorization is submitted during the testnet phase</p>\n<p>- <strong>**Multisig signers slow to coordinate**</strong>: Why it matters: handing over the Ethereum, BNB Chain and Solana contracts needs the validators to create and sign in the multisigs; Mitigation: multisigs are created during the testnet phase, before mainnet</p>\n<p>- <strong>**Governance calendar**</strong>: Why it matters: each payment and each ownership step is a proposal with its own deposit and 7-day vote; Mitigation: work continues between proposals; only payment waits</p>\n<p>- <strong>**Terra-specific behaviour**</strong>: Why it matters: the contract build or agent settings may need adjustment for Terra\u2019s current versions; Mitigation: the testnet milestone exists to find this before any mainnet spend</p>\n<p><strong>## Budget breakdown</strong></p>\n<p>- <strong>**Deployment engineering: testnet, mainnet core, Terra-specific adaptation**</strong>: US$ 24,000</p>\n<p>- <strong>**LUNA routes on three chains, up to two inbound asset routes, limits and pause, ownership handover**</strong>: US$ 16,000</p>\n<p>- <strong>**Validator and signer onboarding, guides, twelve months of support**</strong>: US$ 9,000</p>\n<p>- <strong>**Relayer configuration and twelve months of operation and monitoring (labour)**</strong>: US$ 12,000</p>\n<p>- <strong>**Bridge UI, message explorer and monitoring dashboard**</strong>: US$ 9,000</p>\n<p>- <strong>**Registry submission, documentation and milestone reports**</strong>: US$ 5,000</p>\n<p>- <strong>**Total**</strong>: <strong>**US$ 75,000**</strong></p>\n<p><strong>## Who</strong></p>\n<p>Igor Soares, developer. Identity verified by SolidProof ([KYC certificate](<a href=\"https://github.com/solidproof/Projects/blob/main/2026/Igor%20Soares/KYC_Certificate_Igor_Soares.jpg\" rel=\"noopener nofollow ugc\">https://github.com/solidproof/Projects/blob/main/2026/Igor%20Soares/KYC_Certificate_Igor_Soares.jpg</a>)). I designed, deployed and operate Hyperlane on Terra Classic, funded by its on-chain governance.</p>\n<p><strong>**What is live on Terra Classic today**</strong></p>\n<p>- Hyperlane core on mainnet, owned by Terra Classic governance.</p>\n<p>- LUNC and USTC routes to Ethereum, BNB Chain and Solana.</p>\n<p>- Routes that brought outside assets onto Terra Classic: WBTC, WETH and PAXG (tokenized gold) from Ethereum, and wSPYx, a tokenized S&amp;P 500 tracker. JURIS, a Terra Classic token, has a route to Solana.</p>\n<p>- Bridge interface: [bridge.terra-classic.io](<a href=\"https://bridge.terra-classic.io\" rel=\"noopener nofollow ugc\">https://bridge.terra-classic.io</a>)</p>\n<p><strong>**Governance record (Terra Classic, all passed on-chain)**</strong></p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12200</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12200\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Hyperlane integration on Terra Classic: Ethereum, BSC and Solana; Voting ended: 2025-11-17</p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12222</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12222\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Funding of the Solana mainnet deployment; Voting ended: 2026-07-01</p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12229</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12229\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Hyperlane infrastructure ownership claimed for governance; Voting ended: 2026-10-06</p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12232</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12232\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Delivery report and payment; Voting ended: 2026-10-15</p>\n<p><strong>**Public record**</strong></p>\n<p>- X: [<a class=\"mention\" href=\"/u/igorsoares62\">@igorsoares62</a>](<a href=\"https://x.com/igorsoares62\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares (@igorsoares62) / X</a>). Posts about the Hyperlane work: [post 1](<a href=\"https://x.com/igorsoares62/status/2105693585806852189\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares on X: \"Good afternoon, everyone! I\u2019m not a designer, so this is about the best I can create with Claude Code. I think it turned out better, though. \ud83d\ude04\" / X</a>), [post 2](<a href=\"https://x.com/igorsoares62/status/2095523834589786162\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares on X: \"Some people are already asking for full documentation, including the complete source code and everything that has been done so far. For transparency, all documentation is being made publicly available here: https://t.co/dwclV1TtLx\" / X</a>), [post 3](<a href=\"https://x.com/igorsoares62/status/2094570100183503007\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares on X: \"Good evening, everyone! \ud83c\udf19 Great news! \ud83c\udf89 Hyperlane has just merged the LUNC and USTC Warp Routes. This means that LUNC and USTC are now officially registered in the Hyperlane registry, marking another important milestone for Terra Classic and its cross-chain infrastructure.\" / X</a>)</p>\n<p>- GitHub: [igorv43](<a href=\"https://github.com/igorv43\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">igorv43 (Igor Soares) \u00b7 GitHub</a>) and the project organisation [terra-classic-hyperlane](<a href=\"https://github.com/terra-classic-hyperlane\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">terra-classic-hyperlane \u00b7 GitHub</a>) (UI and documentation)</p>\n<p>- Official Hyperlane registry, pull requests authored by `igorv43` and merged by the Hyperlane team: [PR <span class=\"hashtag-raw\">#1559</span>](<a href=\"https://github.com/hyperlane-xyz/hyperlane-registry/pull/1559\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">feat: add Terra Classic and Terra Classic Testnet (cosmos) + warp routes by igorv43 \u00b7 Pull Request #1559 \u00b7 hyperlane-xyz/hyperlane-registry \u00b7 GitHub</a>) (Terra Classic chain, 2026-08-20) and [PR <span class=\"hashtag-raw\">#1687</span>](<a href=\"https://github.com/hyperlane-xyz/hyperlane-registry/pull/1687\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">feat: add Terra Classic LUNC and USTC warp routes by igorv43 \u00b7 Pull Request #1687 \u00b7 hyperlane-xyz/hyperlane-registry \u00b7 GitHub</a>) (LUNC and USTC routes, 2026-08-31)</p>\n<p>- [Delivery report on the Terra Classic forum](<a href=\"https://discourse.luncgoblins.com/t/hyperlane-on-terra-classic-delivery-report-payment-proposal/563\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Hyperlane on Terra Classic \u2014 Delivery Report &amp; Payment Proposal - General - Terra Classic</a>)</p>\n<p>- [Solana funding proposal on the forum](<a href=\"https://discourse.luncgoblins.com/t/funding-proposal-hyperlane-warp-routes-deployment-on-solana-mainnet-v-2/503\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Funding Proposal \u2014 Hyperlane Warp Routes Deployment on Solana Mainnet - v.2 - General - Terra Classic</a>)</p>\n<p>- Telegram: [<a class=\"mention\" href=\"/u/igorsoares62\">@Igorsoares62</a>](<a href=\"https://t.me/Igorsoares62\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Telegram: Contact @Igorsoares62</a>)</p>\n<p><strong>**Press**</strong></p>\n<p>- [\u201cTerra Classic Approves Hyperlane Integration with Overwhelming Support\u201d (Crypto Life Digital)](<a href=\"https://cryptolifedigital.com/2025/11/18/terra-classic-approves-hyperlane-integration-with-overwhelming-support/\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Terra Classic Approves Hyperlane Integration with Overwhelming Support | Cryptolifedigital - Latest Cryptocurrency News and Blockchain</a>)</p>\n<p>- [Coverage of the payment proposal (KuCoin News)](<a href=\"https://www.kucoin.com/news/community/LUNC/6ac8cc7838a2640007935291\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">New Proposal Requests 253 Million $LUNC For Hyperlane Paymen | KuCoin</a>)</p>\n<p><strong>## After twelve months</strong></p>\n<p>The gas paymaster charges users the delivery cost, so the relayer is designed to break even. Operation then continues on fees, is handed to community operators with the runbooks, or is covered by a smaller follow-up proposal.</p>\n<p><strong>## Risks</strong></p>\n<p>- <strong>**Validator or owner key compromise**</strong> is the main risk of this model. The controls above (independent validators, multisig and governance ownership, caps, pause, separated keys) limit both the likelihood and the damage.</p>\n<p>- <strong>**Governance holds full owner power.**</strong> As owner, Terra governance can change the security module (and with it the accepted validators), reconfigure the gas paymaster and hooks, and migrate the contracts. The same power could point a route at a malicious security module or migrate to code that drains it. The bridge on the Terra side is therefore as safe as a governance vote is hard to capture, which is the same protection the chain\u2019s own upgrades have. The validators accepted on Ethereum, BNB Chain and Solana are not under Terra governance: they are set in the contracts on those chains, owned by the validator multisig.</p>\n<p>- <strong>**Low usage.**</strong> Routes are useful only if holders and Terra applications use them. Liquidity on the other side is outside this scope.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 3,
+        "updated_at": "2026-11-27T11:16:37.792Z",
+        "reply_count": 0,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 2,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 12.4,
+        "yours": false,
+        "topic_id": 85,
+        "topic_slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+        "display_username": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://github.com/solidproof/Projects/blob/main/2026/Igor%20Soares/KYC_Certificate_Igor_Soares.jpg",
+            "internal": false,
+            "reflection": false,
+            "title": "KYC_Certificate_Igor_Soares.jpg",
+            "clicks": 2
+          },
+          {
+            "url": "https://bridge.terra-classic.io",
+            "internal": false,
+            "reflection": false,
+            "title": "Terra Classic Bridge",
+            "clicks": 1
+          },
+          {
+            "url": "https://discourse.luncgoblins.com/t/funding-proposal-hyperlane-warp-routes-deployment-on-solana-mainnet-v-2/503",
+            "internal": false,
+            "reflection": false,
+            "title": "Funding Proposal \u2014 Hyperlane Warp Routes Deployment on Solana Mainnet - v.2 - General - Terra Classic",
+            "clicks": 1
+          },
+          {
+            "url": "https://finder.terraclassic.community/mainnet/proposal/12232",
+            "internal": false,
+            "reflection": false,
+            "title": "Galaxy Finder",
+            "clicks": 0
+          },
+          {
+            "url": "https://x.com/igorsoares62",
+            "internal": false,
+            "reflection": false,
+            "title": "Igor Soares (@igorsoares62) / X",
+            "clicks": 0
+          },
+          {
+            "url": "https://x.com/igorsoares62/status/2105693585806852189",
+            "internal": false,
+            "reflection": false,
+            "title": "Igor Soares on X: \"Good afternoon, everyone! I\u2019m not a designer, so this is about the best I can create with Claude Code. I think it turned out better, though. \ud83d\ude04\" / X",
+            "clicks": 0
+          },
+          {
+            "url": "https://github.com/igorv43",
+            "internal": false,
+            "reflection": false,
+            "title": "igorv43 (Igor Soares) \u00b7 GitHub",
+            "clicks": 0
+          },
+          {
+            "url": "https://github.com/terra-classic-hyperlane",
+            "internal": false,
+            "reflection": false,
+            "title": "terra-classic-hyperlane \u00b7 GitHub",
+            "clicks": 0
+          },
+          {
+            "url": "https://github.com/hyperlane-xyz/hyperlane-registry/pull/1559",
+            "internal": false,
+            "reflection": false,
+            "clicks": 0
+          },
+          {
+            "url": "https://finder.terraclassic.community/mainnet/proposal/12200",
+            "internal": false,
+            "reflection": false,
+            "title": "Galaxy Finder",
+            "clicks": 0
+          },
+          {
+            "url": "https://t.me/Igorsoares62",
+            "internal": false,
+            "reflection": false,
+            "title": "Telegram: Contact @Igorsoares62",
+            "clicks": 0
+          },
+          {
+            "url": "https://cryptolifedigital.com/2025/11/18/terra-classic-approves-hyperlane-integration-with-overwhelming-support/",
+            "internal": false,
+            "reflection": false,
+            "title": "Terra Classic Approves Hyperlane Integration with Overwhelming Support | Cryptolifedigital - Latest Cryptocurrency News and Blockchain",
+            "clicks": 0
+          },
+          {
+            "url": "https://www.kucoin.com/news/community/LUNC/6ac8cc7838a2640007935291",
+            "internal": false,
+            "reflection": false,
+            "title": "New Proposal Requests 253 Million $LUNC For Hyperlane Paymen | KuCoin",
+            "clicks": 0
+          },
+          {
+            "url": "https://x.com/igorsoares62/status/2095523834589786162",
+            "internal": false,
+            "reflection": false,
+            "title": "Igor Soares on X: \"Some people are already asking for full documentation, including the complete source code and everything that has been done so far. For transparency, all documentation is being made publicly available here: https://t.co/dwclV1TtLx\" / X",
+            "clicks": 0
+          },
+          {
+            "url": "https://x.com/igorsoares62/status/2094570100183503007",
+            "internal": false,
+            "reflection": false,
+            "title": "Igor Soares on X: \"Good evening, everyone! \ud83c\udf19 Great news! \ud83c\udf89 Hyperlane has just merged the LUNC and USTC Warp Routes. This means that LUNC and USTC are now officially registered in the Hyperlane registry, marking another important milestone for Terra Classi",
+            "clicks": 0
+          },
+          {
+            "url": "https://github.com/hyperlane-xyz/hyperlane-registry/pull/1687",
+            "internal": false,
+            "reflection": false,
+            "title": "feat: add Terra Classic LUNC and USTC warp routes by igorv43 \u00b7 Pull Request #1687 \u00b7 hyperlane-xyz/hyperlane-registry \u00b7 GitHub",
+            "clicks": 0
+          },
+          {
+            "url": "https://discourse.luncgoblins.com/t/hyperlane-on-terra-classic-delivery-report-payment-proposal/563",
+            "internal": false,
+            "reflection": false,
+            "title": "Hyperlane on Terra Classic \u2014 Delivery Report & Payment Proposal - General - Terra Classic",
+            "clicks": 0
+          },
+          {
+            "url": "https://finder.terraclassic.community/mainnet/proposal/12222",
+            "internal": false,
+            "reflection": false,
+            "title": "Galaxy Finder",
+            "clicks": 0
+          },
+          {
+            "url": "https://finder.terraclassic.community/mainnet/proposal/12229",
+            "internal": false,
+            "reflection": false,
+            "title": "Galaxy Finder",
+            "clicks": 0
+          }
+        ],
+        "read": true,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 102,
+          "username": "Igorsoares62",
+          "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+          "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 102,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana/85/3",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      }
+    ],
+    "stream": [
+      387,
+      388,
+      389
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      9
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Dynamic Minimum Validator Commission to Improve LUNA Decentralization and Nakamoto Coefficient",
+      "id": 33,
+      "title": "Dynamic Minimum Validator Commission to Improve LUNA Decentralization and Nakamoto Coefficient",
+      "slug": "dynamic-minimum-validator-commission-to-improve-luna-decentralization-and-nakamoto-coefficient",
+      "posts_count": 10,
+      "reply_count": 6,
+      "highest_post_number": 10,
+      "image_url": null,
+      "created_at": "2026-05-18T13:05:03.281Z",
+      "last_posted_at": "2026-09-25T00:10:54.452Z",
+      "bumped": true,
+      "bumped_at": "2026-09-25T00:10:54.452Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Dynamic Minimum Validator Commission to Improve LUNA Decentralization and Nakamoto Coefficient\n\nSummary\nThis discussion proposes that the Terra / LUNA community explore a Dynamic Minimum Validator Commission mechanism fo&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 2,
+          "name": "software-upgrade",
+          "slug": "software-upgrade"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 318,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 65,
+            "username": "OG_MAx",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/o/bb73d2/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 64,
+            "username": "libertalia",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/l/e19b73/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 61,
+            "username": "HighStakes",
+            "name": "Thomas",
+            "avatar_template": "/user_avatar/forum.phoenix.money/highstakes/{size}/46_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 74,
+            "username": "QuietWillow11",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/q/258eb7/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7,
+            "username": "rose",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Temporary Suspension of Phoenix Directive Alliance Rewards",
+      "id": 62,
+      "title": "Temporary Suspension of Phoenix Directive Alliance Rewards",
+      "slug": "temporary-suspension-of-phoenix-directive-alliance-rewards",
+      "posts_count": 13,
+      "reply_count": 11,
+      "highest_post_number": 15,
+      "image_url": null,
+      "created_at": "2026-10-30T14:50:19.112Z",
+      "last_posted_at": "2026-12-05T18:37:28.020Z",
+      "bumped": true,
+      "bumped_at": "2026-12-05T18:37:28.020Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Temporary Suspension of Phoenix Directive Alliance Rewards \nI would like to propose temporarily suspending the Alliance inflation rewards currently allocated to the Phoenix Directive treasury. \nBackground \nThe Phoenix Di&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 12,
+      "views": 303,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 79,
+            "username": "Vegas",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Native Subscription Payment Module for Terra",
+      "id": 76,
+      "title": "Native Subscription Payment Module for Terra",
+      "slug": "native-subscription-payment-module-for-terra",
+      "posts_count": 7,
+      "reply_count": 2,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2026-11-16T13:59:01.458Z",
+      "last_posted_at": "2026-12-06T19:48:34.320Z",
+      "bumped": true,
+      "bumped_at": "2026-12-06T19:48:34.320Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Native Subscription Payment Module for Terra\nI believe Terra needs to start looking seriously at developing unique products and functionality that could attract new builders, businesses and users to the ecosystem. \nWe al&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 100,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 79,
+            "username": "Vegas",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 22,
+            "username": "David",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/d/aeb1de/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 1,
+            "username": "vini",
+            "name": "Vini",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 130,
+            "username": "oliviawilson",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/o/cc9497/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 127,
+            "username": "Pedro_Palotes",
+            "name": "Pedro Palotes",
+            "avatar_template": "/user_avatar/forum.phoenix.money/pedro_palotes/{size}/161_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "My Concerns Regarding Proposal #4859 \u2013 PFC CosmWasm Authorization",
+      "id": 81,
+      "title": "My Concerns Regarding Proposal #4859 \u2013 PFC CosmWasm Authorization",
+      "slug": "my-concerns-regarding-proposal-4859-pfc-cosmwasm-authorization",
+      "posts_count": 6,
+      "reply_count": 1,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2026-11-25T22:49:30.822Z",
+      "last_posted_at": "2026-12-05T20:09:23.938Z",
+      "bumped": true,
+      "bumped_at": "2026-12-05T20:09:23.938Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "My Concerns Regarding Proposal #4859 \u2013 PFC CosmWasm Authorization\nI have serious reservations about this proposal, and they come from previous interactions with PFC regarding bLUNA and bOSMO. \nI personally raised concern&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 92,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 74,
+            "username": "QuietWillow11",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/q/258eb7/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 125,
+            "username": "rachelgarcia",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/r/278dde/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "PFC_Validator. GraveDigger First: Accountability Before Calls for Foundation Leadership Removal",
+      "id": 78,
+      "title": "PFC_Validator. GraveDigger First: Accountability Before Calls for Foundation Leadership Removal",
+      "slug": "pfc-validator-gravedigger-first-accountability-before-calls-for-foundation-leadership-removal",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2026-11-17T22:31:31.855Z",
+      "last_posted_at": "2026-11-18T12:34:56.780Z",
+      "bumped": true,
+      "bumped_at": "2026-11-18T12:34:56.780Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Governance Proposal: Prioritize GraveDigger LST Remediation Before Pursuing Foundation Leadership Removal\nTo the Terra Community and Governance Participants, \nBefore pursuing the removal of a Foundation Director, I belie&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 130,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "[Discussion] Hyperlane on Terra: community-owned LUNA routes to Ethereum, BNB Chain and Solana",
+  "id": 85,
+  "title": "[Discussion] Hyperlane on Terra: community-owned LUNA routes to Ethereum, BNB Chain and Solana",
+  "posts_count": 3,
+  "created_at": "2026-11-27T11:13:13.880Z",
+  "views": 32,
+  "reply_count": 1,
+  "like_count": 0,
+  "last_posted_at": "2026-11-27T11:16:37.792Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+  "category_id": 4,
+  "word_count": 3100,
+  "deleted_at": null,
+  "user_id": 102,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_85",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 3,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 102,
+        "username": "Igorsoares62",
+        "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+        "post_count": 3,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 102,
+      "username": "Igorsoares62",
+      "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png"
+    },
+    "last_poster": {
+      "id": 102,
+      "username": "Igorsoares62",
+      "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png"
+    },
+    "links": [
+      {
+        "url": "https://bridge.terra-classic.io",
+        "title": "Terra Classic Bridge",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 102,
+        "domain": "bridge.terra-classic.io",
+        "root_domain": "terra-classic.io"
+      },
+      {
+        "url": "https://discourse.luncgoblins.com/t/funding-proposal-hyperlane-warp-routes-deployment-on-solana-mainnet-v-2/503",
+        "title": "Funding Proposal \u2014 Hyperlane Warp Routes Deployment on Solana Mainnet - v.2 - General - Terra Classic",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 102,
+        "domain": "discourse.luncgoblins.com",
+        "root_domain": "luncgoblins.com"
+      }
+    ]
+  },
+  "bookmarks": [],
+  "_all_posts_hydrated": [
+    {
+      "id": 387,
+      "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "username": "Igorsoares62",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+      "created_at": "2026-11-27T11:13:13.910Z",
+      "cooked": "<p>Author: Igor Soares \u00b7 Pre-proposal for discussion \u00b7 2026-11-27</p>\n<p><em>*The forum limits a post to 10,000 characters, so the proposal is in three posts: this one has the summary, payment, timeline and the questions for you; the next two have the technical design, ownership, costs, budget, my track record and the risks.*</em></p>\n<p><strong>## Summary</strong></p>\n<p>Terra reaches other Cosmos chains through IBC, and Ethereum through third-party infrastructure. It has no bridge that the Terra community itself owns, and no direct route to BNB Chain or Solana. This proposal deploys Hyperlane, the permissionless messaging network that links more than 150 chains across EVM, Solana and Cosmos, on Terra (`phoenix-1`). It sets up a validator set drawn from Terra\u2019s own validators, opens canonical LUNA routes to Ethereum, BNB Chain and Solana, and operates the deployment for twelve months.</p>\n<p>Requested: <strong>**US$ 75,000**</strong> for the work, paid in LUNA from the community pool (about 2,310,000 LUNA at US$ 0.0325 per LUNA, 1.45% of the pool) in three milestone proposals. Nothing is paid before a working deployment on the testnet is shown. Network fees for the mainnet deployment (up to US$ 1,500) are separate, paid at cost and advanced together with the first milestone.</p>\n<p>Every contract on Terra ends up owned and administered by Terra governance. The contracts on Ethereum, BNB Chain and Solana are owned and administered by a multisig formed by the bridge\u2019s validators. The deployer keeps no key with any power.</p>\n<p>This is the same stack I built and operate on Terra Classic, which shares Terra\u2019s code family: Cosmos SDK, CosmWasm and `terra` addresses. Because the contracts, the configuration and the tooling already exist, the mainnet deployment is delivered within <strong>**60 days**</strong> of this proposal being approved.</p>\n<p><strong>## Why</strong></p>\n<p>- <strong>**Reach.**</strong> One Hyperlane deployment gives Terra direct routes to Ethereum, BNB Chain and Solana and, later, to any of the other networks Hyperlane connects.</p>\n<p>- <strong>**Owned by the community.**</strong> Today every path out of the Cosmos ecosystem depends on infrastructure run by someone else. Hyperlane is permissionless: Terra chooses its own validators and governance owns the contracts.</p>\n<p>- <strong>**Assets for Terra DeFi.**</strong> The same deployment can bring outside assets in. On Terra Classic it brought WBTC, WETH and tokenized gold onto the chain.</p>\n<p>- <strong>**No vendor dependency.**</strong> Everything is open source. If this team disappears, Terra still owns and can operate the bridge.</p>\n<p><strong>## What this is not</strong></p>\n<p>It is not a trustless bridge and does not claim to be. A message is accepted when a threshold of validators signs it. The design below makes that trust wide, visible and bounded.</p>\n<p><strong>## Milestones and payment</strong></p>\n<p>- <strong>**M1**</strong>: Deliverable: Testnet deployment, both directions; Evidence: transaction hashes, public repository, recorded demo; Payment: US$ 22,500 (30%), plus the US$ 1,500 advance for mainnet deployment fees</p>\n<p>- <strong>**M2**</strong>: Deliverable: Mainnet core, at least 3 validators live, LUNA routes open with caps and pause, ownership handed over, UI, registry submission; Evidence: addresses, validator announcements, ownership readings, first delivered messages; Payment: US$ 37,500 (50%)</p>\n<p>- <strong>**M3**</strong>: Deliverable: Six months of operation, inbound asset routes, explorer and dashboard; Evidence: uptime and volume report, incident log; Payment: US$ 15,000 (20%)</p>\n<p>Each milestone is its own community pool spend proposal, submitted only after its evidence is public. The LUNA amount is fixed at the 7-day average price on the day each proposal is submitted. Operation continues until twelve months after M2 with no further payment.</p>\n<p>If a proposal is rejected, work stops there and everything delivered stays open source and community-owned.</p>\n<p>The mainnet deployment fees (up to US$ 1,500, separate from the US$ 75,000) are detailed in the next post.</p>\n<p><strong>## Timeline: delivery in 60 days</strong></p>\n<p>Day 0 is the day this proposal is approved.</p>\n<p>- <strong>**1 to 20**</strong>: Work: testnet deployment and transfers in both directions; validator recruitment and onboarding; multisigs created; code upload authorization submitted to governance; Result: M1 evidence published on day 20</p>\n<p>- <strong>**21 to 27**</strong>: Work: M1 payment proposal in voting; mainnet configuration prepared; Result: deployment fees in hand</p>\n<p>- <strong>**28 to 50**</strong>: Work: mainnet core on Terra; contracts on Ethereum, BNB Chain and Solana; validators announce; relayer live; LUNA routes tested with small amounts; Result: bridge working on mainnet</p>\n<p>- <strong>**51 to 60**</strong>: Work: caps and pause set; ownership handed to governance and to the validator multisig; UI live; registry submission; M2 evidence published; Result: <strong>**project delivered on day 60**</strong></p>\n<p>- <strong>**after day 60**</strong>: Work: twelve months of operation; inbound asset routes, explorer and dashboard; six-month report; Result: M3</p>\n<p>The 60 days depend on two things outside my control: three validators confirmed by day 20, and the governance votes (code upload authorization and the M1 payment) passing on their first submission. If either slips, the delivery date moves by the same number of days, and I report it in the discussion thread.</p>\n<p><strong>## Questions for the community</strong></p>\n<p>1. Which validators are willing to run a Hyperlane validator (server, AWS account, S3 bucket)?</p>\n<p>2. Are Ethereum, BNB Chain and Solana the right first destinations, and which two outside assets should come to Terra?</p>\n<p>3. Should the pause switch stay with the validator multisig while governance owns everything else?</p>",
+      "post_number": 1,
+      "post_type": 1,
+      "posts_count": 3,
+      "updated_at": "2026-11-27T11:15:28.879Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 0,
+      "reads": 8,
+      "readers_count": 7,
+      "score": 1.6,
+      "yours": false,
+      "topic_id": 85,
+      "topic_slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+      "display_username": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 2,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": false,
+      "admin": false,
+      "staff": false,
+      "user_id": 102,
+      "hidden": false,
+      "trust_level": 1,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana/85/1",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null,
+      "can_vote": false
+    },
+    {
+      "id": 388,
+      "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "username": "Igorsoares62",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+      "created_at": "2026-11-27T11:16:06.440Z",
+      "cooked": "<p><strong>**Part 2 of 3: design, ownership, scope and costs**</strong></p>\n<p><strong>## How it works, and what each role needs</strong></p>\n<p>- <strong>**Validators**</strong> watch the Terra mailbox contract. For every outgoing message each validator signs a checkpoint and publishes the signature. A validator never moves funds and never submits transactions for users.</p>\n<p>- <strong>**Checkpoint storage.**</strong> Each validator needs an AWS account with one S3 bucket. The bucket holds two kinds of public files: the validator\u2019s announcement (which tells the network where its signatures are) and the signed checkpoints. The bucket must be publicly readable; only the validator writes to it. The cost is a few dollars a month.</p>\n<p>- <strong>**Relayer.**</strong> It reads the signatures from the validators\u2019 buckets, waits until the required number agree (the quorum), and delivers the message to the destination chain. It cannot forge a message: without the quorum of signatures the destination contract rejects it. One relayer is enough; more can run in parallel for redundancy.</p>\n<p>- <strong>**Minimum to open the routes:**</strong> 3 independent validators (2 of 3 must sign) and 1 relayer. The target is 5 validators (3 of 5). Routes do not open on mainnet with fewer than 3.</p>\n<p><strong>## Ownership</strong></p>\n<p>- <strong>**Terra: mailbox, security modules, hooks, gas paymaster, LUNA route (owner and CosmWasm admin of each contract)**</strong>: Owner and admin: Terra governance (the governance module account)</p>\n<p>- <strong>**Ethereum and BNB Chain: synthetic LUNA contracts and their proxy admins**</strong>: Owner and admin: a Safe multisig whose signers are the bridge\u2019s validators</p>\n<p>- <strong>**Solana: synthetic LUNA program, including upgrade authority**</strong>: Owner and admin: a Squads multisig whose signers are the bridge\u2019s validators</p>\n<p>Why a validator multisig on the other chains: Terra governance cannot sign transactions on Ethereum, BNB Chain or Solana. If one of those contracts ever needs a change (a new validator, a fix, an upgrade), several independent operators must approve it together, and no single person can do it alone. The multisig threshold matches the validator threshold.</p>\n<p>After handover the on-chain ownership readings for every contract are published, so anyone can check that the deployer holds nothing.</p>\n<p><strong>### How governance ownership works</strong></p>\n<p>Any change to the Terra contracts is a governance proposal that carries the contract call, exactly like other proposals that execute or migrate a contract. If it passes, the chain executes it; nobody signs afterwards. Changing the accepted validators, the security module, the gas paymaster or the contract code all go through a vote.</p>\n<p>This model is already in production on Terra Classic, where governance took ownership of the Hyperlane contracts by proposal <span class=\"hashtag-raw\">#12229</span>.</p>\n<p>Two consequences the community should weigh:</p>\n<p>- <strong>**Owner actions take a full voting period.**</strong> Replacing a validator is a proposal with a 7-day vote.</p>\n<p>- <strong>**The emergency pause cannot wait 7 days.**</strong> The proposal is that governance owns everything except the pause switch, which the validator multisig holds. A pauser can stop messages; it cannot move funds, change validators or upgrade code. This split is one of the questions for the community below.</p>\n<p><strong>## Security controls</strong></p>\n<p>- <strong>**Validator set**</strong>: What is delivered: minimum 3 at threshold 2, target 5 at threshold 3, independent Terra validators, to be confirmed during this discussion</p>\n<p>- <strong>**Key separation**</strong>: What is delivered: validator, relayer and owner keys are different keys on different machines</p>\n<p>- <strong>**Volume caps**</strong>: What is delivered: per-route rate limit, so no single event can empty a route</p>\n<p>- <strong>**Emergency pause**</strong>: What is delivered: pausable security module; the pause switch is held by the validator multisig (see Ownership)</p>\n<p>- <strong>**Code**</strong>: What is delivered: the Hyperlane CosmWasm contracts already running on Terra Classic, and the upstream audited EVM and Solana releases; any change needed for Terra is published before mainnet</p>\n<p><strong>## Technical fit</strong></p>\n<p>- Terra runs Cosmos SDK with CosmWasm and uses `terra` addresses, as Terra Classic does. The Hyperlane CosmWasm contracts, the agents and the tooling used on Terra Classic apply directly, and the configuration is the same: security modules, gas paymaster and oracle, hooks, routes and agent settings. This is what makes a 60-day delivery realistic.</p>\n<p>- Contract uploads on Terra are restricted to governance and whitelisted addresses (proposal <span class=\"hashtag-raw\">#4854</span>). The deployment therefore includes one governance step: authorizing the deployment address to upload the Hyperlane code, as proposal <span class=\"hashtag-raw\">#4859</span> did for another project, or storing the code by proposal.</p>\n<p>- Still to be confirmed on the testnet: the contract build against Terra\u2019s current CosmWasm version, and gas and fee settings for the agents.</p>\n<p><strong>## Scope</strong></p>\n<p>1. <strong>**Testnet**</strong>: full stack on the Terra testnet against Sepolia and Solana devnet, with transfers in both directions. If the public testnet is not usable, a public local package that anyone can run.</p>\n<p>2. <strong>**Mainnet core**</strong> on Terra: mailbox, multisig security module, gas paymaster with oracle, hooks, validator announcements.</p>\n<p>3. <strong>**Validators**</strong>: setup guide (server, AWS account, S3 bucket, keys), onboarding and support for each operator.</p>\n<p>4. <strong>**Relayer**</strong>: configured and operated for twelve months, with a public status page.</p>\n<p>5. <strong>**LUNA routes**</strong> from Terra to Ethereum, BNB Chain and Solana.</p>\n<p>6. <strong>**Inbound asset routes**</strong>: up to two outside assets brought onto Terra (for example WBTC and WETH from Ethereum), chosen by the community.</p>\n<p>7. <strong>**Limits and pause**</strong> configured on every route before it opens.</p>\n<p>8. <strong>**Ownership handover**</strong> as in the table above, with published readings.</p>\n<p>9. <strong>**Interface and visibility**</strong>: hosted bridge UI with fees quoted on-chain, a message explorer and a public monitoring dashboard, all open source.</p>\n<p>10. <strong>**Registry and documentation**</strong>: Terra and its routes submitted to the official Hyperlane registry; runbooks for validators, relayer and multisig signers; one public report per milestone.</p>\n<p>Out of scope of the US$ 75,000: mainnet network fees (see \u201cMainnet deployment fees\u201d), servers for validators and relayer (see \u201cInfrastructure\u201d), liquidity for the tokens on destination chains, exchange listings, audits of Hyperlane itself.</p>\n<p><strong>## Mainnet deployment fees (separate from the US$ 75,000)</strong></p>\n<p>Creating the contracts on mainnet costs network fees that must be paid at the moment of deployment. They are not part of the price of the work. They are advanced with the M1 payment, so the funds are in hand when the mainnet deployment starts, and they are accounted for transaction by transaction.</p>\n<p>- <strong>**Solana**</strong>: What is paid: program deployment and account rent, about 12 SOL, budgeted at US$ 100 per SOL; Estimate: US$ 1,200</p>\n<p>- <strong>**Ethereum**</strong>: What is paid: contract creation and configuration, budgeted at 0.1 ETH; Estimate: US$ 175</p>\n<p>- <strong>**BNB Chain**</strong>: What is paid: contract creation and configuration, budgeted at 0.1 BNB; Estimate: US$ 55</p>\n<p>- <strong>**Terra**</strong>: What is paid: code upload and contract creation, budgeted at 1,000 LUNA; Estimate: US$ 35</p>\n<p>- <strong>**Total (rounded up)**</strong>: Estimate: <strong>**US$ 1,500**</strong></p>\n<p>Prices of 2026-11-27: SOL US$ 73.33, ETH US$ 1,727.43, BNB US$ 562.91, LUNA US$ 0.0325. SOL is budgeted at US$ 100, not at today\u2019s price, because the price can rise between this proposal and the day the tokens are bought. Ethereum and BNB Chain fees are very low today; the budget leaves room for a fee spike. Most of the Solana amount is account rent, which stays locked in the live programs.</p>\n<p>A public report lists every transaction generated by the deployment, with its hash and its cost, and the price paid for the tokens. Whatever is not spent is refunded to the community pool.</p>\n<p>The relayer needs no gas budget from the community pool: the gas paymaster charges each user the delivery cost, and that is what pays the relayer operator.</p>\n<p><strong>## Infrastructure: who runs the servers</strong></p>\n<p>The preferred model is that Terra validators run the Hyperlane validators themselves, at their own cost. That is also what makes the validator set independent.</p>\n<p>If there are no volunteers, the servers can be contracted. One server costs about US$ 150 per month.</p>\n<p>- <strong>**Minimum: 3 validators + 1 relayer**</strong>: Servers: 4; Per month: US$ 600; Six months: US$ 3,600; Twelve months: US$ 7,200</p>\n<p>- <strong>**Target: 5 validators + 1 relayer**</strong>: Servers: 6; Per month: US$ 900; Six months: US$ 5,400; Twelve months: US$ 10,800</p>\n<p>This cost is <strong>**not**</strong> part of the US$ 75,000. If needed it is requested as a separate six-month item, and only for the servers the community does not provide. Contracted validators are a fallback: validators run by one contractor are less independent than validators run by separate operators, so each contracted one should be replaced by a Terra validator as soon as one is available.</p>",
+      "post_number": 2,
+      "post_type": 1,
+      "posts_count": 3,
+      "updated_at": "2026-11-27T11:16:06.440Z",
+      "reply_count": 1,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 0,
+      "reads": 10,
+      "readers_count": 9,
+      "score": 7.0,
+      "yours": false,
+      "topic_id": 85,
+      "topic_slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+      "display_username": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 1,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": false,
+      "admin": false,
+      "staff": false,
+      "user_id": 102,
+      "hidden": false,
+      "trust_level": 1,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana/85/2",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null
+    },
+    {
+      "id": 389,
+      "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "username": "Igorsoares62",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+      "created_at": "2026-11-27T11:16:37.792Z",
+      "cooked": "<p><strong>**Part 3 of 3: delivery risks, budget, who I am, and risks**</strong></p>\n<p><strong>## What can delay delivery</strong></p>\n<p>- <strong>**Validators not ready**</strong>: Why it matters: routes cannot open with fewer than 3 independent validators; each operator must set up a server, an AWS account and an S3 bucket; Mitigation: recruitment starts during this discussion; step-by-step guide and direct support; contracted servers as fallback</p>\n<p>- <strong>**Code upload authorization**</strong>: Why it matters: the Hyperlane code cannot be uploaded on mainnet until governance authorizes it (a 7-day vote); Mitigation: the authorization is submitted during the testnet phase</p>\n<p>- <strong>**Multisig signers slow to coordinate**</strong>: Why it matters: handing over the Ethereum, BNB Chain and Solana contracts needs the validators to create and sign in the multisigs; Mitigation: multisigs are created during the testnet phase, before mainnet</p>\n<p>- <strong>**Governance calendar**</strong>: Why it matters: each payment and each ownership step is a proposal with its own deposit and 7-day vote; Mitigation: work continues between proposals; only payment waits</p>\n<p>- <strong>**Terra-specific behaviour**</strong>: Why it matters: the contract build or agent settings may need adjustment for Terra\u2019s current versions; Mitigation: the testnet milestone exists to find this before any mainnet spend</p>\n<p><strong>## Budget breakdown</strong></p>\n<p>- <strong>**Deployment engineering: testnet, mainnet core, Terra-specific adaptation**</strong>: US$ 24,000</p>\n<p>- <strong>**LUNA routes on three chains, up to two inbound asset routes, limits and pause, ownership handover**</strong>: US$ 16,000</p>\n<p>- <strong>**Validator and signer onboarding, guides, twelve months of support**</strong>: US$ 9,000</p>\n<p>- <strong>**Relayer configuration and twelve months of operation and monitoring (labour)**</strong>: US$ 12,000</p>\n<p>- <strong>**Bridge UI, message explorer and monitoring dashboard**</strong>: US$ 9,000</p>\n<p>- <strong>**Registry submission, documentation and milestone reports**</strong>: US$ 5,000</p>\n<p>- <strong>**Total**</strong>: <strong>**US$ 75,000**</strong></p>\n<p><strong>## Who</strong></p>\n<p>Igor Soares, developer. Identity verified by SolidProof ([KYC certificate](<a href=\"https://github.com/solidproof/Projects/blob/main/2026/Igor%20Soares/KYC_Certificate_Igor_Soares.jpg\" rel=\"noopener nofollow ugc\">https://github.com/solidproof/Projects/blob/main/2026/Igor%20Soares/KYC_Certificate_Igor_Soares.jpg</a>)). I designed, deployed and operate Hyperlane on Terra Classic, funded by its on-chain governance.</p>\n<p><strong>**What is live on Terra Classic today**</strong></p>\n<p>- Hyperlane core on mainnet, owned by Terra Classic governance.</p>\n<p>- LUNC and USTC routes to Ethereum, BNB Chain and Solana.</p>\n<p>- Routes that brought outside assets onto Terra Classic: WBTC, WETH and PAXG (tokenized gold) from Ethereum, and wSPYx, a tokenized S&amp;P 500 tracker. JURIS, a Terra Classic token, has a route to Solana.</p>\n<p>- Bridge interface: [bridge.terra-classic.io](<a href=\"https://bridge.terra-classic.io\" rel=\"noopener nofollow ugc\">https://bridge.terra-classic.io</a>)</p>\n<p><strong>**Governance record (Terra Classic, all passed on-chain)**</strong></p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12200</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12200\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Hyperlane integration on Terra Classic: Ethereum, BSC and Solana; Voting ended: 2025-11-17</p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12222</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12222\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Funding of the Solana mainnet deployment; Voting ended: 2026-07-01</p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12229</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12229\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Hyperlane infrastructure ownership claimed for governance; Voting ended: 2026-10-06</p>\n<p>- <strong>**[<span class=\"hashtag-raw\">#12232</span></strong>](<a href=\"https://finder.terraclassic.community/mainnet/proposal/12232\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Galaxy Finder</a>)**: Subject: Delivery report and payment; Voting ended: 2026-10-15</p>\n<p><strong>**Public record**</strong></p>\n<p>- X: [<a class=\"mention\" href=\"/u/igorsoares62\">@igorsoares62</a>](<a href=\"https://x.com/igorsoares62\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares (@igorsoares62) / X</a>). Posts about the Hyperlane work: [post 1](<a href=\"https://x.com/igorsoares62/status/2105693585806852189\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares on X: \"Good afternoon, everyone! I\u2019m not a designer, so this is about the best I can create with Claude Code. I think it turned out better, though. \ud83d\ude04\" / X</a>), [post 2](<a href=\"https://x.com/igorsoares62/status/2095523834589786162\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares on X: \"Some people are already asking for full documentation, including the complete source code and everything that has been done so far. For transparency, all documentation is being made publicly available here: https://t.co/dwclV1TtLx\" / X</a>), [post 3](<a href=\"https://x.com/igorsoares62/status/2094570100183503007\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Igor Soares on X: \"Good evening, everyone! \ud83c\udf19 Great news! \ud83c\udf89 Hyperlane has just merged the LUNC and USTC Warp Routes. This means that LUNC and USTC are now officially registered in the Hyperlane registry, marking another important milestone for Terra Classic and its cross-chain infrastructure.\" / X</a>)</p>\n<p>- GitHub: [igorv43](<a href=\"https://github.com/igorv43\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">igorv43 (Igor Soares) \u00b7 GitHub</a>) and the project organisation [terra-classic-hyperlane](<a href=\"https://github.com/terra-classic-hyperlane\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">terra-classic-hyperlane \u00b7 GitHub</a>) (UI and documentation)</p>\n<p>- Official Hyperlane registry, pull requests authored by `igorv43` and merged by the Hyperlane team: [PR <span class=\"hashtag-raw\">#1559</span>](<a href=\"https://github.com/hyperlane-xyz/hyperlane-registry/pull/1559\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">feat: add Terra Classic and Terra Classic Testnet (cosmos) + warp routes by igorv43 \u00b7 Pull Request #1559 \u00b7 hyperlane-xyz/hyperlane-registry \u00b7 GitHub</a>) (Terra Classic chain, 2026-08-20) and [PR <span class=\"hashtag-raw\">#1687</span>](<a href=\"https://github.com/hyperlane-xyz/hyperlane-registry/pull/1687\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">feat: add Terra Classic LUNC and USTC warp routes by igorv43 \u00b7 Pull Request #1687 \u00b7 hyperlane-xyz/hyperlane-registry \u00b7 GitHub</a>) (LUNC and USTC routes, 2026-08-31)</p>\n<p>- [Delivery report on the Terra Classic forum](<a href=\"https://discourse.luncgoblins.com/t/hyperlane-on-terra-classic-delivery-report-payment-proposal/563\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Hyperlane on Terra Classic \u2014 Delivery Report &amp; Payment Proposal - General - Terra Classic</a>)</p>\n<p>- [Solana funding proposal on the forum](<a href=\"https://discourse.luncgoblins.com/t/funding-proposal-hyperlane-warp-routes-deployment-on-solana-mainnet-v-2/503\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Funding Proposal \u2014 Hyperlane Warp Routes Deployment on Solana Mainnet - v.2 - General - Terra Classic</a>)</p>\n<p>- Telegram: [<a class=\"mention\" href=\"/u/igorsoares62\">@Igorsoares62</a>](<a href=\"https://t.me/Igorsoares62\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Telegram: Contact @Igorsoares62</a>)</p>\n<p><strong>**Press**</strong></p>\n<p>- [\u201cTerra Classic Approves Hyperlane Integration with Overwhelming Support\u201d (Crypto Life Digital)](<a href=\"https://cryptolifedigital.com/2025/11/18/terra-classic-approves-hyperlane-integration-with-overwhelming-support/\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">Terra Classic Approves Hyperlane Integration with Overwhelming Support | Cryptolifedigital - Latest Cryptocurrency News and Blockchain</a>)</p>\n<p>- [Coverage of the payment proposal (KuCoin News)](<a href=\"https://www.kucoin.com/news/community/LUNC/6ac8cc7838a2640007935291\" class=\"inline-onebox\" rel=\"noopener nofollow ugc\">New Proposal Requests 253 Million $LUNC For Hyperlane Paymen | KuCoin</a>)</p>\n<p><strong>## After twelve months</strong></p>\n<p>The gas paymaster charges users the delivery cost, so the relayer is designed to break even. Operation then continues on fees, is handed to community operators with the runbooks, or is covered by a smaller follow-up proposal.</p>\n<p><strong>## Risks</strong></p>\n<p>- <strong>**Validator or owner key compromise**</strong> is the main risk of this model. The controls above (independent validators, multisig and governance ownership, caps, pause, separated keys) limit both the likelihood and the damage.</p>\n<p>- <strong>**Governance holds full owner power.**</strong> As owner, Terra governance can change the security module (and with it the accepted validators), reconfigure the gas paymaster and hooks, and migrate the contracts. The same power could point a route at a malicious security module or migrate to code that drains it. The bridge on the Terra side is therefore as safe as a governance vote is hard to capture, which is the same protection the chain\u2019s own upgrades have. The validators accepted on Ethereum, BNB Chain and Solana are not under Terra governance: they are set in the contracts on those chains, owned by the validator multisig.</p>\n<p>- <strong>**Low usage.**</strong> Routes are useful only if holders and Terra applications use them. Liquidity on the other side is outside this scope.</p>",
+      "post_number": 3,
+      "post_type": 1,
+      "posts_count": 3,
+      "updated_at": "2026-11-27T11:16:37.792Z",
+      "reply_count": 0,
+      "reply_to_post_number": 2,
+      "quote_count": 0,
+      "incoming_link_count": 2,
+      "reads": 12,
+      "readers_count": 11,
+      "score": 12.4,
+      "yours": false,
+      "topic_id": 85,
+      "topic_slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+      "display_username": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 1,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "link_counts": [
+        {
+          "url": "https://github.com/solidproof/Projects/blob/main/2026/Igor%20Soares/KYC_Certificate_Igor_Soares.jpg",
+          "internal": false,
+          "reflection": false,
+          "title": "KYC_Certificate_Igor_Soares.jpg",
+          "clicks": 2
+        },
+        {
+          "url": "https://bridge.terra-classic.io",
+          "internal": false,
+          "reflection": false,
+          "title": "Terra Classic Bridge",
+          "clicks": 1
+        },
+        {
+          "url": "https://discourse.luncgoblins.com/t/funding-proposal-hyperlane-warp-routes-deployment-on-solana-mainnet-v-2/503",
+          "internal": false,
+          "reflection": false,
+          "title": "Funding Proposal \u2014 Hyperlane Warp Routes Deployment on Solana Mainnet - v.2 - General - Terra Classic",
+          "clicks": 1
+        },
+        {
+          "url": "https://finder.terraclassic.community/mainnet/proposal/12232",
+          "internal": false,
+          "reflection": false,
+          "title": "Galaxy Finder",
+          "clicks": 0
+        },
+        {
+          "url": "https://x.com/igorsoares62",
+          "internal": false,
+          "reflection": false,
+          "title": "Igor Soares (@igorsoares62) / X",
+          "clicks": 0
+        },
+        {
+          "url": "https://x.com/igorsoares62/status/2105693585806852189",
+          "internal": false,
+          "reflection": false,
+          "title": "Igor Soares on X: \"Good afternoon, everyone! I\u2019m not a designer, so this is about the best I can create with Claude Code. I think it turned out better, though. \ud83d\ude04\" / X",
+          "clicks": 0
+        },
+        {
+          "url": "https://github.com/igorv43",
+          "internal": false,
+          "reflection": false,
+          "title": "igorv43 (Igor Soares) \u00b7 GitHub",
+          "clicks": 0
+        },
+        {
+          "url": "https://github.com/terra-classic-hyperlane",
+          "internal": false,
+          "reflection": false,
+          "title": "terra-classic-hyperlane \u00b7 GitHub",
+          "clicks": 0
+        },
+        {
+          "url": "https://github.com/hyperlane-xyz/hyperlane-registry/pull/1559",
+          "internal": false,
+          "reflection": false,
+          "clicks": 0
+        },
+        {
+          "url": "https://finder.terraclassic.community/mainnet/proposal/12200",
+          "internal": false,
+          "reflection": false,
+          "title": "Galaxy Finder",
+          "clicks": 0
+        },
+        {
+          "url": "https://t.me/Igorsoares62",
+          "internal": false,
+          "reflection": false,
+          "title": "Telegram: Contact @Igorsoares62",
+          "clicks": 0
+        },
+        {
+          "url": "https://cryptolifedigital.com/2025/11/18/terra-classic-approves-hyperlane-integration-with-overwhelming-support/",
+          "internal": false,
+          "reflection": false,
+          "title": "Terra Classic Approves Hyperlane Integration with Overwhelming Support | Cryptolifedigital - Latest Cryptocurrency News and Blockchain",
+          "clicks": 0
+        },
+        {
+          "url": "https://www.kucoin.com/news/community/LUNC/6ac8cc7838a2640007935291",
+          "internal": false,
+          "reflection": false,
+          "title": "New Proposal Requests 253 Million $LUNC For Hyperlane Paymen | KuCoin",
+          "clicks": 0
+        },
+        {
+          "url": "https://x.com/igorsoares62/status/2095523834589786162",
+          "internal": false,
+          "reflection": false,
+          "title": "Igor Soares on X: \"Some people are already asking for full documentation, including the complete source code and everything that has been done so far. For transparency, all documentation is being made publicly available here: https://t.co/dwclV1TtLx\" / X",
+          "clicks": 0
+        },
+        {
+          "url": "https://x.com/igorsoares62/status/2094570100183503007",
+          "internal": false,
+          "reflection": false,
+          "title": "Igor Soares on X: \"Good evening, everyone! \ud83c\udf19 Great news! \ud83c\udf89 Hyperlane has just merged the LUNC and USTC Warp Routes. This means that LUNC and USTC are now officially registered in the Hyperlane registry, marking another important milestone for Terra Classi",
+          "clicks": 0
+        },
+        {
+          "url": "https://github.com/hyperlane-xyz/hyperlane-registry/pull/1687",
+          "internal": false,
+          "reflection": false,
+          "title": "feat: add Terra Classic LUNC and USTC warp routes by igorv43 \u00b7 Pull Request #1687 \u00b7 hyperlane-xyz/hyperlane-registry \u00b7 GitHub",
+          "clicks": 0
+        },
+        {
+          "url": "https://discourse.luncgoblins.com/t/hyperlane-on-terra-classic-delivery-report-payment-proposal/563",
+          "internal": false,
+          "reflection": false,
+          "title": "Hyperlane on Terra Classic \u2014 Delivery Report & Payment Proposal - General - Terra Classic",
+          "clicks": 0
+        },
+        {
+          "url": "https://finder.terraclassic.community/mainnet/proposal/12222",
+          "internal": false,
+          "reflection": false,
+          "title": "Galaxy Finder",
+          "clicks": 0
+        },
+        {
+          "url": "https://finder.terraclassic.community/mainnet/proposal/12229",
+          "internal": false,
+          "reflection": false,
+          "title": "Galaxy Finder",
+          "clicks": 0
+        }
+      ],
+      "read": true,
+      "user_title": null,
+      "reply_to_user": {
+        "id": 102,
+        "username": "Igorsoares62",
+        "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png"
+      },
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": false,
+      "admin": false,
+      "staff": false,
+      "user_id": 102,
+      "hidden": false,
+      "trust_level": 1,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana/85/3",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null
+    }
+  ]
+}

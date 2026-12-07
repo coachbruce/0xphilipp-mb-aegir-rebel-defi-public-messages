@@ -1,0 +1,937 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 136,
+        "name": null,
+        "username": "0xPhilipp",
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "created_at": "2026-10-04T12:41:25.323Z",
+        "cooked": "<blockquote>\n<p>2026-10-04: This proposal is a backup of the originally posted The Phoenix Directive Proposal on Commonwealth, which at the time of writing is offline: <a href=\"https://common.xyz/terra/discussion/23826-the-phoenix-directive\">https://common.xyz/terra/discussion/23826-the-phoenix-directive</a>, another backup is here: <a href=\"https://github.com/phoenix-directive/docs/blob/main/the-phoenix-directive.md\" class=\"inline-onebox\">docs/the-phoenix-directive.md at main \u00b7 phoenix-directive/docs \u00b7 GitHub</a></p>\n</blockquote>\n<p><strong>The Phoenix Directive</strong></p>\n<p><strong>Intro</strong></p>\n<p>The announcement that TFL will disband over the next four months was received with mixed feelings by most. For those who have been through the journey this far, we applaud your resilience and commitment. We now ask that you prepare yourselves for what comes next.</p>\n<p>Terra is ready to embark on a new journey, redefining itself and building on its foundations of innovation, technology, and community. Strong, united leadership is essential for focusing community energy in a common direction for the future.</p>\n<p>The Phoenix Directive is the new community-led initiative that has been preparing for Terra\u2019s future.</p>\n<p>The document below outlines the mission at hand and the new structures being formed to manage Terra\u2019s ongoing development. It proposes a leadership framework with enshrined community participation and outlines the scope of the work and the opportunities ahead of us.</p>\n<p>We present this to you with confidence that the Directive has the resources, knowledge, and experience needed to be successful. However, it will need your support and involvement. We welcome all input and feedback as we set out on this journey together.</p>\n<p><strong>Summary</strong></p>\n<p>The Phoenix Directive is a community-driven initiative for the Terra blockchain, focusing on organizing development and creating a strategic roadmap. It involves multiple teams working together to enhance the blockchain\u2019s growth and sustainability. Key goals include collaborating with community members to build a new vision for Terra, increasing usage and liquidity, project development, promoting builders, improving tokenomics, and ensuring transparent funding.</p>\n<p><strong>Overview</strong></p>\n<p>We present the community with a path forward for Terra: The Phoenix Directive.</p>\n<p>Formed by Terra community members, the Phoenix Directive will spearhead organizing chain development and building a strategic roadmap and vision for Terra.</p>\n<p>The Phoenix Directive isn\u2019t a single person or entity but rather a network of teams working together toward common goals set by the directive. The directive is designed to oversee and manage a smooth transition of chain leadership and development to this new community framework.</p>\n<p>The mission of the Phoenix Directive is to foster the sustainable development and growth of the Terra blockchain and its community.</p>\n<p>To achieve its mission, the directive will work on the following goals:</p>\n<p><strong>Strategic Goals</strong></p>\n<ul>\n<li>\n<p>Building confidence and stability within the Terra community by implementing a transparent and structured plan.</p>\n</li>\n<li>\n<p>Increasing usage, TVL, and liquidity across the Terra blockchain.</p>\n</li>\n<li>\n<p>Growing active projects and attracting new ones that will add strategic value to the chain.</p>\n</li>\n<li>\n<p>Building a cohesive vision and narrative for Terra in line with the goals of the community.</p>\n</li>\n<li>\n<p>Improving Luna tokenomics and creating healthier incentives for active users.</p>\n</li>\n<li>\n<p>Attracting a money market, perpetual trading, Real-World Assets (RWAs), and other core financial primitives to drive economic growth.</p>\n</li>\n<li>\n<p>Retaining and growing the avid LUNAtic community.</p>\n</li>\n</ul>\n<p><strong>Terra Infrastructure Goals</strong></p>\n<p>Terra Core</p>\n<ul>\n<li>\n<p>Maintaining and developing the Terra Core codebase, including security updates, module updates, Cosmos SDK version upgrades, and upgrade coordination.</p>\n</li>\n<li>\n<p>Working with core developers to ensure that the chain is maintained and upgraded.</p>\n</li>\n<li>\n<p>Collaborating with appropriate contributors to maintain RPC, LCD, and archive nodes and ensure that necessary chain infrastructure is functional.</p>\n</li>\n</ul>\n<p>Alliance Module</p>\n<ul>\n<li>\n<p>Maintaining and updating the module.</p>\n</li>\n<li>\n<p>Maintaining the Alliance <a href=\"https://dashboard.alliance.money/?selected=phoenix-1\">dashboard</a> and creating an Alliance frontend to ensure that users can always access Alliance staking.</p>\n</li>\n<li>\n<p>Maintaining the <a href=\"https://commonwealth.im/terra/discussion/11500-alliance-signaling-proposal\">Alliance VT contract initiative</a> and dashboard to ensure that current alliances with <a href=\"https://commonwealth.im/terra/discussion/12477-alliance-followon-proposal\">Migaloo and Carbon </a>continue.</p>\n</li>\n<li>\n<p>Fostering new alliances between chains and communities.</p>\n</li>\n<li>\n<p>Developing and supporting new strategic alliances and use cases, such as the <a href=\"https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance\">Terra Alliance Liquidity Proposal</a>.</p>\n</li>\n</ul>\n<p>Station</p>\n<ul>\n<li>\n<p>Working with the community and the appropriate organizations to ensure continued support for Station users on Terra.</p>\n</li>\n<li>\n<p>Ensuring that users can always access their funds and positions.</p>\n</li>\n<li>\n<p>Facilitating a plan with the appropriate organizations and the community for the continued development of Station or the use of another wallet provider on Terra.</p>\n</li>\n<li>\n<p>Ensuring that Terra and its ecosystem are accessible with leading crypto wallets to access broader user participation.</p>\n</li>\n</ul>\n<p>Enterprise</p>\n<ul>\n<li>\n<p>Working with DAOs, the community, and the appropriate organizations to ensure continued support for Enterprise on Terra.</p>\n</li>\n<li>\n<p>Ensuring that Enterprise DAOs can always access their funds and maintain necessary functions.</p>\n</li>\n</ul>\n<p>Warp</p>\n<ul>\n<li>Working with the community and the appropriate organizations to ensure continued support for Warp on Terra.</li>\n</ul>\n<p><strong>Structure</strong></p>\n<p>The Phoenix Directive is structured to optimize transparency, community input, decentralization, and action for the development of the Terra ecosystem, while still being efficient in making progress and decisions.</p>\n<p>The Directive uses a <a href=\"https://delphilabs.medium.com/assimilating-the-borg-a-new-cryptolegal-framework-for-dao-adjacent-entities-569e54a43f83\">BORG</a> structure which is an innovation in DAO implementation pioneered by <a href=\"https://metalex.substack.com/p/the-metalex-whitepaper\">MetaLeX</a>. This framework allows on-chain DAOs and real-world entities (BORGs) to interact with each other in a decentralized yet effective manner.</p>\n<p>The directive is structured into five parts:</p>\n<p><strong>1. The Terra Governance DAO</strong></p>\n<p>This is the Terra chain governance, and it represents all stakers who vote in Terra governance. Enforced by governance, Terra stakers and validators have the ultimate decision or veto power over any part of the Phoenix Directive, ensuring that the Directive must always be aligned with greater chain governance.</p>\n<p><strong>2. Phoenix Think Tank</strong></p>\n<p>The Think Tank is a group of individuals in charge of brainstorming novel ideas and objectives for the ecosystem, as well as making funding requests for task forces. They will participate in the decision-making process  and make recommendations on matters important to the chain, such as defining a cohesive vision and narrative, ecosystem growth, development, and community outreach.</p>\n<p>Each member of the Think Tank will be a current, active builder and leader in the Terra community. This team must be dedicated to having the interests of Terra and its community in mind at all times, and they will help shape the future of the chain and ecosystem.</p>\n<p>The Think Tank also holds veto power over any large spending requests from the treasury, as outlined in the Treasury section below. Initial membership of this group will be formed iteratively in consultation with other members and finalized by the Phoenix Stewardship Team.</p>\n<p>If you are a leader in the Terra community and would like to join the Think Tank or contribute in any other way, an online application will be available shortly.</p>\n<p><strong>3. Phoenix Task Forces</strong></p>\n<p>Task forces are in charge of specific tasks. They are tasked with carrying out the objectives of the Phoenix Directive. Task forces will be established for specific purposes with clear goals. They represent different builders and doers of the Terra ecosystem, working on a per-project basis.</p>\n<p>Funding for task forces will be proposed by the Think Tank and approved by the Stewardship Team, who will be responsible for holding the task forces accountable.</p>\n<p>Task forces will carry out objectives across multiple axes, including:</p>\n<p>Technical Objectives</p>\n<ul>\n<li>\n<p>Ongoing chain maintenance &amp; upgrades</p>\n</li>\n<li>\n<p>Public good funding and development</p>\n</li>\n<li>\n<p>Establishing maintenance, development, and/or transition plans for essential products like Enterprise, Station, Warp.</p>\n</li>\n<li>\n<p>Innovative protocol development</p>\n</li>\n</ul>\n<p>Organizational Objectives</p>\n<ul>\n<li>\n<p>Building a clear vision and unique narrative for Terra\u2019s future</p>\n</li>\n<li>\n<p>Facilitating the transition of essential assets such as Terra domains, repos, and social media/ communication channels (such as the x account and telegram channels) to the Terra community under the stewardship of the Phoenix Directive.</p>\n</li>\n<li>\n<p>Funding for strategic partnerships that will bring value back to Terra.</p>\n</li>\n</ul>\n<p>Establishing Programs</p>\n<ul>\n<li>\n<p>Delegation Program</p>\n</li>\n<li>\n<p>Innovator grants</p>\n</li>\n<li>\n<p>Audit reimbursement</p>\n</li>\n<li>\n<p>Relaying</p>\n</li>\n</ul>\n<p>Community Building</p>\n<ul>\n<li>\n<p>Implementing initiatives to reduce circulating supply</p>\n</li>\n<li>\n<p>Organizing hackathons to promote innovative building on Terra</p>\n</li>\n<li>\n<p>Implementing strategic marketing &amp; user acquisition plans</p>\n</li>\n<li>\n<p>Incentivizing liquidity, the deployment of liquidity, and suggesting liquidity needs</p>\n</li>\n<li>\n<p>Identifying priority applications to build a unique and vibrant defi ecosystem</p>\n</li>\n<li>\n<p>Supporting community members needed to facilitate social channels</p>\n</li>\n</ul>\n<p><strong>4. Phoenix Stewardship Team</strong></p>\n<p>The Stewardship Team is in charge of administrative oversight for the activities of the Phoenix Directive. They will ensure that all directives are met and that funds are distributed responsibly to Task Force teams. They will work with the Think Tank to set goals and objectives for the chain, and facilitate the funding and planning of the work to be carried out by the appropriate Task Force. The Stewardship Team will form the BORG portion of the Directive, called the Phoenix Foundation, which will facilitate interaction between on-chain organizations and off-chain entities to hold teams accountable with real-world business practice norms.</p>\n<p>The Team will guide strategic alignment across the activities of the Directive, ensuring that all deliverables are met and that all teams are accountable to their commitments.</p>\n<p>The Stewardship Team will be held accountable by Terra Governance, which retains veto rights to stop funding the Directive, and by the Think Tank, who can veto large spending requests as detailed below. The Team commits to working transparently and providing regular reports of activities to the community.</p>\n<p>The Team will remain small and lean by design. A smaller Stewardship team ensures that all objectives of the Directive are aligned and that decisions can be made quickly and effectively.</p>\n<p>The current members of the team are:</p>\n<ul>\n<li>\n<p>0xPhilipp</p>\n</li>\n<li>\n<p>MBaejir</p>\n</li>\n<li>\n<p>Rose</p>\n</li>\n<li>\n<p>Vini</p>\n</li>\n</ul>\n<p>The members of the Stewardship Team are well-known, long-standing leaders in the Terra community, and are committed to the continued development of the Terra chain and the growth of its ecosystem. The team has experience in running the Terra chain, building and designing protocols, creating delegation and grant programs, managing teams, and interfacing with other Cosmos protocols and chains. Most importantly, the team is passionate about the future of Terra and the needs of its community.</p>\n<p>Participants of the Stewardship Team will not receive preferential treatment, and decisions regarding project funding related to parties of the Stewardship Team will need to go through the Phoenix Think Tank or Terra governance for approval.</p>\n<p><strong>5. Phoenix Treasury</strong></p>\n<p>The treasury is an important piece of the Directive, allowing for transparent, responsible, and sustainable funding in a decentralized manner. Rather than block grants or funding proposals that lack community recourse, the Phoenix Directive will be funded via a smart contract that interacts with the Alliance module. The treasury contract will mint a virtual token to be staked on the Terra chain via the Alliance module. Rewards from the staking of this token will be claimed and deposited into the treasury periodically, funding the various initiatives, task forces, and development of the Directive.</p>\n<ul>\n<li>\n<p>The Reward Weight for the virtual asset will initially be set to 10%.</p>\n</li>\n<li>\n<p>The Directive will develop a Phoenix Delegation Program to oversee the delegation of the virtual asset in line with the goals of the community.</p>\n</li>\n<li>\n<p>At any time, Terra Governance can vote to stop the funding of the Directive treasury by delisting the virtual asset, avoiding the need for clawbacks and ensuring the continued alignment of the community and the Directive.</p>\n</li>\n<li>\n<p>The treasury contract will be able to DCA into other assets on Terra to build up a diverse treasury to simplify funding requests and planning.</p>\n</li>\n<li>\n<p>Any spending requests &gt; $50k have a 3-day lockup and can be vetoed by the Think Tank</p>\n</li>\n<li>\n<p>Any spending requests &gt; $150k have a 10-day lockup and can be vetoed by Terra Governance.</p>\n</li>\n<li>\n<p>The Phoenix Directive can participate in the <a href=\"https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance\">Alliance Liquidity Wars</a> to have a strategic impact in liquidity recommendations (max 20% of total voting power)</p>\n</li>\n</ul>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://forum.phoenix.money/uploads/default/original/1X/516ef0adf4767da82a08528144756251228cbec3.png\" data-download-href=\"https://forum.phoenix.money/uploads/default/516ef0adf4767da82a08528144756251228cbec3\" title=\"image\"><img src=\"https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_624x436.png\" alt=\"image\" data-base62-sha1=\"bComwunzPgrGFf9ZvbQA8M3KcV5\" width=\"624\" height=\"436\" srcset=\"https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_624x436.png, https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_936x654.png 1.5x, https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_1248x872.png 2x\" data-dominant-color=\"DFE3DD\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1927\u00d71346 305 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>How the Phoenix Directive works</p>\n<p>The Think Tank and Stewardship Team will work together to develop strategic initiatives and make spending recommendations for task forces. The Stewardship Team will review the recommendations and make a spending request to the treasury by sending an on-chain request message. Any spending requests for task forces greater than $50k will have a 3-day lockup period, during which time the Think Tank can veto the spending request and cancel the disbursement of funds. For amounts over $150k, there will be a 10-day lockup period, during which time Terra governance can vote to veto the spending request and cancel the disbursement of funds. Once the requisite lockup periods have elapsed, funds will be disbursed to task forces, who will be held accountable to their agreements by the Stewardship Team.</p>\n<p>If Terra governance decides that the Phoenix Directive is not fulfilling its role, it can vote to stop funding the treasury at any time.  This system of checks and balances ensures that the Stewardship Team, Think Tank, and Terra Governance are aligned in their actions.</p>\n<p>This post represents an initial overview of the Directive\u2019s structure and funding. More detailed plans will be posted in the near future, detailing the intricacies of the Directive, funding, grants, and guidelines.</p>\n<p><strong>Proposal Agenda</strong></p>\n<p>The Phoenix Directive is designed to be agile and will accomplish its objectives in a timely manner.</p>\n<ol>\n<li>\n<p>Signaling Proposal: after conferring with the community, this proposal will be voted on by governance, signaling the community\u2019s adoption of the Phoenix Directive.</p>\n</li>\n<li>\n<p>Formation of the Think Tank, detailed planning and community feedback, and the development and audit of the Phoenix Treasury contract.</p>\n</li>\n<li>\n<p>Alliance Proposal: adding the virtual treasury token as an Alliance asset on Terra, providing funding for the Directive. This proposal will also detail funding and guidelines.</p>\n</li>\n<li>\n<p>Proposals outlining new initiatives and a cohesive direction for the chain.</p>\n</li>\n<li>\n<p>Continued community outreach and transparency, and the objective achievement of Phoenix Directive goals.</p>\n</li>\n</ol>\n<p>This proposal represents the hard work and dedication to the Terra community by those who want to see the phoenix spread its wings. Please provide your feedback in a respectful manner.</p>\n<p>The greatest chapter of Terra\u2019s history starts now. <strong>Let the journey begin!</strong></p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 1,
+        "updated_at": "2026-10-06T01:08:56.266Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 28,
+        "reads": 17,
+        "readers_count": 16,
+        "score": 173.4,
+        "yours": false,
+        "topic_id": 45,
+        "topic_slug": "the-phoenix-directive",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://common.xyz/terra/discussion/23826-the-phoenix-directive",
+            "internal": false,
+            "reflection": false,
+            "clicks": 9
+          },
+          {
+            "url": "https://dashboard.alliance.money/?selected=phoenix-1",
+            "internal": false,
+            "reflection": false,
+            "title": "Alliance Analytics Dashboard",
+            "clicks": 3
+          },
+          {
+            "url": "https://github.com/phoenix-directive/docs/blob/main/the-phoenix-directive.md",
+            "internal": false,
+            "reflection": false,
+            "title": "docs/the-phoenix-directive.md at main \u00b7 phoenix-directive/docs \u00b7 GitHub",
+            "clicks": 2
+          },
+          {
+            "url": "https://commonwealth.im/terra/discussion/12477-alliance-followon-proposal",
+            "internal": false,
+            "reflection": false,
+            "clicks": 1
+          },
+          {
+            "url": "https://metalex.substack.com/p/the-metalex-whitepaper",
+            "internal": false,
+            "reflection": false,
+            "title": "THE METALEX VISION PAPER - by Gabriel Shapiro",
+            "clicks": 1
+          },
+          {
+            "url": "https://delphilabs.medium.com/assimilating-the-borg-a-new-cryptolegal-framework-for-dao-adjacent-entities-569e54a43f83",
+            "internal": false,
+            "reflection": false,
+            "clicks": 1
+          },
+          {
+            "url": "https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance",
+            "internal": false,
+            "reflection": false,
+            "clicks": 0
+          },
+          {
+            "url": "https://commonwealth.im/terra/discussion/11500-alliance-signaling-proposal",
+            "internal": false,
+            "reflection": false,
+            "clicks": 0
+          },
+          {
+            "url": "https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/86",
+            "internal": true,
+            "reflection": true,
+            "title": "Phoenix Foundation: Appointment of an Emergency Supervisor",
+            "clicks": 1
+          }
+        ],
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2
+          }
+        ],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 3,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/the-phoenix-directive/45/1",
+        "reactions": [
+          {
+            "id": "hugs",
+            "type": "emoji",
+            "count": 2
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      },
+      {
+        "id": 137,
+        "name": null,
+        "username": "0xPhilipp",
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "created_at": "2026-10-04T12:42:06.651Z",
+        "cooked": "",
+        "post_number": 2,
+        "post_type": 3,
+        "posts_count": 1,
+        "updated_at": "2026-10-04T12:42:06.651Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 1,
+        "readers_count": 0,
+        "score": 0.2,
+        "yours": false,
+        "topic_id": 45,
+        "topic_slug": "the-phoenix-directive",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 3,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "action_code": "pinned.enabled",
+        "post_url": "/t/the-phoenix-directive/45/2",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      }
+    ],
+    "stream": [
+      136,
+      137
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      63
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Native Subscription Payment Module for Terra",
+      "id": 76,
+      "title": "Native Subscription Payment Module for Terra",
+      "slug": "native-subscription-payment-module-for-terra",
+      "posts_count": 7,
+      "reply_count": 2,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2026-11-16T13:59:01.458Z",
+      "last_posted_at": "2026-12-06T19:48:34.320Z",
+      "bumped": true,
+      "bumped_at": "2026-12-06T19:48:34.320Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Native Subscription Payment Module for Terra\nI believe Terra needs to start looking seriously at developing unique products and functionality that could attract new builders, businesses and users to the ecosystem. \nWe al&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 100,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 79,
+            "username": "Vegas",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 22,
+            "username": "David",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/d/aeb1de/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 1,
+            "username": "vini",
+            "name": "Vini",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 130,
+            "username": "oliviawilson",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/o/cc9497/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 127,
+            "username": "Pedro_Palotes",
+            "name": "Pedro Palotes",
+            "avatar_template": "/user_avatar/forum.phoenix.money/pedro_palotes/{size}/161_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "PFC_Validator. GraveDigger First: Accountability Before Calls for Foundation Leadership Removal",
+      "id": 78,
+      "title": "PFC_Validator. GraveDigger First: Accountability Before Calls for Foundation Leadership Removal",
+      "slug": "pfc-validator-gravedigger-first-accountability-before-calls-for-foundation-leadership-removal",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2026-11-17T22:31:31.855Z",
+      "last_posted_at": "2026-11-18T12:34:56.780Z",
+      "bumped": true,
+      "bumped_at": "2026-11-18T12:34:56.780Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Governance Proposal: Prioritize GraveDigger LST Remediation Before Pursuing Foundation Leadership Removal\nTo the Terra Community and Governance Participants, \nBefore pursuing the removal of a Foundation Director, I belie&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 130,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Establishing Independent Alliance Liquidity Infrastructure",
+      "id": 111,
+      "title": "Establishing Independent Alliance Liquidity Infrastructure",
+      "slug": "establishing-independent-alliance-liquidity-infrastructure",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2026-12-05T18:39:18.433Z",
+      "last_posted_at": "2026-12-05T23:02:40.929Z",
+      "bumped": true,
+      "bumped_at": "2026-12-05T23:02:40.929Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Summary \nThis proposal seeks to strengthen Terra\u2019s liquidity infrastructure by whitelisting two new liquidity pool tokens on Dungeon DEX through Terra\u2019s native Alliance module. \nThe objective is to establish an alternati&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 78,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 62,
+            "username": "PhoenixPinion",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/phoenixpinion/{size}/49_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 127,
+            "username": "Pedro_Palotes",
+            "name": "Pedro Palotes",
+            "avatar_template": "/user_avatar/forum.phoenix.money/pedro_palotes/{size}/161_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Astroport: Revenue Allocation &amp; Liquidity Growth Proposal",
+      "id": 103,
+      "title": "Astroport: Revenue Allocation & Liquidity Growth Proposal",
+      "slug": "astroport-revenue-allocation-liquidity-growth-proposal",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-12-02T19:34:10.240Z",
+      "last_posted_at": "2026-12-02T19:34:10.271Z",
+      "bumped": true,
+      "bumped_at": "2026-12-02T19:34:10.271Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Proposal: Establishing a Self-Sustaining Revenue and Liquidity Incentive Model \nNetwork: Terra 2.0 \nProtocol: Astroport \nStatus: Proposed for community discussion \n1. Executive Summary\nThis proposal introduces a revised &hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 31,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[Discussion] Hyperlane on Terra: community-owned LUNA routes to Ethereum, BNB Chain and Solana",
+      "id": 85,
+      "title": "[Discussion] Hyperlane on Terra: community-owned LUNA routes to Ethereum, BNB Chain and Solana",
+      "slug": "discussion-hyperlane-on-terra-community-owned-luna-routes-to-ethereum-bnb-chain-and-solana",
+      "posts_count": 3,
+      "reply_count": 1,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-11-27T11:13:13.880Z",
+      "last_posted_at": "2026-11-27T11:16:37.792Z",
+      "bumped": true,
+      "bumped_at": "2026-11-27T11:16:37.792Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Author: Igor Soares \u00b7 Pre-proposal for discussion \u00b7 2026-11-27 \n*The forum limits a post to 10,000 characters, so the proposal is in three posts: this one has the summary, payment, timeline and the questions for you; the&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 32,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 102,
+            "username": "Igorsoares62",
+            "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "The Phoenix Directive",
+  "id": 45,
+  "title": "The Phoenix Directive",
+  "posts_count": 1,
+  "created_at": "2026-10-04T12:41:25.283Z",
+  "views": 137,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2026-10-04T12:41:25.323Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "the-phoenix-directive",
+  "category_id": 4,
+  "word_count": 2337,
+  "deleted_at": null,
+  "user_id": 3,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": "2026-10-04T12:42:06.641Z",
+  "pinned_until": "3026-10-01T07:00:00.000Z",
+  "image_url": "https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_1024x715.png",
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_45",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": true,
+  "current_post_number": 1,
+  "highest_post_number": 2,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": [
+    {
+      "max_width": null,
+      "max_height": null,
+      "width": 1927,
+      "height": 1346,
+      "url": "https://forum.phoenix.money/uploads/default/original/1X/516ef0adf4767da82a08528144756251228cbec3.png"
+    },
+    {
+      "max_width": 1024,
+      "max_height": 1024,
+      "width": 1024,
+      "height": 715,
+      "url": "https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_1024x715.png"
+    }
+  ],
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 3,
+        "username": "0xPhilipp",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 3,
+      "username": "0xPhilipp",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "0xPhilipp",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png"
+    },
+    "links": [
+      {
+        "url": "https://common.xyz/terra/discussion/23826-the-phoenix-directive",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 9,
+        "user_id": 3,
+        "domain": "common.xyz",
+        "root_domain": "common.xyz"
+      },
+      {
+        "url": "https://dashboard.alliance.money/?selected=phoenix-1",
+        "title": "Alliance Analytics Dashboard",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 3,
+        "user_id": 3,
+        "domain": "dashboard.alliance.money",
+        "root_domain": "alliance.money"
+      },
+      {
+        "url": "https://github.com/phoenix-directive/docs/blob/main/the-phoenix-directive.md",
+        "title": "docs/the-phoenix-directive.md at main \u00b7 phoenix-directive/docs \u00b7 GitHub",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 2,
+        "user_id": 3,
+        "domain": "github.com",
+        "root_domain": "github.com"
+      },
+      {
+        "url": "https://metalex.substack.com/p/the-metalex-whitepaper",
+        "title": "THE METALEX VISION PAPER - by Gabriel Shapiro",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 3,
+        "domain": "metalex.substack.com",
+        "root_domain": "substack.com"
+      },
+      {
+        "url": "https://delphilabs.medium.com/assimilating-the-borg-a-new-cryptolegal-framework-for-dao-adjacent-entities-569e54a43f83",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 3,
+        "domain": "delphilabs.medium.com",
+        "root_domain": "medium.com"
+      },
+      {
+        "url": "https://commonwealth.im/terra/discussion/12477-alliance-followon-proposal",
+        "title": null,
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 3,
+        "domain": "commonwealth.im",
+        "root_domain": "commonwealth.im"
+      },
+      {
+        "url": "https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/86",
+        "title": "Phoenix Foundation: Appointment of an Emergency Supervisor",
+        "internal": true,
+        "attachment": false,
+        "reflection": true,
+        "clicks": 1,
+        "user_id": 78,
+        "domain": "forum.phoenix.money",
+        "root_domain": "phoenix.money"
+      }
+    ]
+  },
+  "bookmarks": [],
+  "_all_posts_hydrated": [
+    {
+      "id": 136,
+      "name": null,
+      "username": "0xPhilipp",
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+      "created_at": "2026-10-04T12:41:25.323Z",
+      "cooked": "<blockquote>\n<p>2026-10-04: This proposal is a backup of the originally posted The Phoenix Directive Proposal on Commonwealth, which at the time of writing is offline: <a href=\"https://common.xyz/terra/discussion/23826-the-phoenix-directive\">https://common.xyz/terra/discussion/23826-the-phoenix-directive</a>, another backup is here: <a href=\"https://github.com/phoenix-directive/docs/blob/main/the-phoenix-directive.md\" class=\"inline-onebox\">docs/the-phoenix-directive.md at main \u00b7 phoenix-directive/docs \u00b7 GitHub</a></p>\n</blockquote>\n<p><strong>The Phoenix Directive</strong></p>\n<p><strong>Intro</strong></p>\n<p>The announcement that TFL will disband over the next four months was received with mixed feelings by most. For those who have been through the journey this far, we applaud your resilience and commitment. We now ask that you prepare yourselves for what comes next.</p>\n<p>Terra is ready to embark on a new journey, redefining itself and building on its foundations of innovation, technology, and community. Strong, united leadership is essential for focusing community energy in a common direction for the future.</p>\n<p>The Phoenix Directive is the new community-led initiative that has been preparing for Terra\u2019s future.</p>\n<p>The document below outlines the mission at hand and the new structures being formed to manage Terra\u2019s ongoing development. It proposes a leadership framework with enshrined community participation and outlines the scope of the work and the opportunities ahead of us.</p>\n<p>We present this to you with confidence that the Directive has the resources, knowledge, and experience needed to be successful. However, it will need your support and involvement. We welcome all input and feedback as we set out on this journey together.</p>\n<p><strong>Summary</strong></p>\n<p>The Phoenix Directive is a community-driven initiative for the Terra blockchain, focusing on organizing development and creating a strategic roadmap. It involves multiple teams working together to enhance the blockchain\u2019s growth and sustainability. Key goals include collaborating with community members to build a new vision for Terra, increasing usage and liquidity, project development, promoting builders, improving tokenomics, and ensuring transparent funding.</p>\n<p><strong>Overview</strong></p>\n<p>We present the community with a path forward for Terra: The Phoenix Directive.</p>\n<p>Formed by Terra community members, the Phoenix Directive will spearhead organizing chain development and building a strategic roadmap and vision for Terra.</p>\n<p>The Phoenix Directive isn\u2019t a single person or entity but rather a network of teams working together toward common goals set by the directive. The directive is designed to oversee and manage a smooth transition of chain leadership and development to this new community framework.</p>\n<p>The mission of the Phoenix Directive is to foster the sustainable development and growth of the Terra blockchain and its community.</p>\n<p>To achieve its mission, the directive will work on the following goals:</p>\n<p><strong>Strategic Goals</strong></p>\n<ul>\n<li>\n<p>Building confidence and stability within the Terra community by implementing a transparent and structured plan.</p>\n</li>\n<li>\n<p>Increasing usage, TVL, and liquidity across the Terra blockchain.</p>\n</li>\n<li>\n<p>Growing active projects and attracting new ones that will add strategic value to the chain.</p>\n</li>\n<li>\n<p>Building a cohesive vision and narrative for Terra in line with the goals of the community.</p>\n</li>\n<li>\n<p>Improving Luna tokenomics and creating healthier incentives for active users.</p>\n</li>\n<li>\n<p>Attracting a money market, perpetual trading, Real-World Assets (RWAs), and other core financial primitives to drive economic growth.</p>\n</li>\n<li>\n<p>Retaining and growing the avid LUNAtic community.</p>\n</li>\n</ul>\n<p><strong>Terra Infrastructure Goals</strong></p>\n<p>Terra Core</p>\n<ul>\n<li>\n<p>Maintaining and developing the Terra Core codebase, including security updates, module updates, Cosmos SDK version upgrades, and upgrade coordination.</p>\n</li>\n<li>\n<p>Working with core developers to ensure that the chain is maintained and upgraded.</p>\n</li>\n<li>\n<p>Collaborating with appropriate contributors to maintain RPC, LCD, and archive nodes and ensure that necessary chain infrastructure is functional.</p>\n</li>\n</ul>\n<p>Alliance Module</p>\n<ul>\n<li>\n<p>Maintaining and updating the module.</p>\n</li>\n<li>\n<p>Maintaining the Alliance <a href=\"https://dashboard.alliance.money/?selected=phoenix-1\">dashboard</a> and creating an Alliance frontend to ensure that users can always access Alliance staking.</p>\n</li>\n<li>\n<p>Maintaining the <a href=\"https://commonwealth.im/terra/discussion/11500-alliance-signaling-proposal\">Alliance VT contract initiative</a> and dashboard to ensure that current alliances with <a href=\"https://commonwealth.im/terra/discussion/12477-alliance-followon-proposal\">Migaloo and Carbon </a>continue.</p>\n</li>\n<li>\n<p>Fostering new alliances between chains and communities.</p>\n</li>\n<li>\n<p>Developing and supporting new strategic alliances and use cases, such as the <a href=\"https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance\">Terra Alliance Liquidity Proposal</a>.</p>\n</li>\n</ul>\n<p>Station</p>\n<ul>\n<li>\n<p>Working with the community and the appropriate organizations to ensure continued support for Station users on Terra.</p>\n</li>\n<li>\n<p>Ensuring that users can always access their funds and positions.</p>\n</li>\n<li>\n<p>Facilitating a plan with the appropriate organizations and the community for the continued development of Station or the use of another wallet provider on Terra.</p>\n</li>\n<li>\n<p>Ensuring that Terra and its ecosystem are accessible with leading crypto wallets to access broader user participation.</p>\n</li>\n</ul>\n<p>Enterprise</p>\n<ul>\n<li>\n<p>Working with DAOs, the community, and the appropriate organizations to ensure continued support for Enterprise on Terra.</p>\n</li>\n<li>\n<p>Ensuring that Enterprise DAOs can always access their funds and maintain necessary functions.</p>\n</li>\n</ul>\n<p>Warp</p>\n<ul>\n<li>Working with the community and the appropriate organizations to ensure continued support for Warp on Terra.</li>\n</ul>\n<p><strong>Structure</strong></p>\n<p>The Phoenix Directive is structured to optimize transparency, community input, decentralization, and action for the development of the Terra ecosystem, while still being efficient in making progress and decisions.</p>\n<p>The Directive uses a <a href=\"https://delphilabs.medium.com/assimilating-the-borg-a-new-cryptolegal-framework-for-dao-adjacent-entities-569e54a43f83\">BORG</a> structure which is an innovation in DAO implementation pioneered by <a href=\"https://metalex.substack.com/p/the-metalex-whitepaper\">MetaLeX</a>. This framework allows on-chain DAOs and real-world entities (BORGs) to interact with each other in a decentralized yet effective manner.</p>\n<p>The directive is structured into five parts:</p>\n<p><strong>1. The Terra Governance DAO</strong></p>\n<p>This is the Terra chain governance, and it represents all stakers who vote in Terra governance. Enforced by governance, Terra stakers and validators have the ultimate decision or veto power over any part of the Phoenix Directive, ensuring that the Directive must always be aligned with greater chain governance.</p>\n<p><strong>2. Phoenix Think Tank</strong></p>\n<p>The Think Tank is a group of individuals in charge of brainstorming novel ideas and objectives for the ecosystem, as well as making funding requests for task forces. They will participate in the decision-making process  and make recommendations on matters important to the chain, such as defining a cohesive vision and narrative, ecosystem growth, development, and community outreach.</p>\n<p>Each member of the Think Tank will be a current, active builder and leader in the Terra community. This team must be dedicated to having the interests of Terra and its community in mind at all times, and they will help shape the future of the chain and ecosystem.</p>\n<p>The Think Tank also holds veto power over any large spending requests from the treasury, as outlined in the Treasury section below. Initial membership of this group will be formed iteratively in consultation with other members and finalized by the Phoenix Stewardship Team.</p>\n<p>If you are a leader in the Terra community and would like to join the Think Tank or contribute in any other way, an online application will be available shortly.</p>\n<p><strong>3. Phoenix Task Forces</strong></p>\n<p>Task forces are in charge of specific tasks. They are tasked with carrying out the objectives of the Phoenix Directive. Task forces will be established for specific purposes with clear goals. They represent different builders and doers of the Terra ecosystem, working on a per-project basis.</p>\n<p>Funding for task forces will be proposed by the Think Tank and approved by the Stewardship Team, who will be responsible for holding the task forces accountable.</p>\n<p>Task forces will carry out objectives across multiple axes, including:</p>\n<p>Technical Objectives</p>\n<ul>\n<li>\n<p>Ongoing chain maintenance &amp; upgrades</p>\n</li>\n<li>\n<p>Public good funding and development</p>\n</li>\n<li>\n<p>Establishing maintenance, development, and/or transition plans for essential products like Enterprise, Station, Warp.</p>\n</li>\n<li>\n<p>Innovative protocol development</p>\n</li>\n</ul>\n<p>Organizational Objectives</p>\n<ul>\n<li>\n<p>Building a clear vision and unique narrative for Terra\u2019s future</p>\n</li>\n<li>\n<p>Facilitating the transition of essential assets such as Terra domains, repos, and social media/ communication channels (such as the x account and telegram channels) to the Terra community under the stewardship of the Phoenix Directive.</p>\n</li>\n<li>\n<p>Funding for strategic partnerships that will bring value back to Terra.</p>\n</li>\n</ul>\n<p>Establishing Programs</p>\n<ul>\n<li>\n<p>Delegation Program</p>\n</li>\n<li>\n<p>Innovator grants</p>\n</li>\n<li>\n<p>Audit reimbursement</p>\n</li>\n<li>\n<p>Relaying</p>\n</li>\n</ul>\n<p>Community Building</p>\n<ul>\n<li>\n<p>Implementing initiatives to reduce circulating supply</p>\n</li>\n<li>\n<p>Organizing hackathons to promote innovative building on Terra</p>\n</li>\n<li>\n<p>Implementing strategic marketing &amp; user acquisition plans</p>\n</li>\n<li>\n<p>Incentivizing liquidity, the deployment of liquidity, and suggesting liquidity needs</p>\n</li>\n<li>\n<p>Identifying priority applications to build a unique and vibrant defi ecosystem</p>\n</li>\n<li>\n<p>Supporting community members needed to facilitate social channels</p>\n</li>\n</ul>\n<p><strong>4. Phoenix Stewardship Team</strong></p>\n<p>The Stewardship Team is in charge of administrative oversight for the activities of the Phoenix Directive. They will ensure that all directives are met and that funds are distributed responsibly to Task Force teams. They will work with the Think Tank to set goals and objectives for the chain, and facilitate the funding and planning of the work to be carried out by the appropriate Task Force. The Stewardship Team will form the BORG portion of the Directive, called the Phoenix Foundation, which will facilitate interaction between on-chain organizations and off-chain entities to hold teams accountable with real-world business practice norms.</p>\n<p>The Team will guide strategic alignment across the activities of the Directive, ensuring that all deliverables are met and that all teams are accountable to their commitments.</p>\n<p>The Stewardship Team will be held accountable by Terra Governance, which retains veto rights to stop funding the Directive, and by the Think Tank, who can veto large spending requests as detailed below. The Team commits to working transparently and providing regular reports of activities to the community.</p>\n<p>The Team will remain small and lean by design. A smaller Stewardship team ensures that all objectives of the Directive are aligned and that decisions can be made quickly and effectively.</p>\n<p>The current members of the team are:</p>\n<ul>\n<li>\n<p>0xPhilipp</p>\n</li>\n<li>\n<p>MBaejir</p>\n</li>\n<li>\n<p>Rose</p>\n</li>\n<li>\n<p>Vini</p>\n</li>\n</ul>\n<p>The members of the Stewardship Team are well-known, long-standing leaders in the Terra community, and are committed to the continued development of the Terra chain and the growth of its ecosystem. The team has experience in running the Terra chain, building and designing protocols, creating delegation and grant programs, managing teams, and interfacing with other Cosmos protocols and chains. Most importantly, the team is passionate about the future of Terra and the needs of its community.</p>\n<p>Participants of the Stewardship Team will not receive preferential treatment, and decisions regarding project funding related to parties of the Stewardship Team will need to go through the Phoenix Think Tank or Terra governance for approval.</p>\n<p><strong>5. Phoenix Treasury</strong></p>\n<p>The treasury is an important piece of the Directive, allowing for transparent, responsible, and sustainable funding in a decentralized manner. Rather than block grants or funding proposals that lack community recourse, the Phoenix Directive will be funded via a smart contract that interacts with the Alliance module. The treasury contract will mint a virtual token to be staked on the Terra chain via the Alliance module. Rewards from the staking of this token will be claimed and deposited into the treasury periodically, funding the various initiatives, task forces, and development of the Directive.</p>\n<ul>\n<li>\n<p>The Reward Weight for the virtual asset will initially be set to 10%.</p>\n</li>\n<li>\n<p>The Directive will develop a Phoenix Delegation Program to oversee the delegation of the virtual asset in line with the goals of the community.</p>\n</li>\n<li>\n<p>At any time, Terra Governance can vote to stop the funding of the Directive treasury by delisting the virtual asset, avoiding the need for clawbacks and ensuring the continued alignment of the community and the Directive.</p>\n</li>\n<li>\n<p>The treasury contract will be able to DCA into other assets on Terra to build up a diverse treasury to simplify funding requests and planning.</p>\n</li>\n<li>\n<p>Any spending requests &gt; $50k have a 3-day lockup and can be vetoed by the Think Tank</p>\n</li>\n<li>\n<p>Any spending requests &gt; $150k have a 10-day lockup and can be vetoed by Terra Governance.</p>\n</li>\n<li>\n<p>The Phoenix Directive can participate in the <a href=\"https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance\">Alliance Liquidity Wars</a> to have a strategic impact in liquidity recommendations (max 20% of total voting power)</p>\n</li>\n</ul>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://forum.phoenix.money/uploads/default/original/1X/516ef0adf4767da82a08528144756251228cbec3.png\" data-download-href=\"https://forum.phoenix.money/uploads/default/516ef0adf4767da82a08528144756251228cbec3\" title=\"image\"><img src=\"https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_624x436.png\" alt=\"image\" data-base62-sha1=\"bComwunzPgrGFf9ZvbQA8M3KcV5\" width=\"624\" height=\"436\" srcset=\"https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_624x436.png, https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_936x654.png 1.5x, https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_1248x872.png 2x\" data-dominant-color=\"DFE3DD\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">1927\u00d71346 305 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>How the Phoenix Directive works</p>\n<p>The Think Tank and Stewardship Team will work together to develop strategic initiatives and make spending recommendations for task forces. The Stewardship Team will review the recommendations and make a spending request to the treasury by sending an on-chain request message. Any spending requests for task forces greater than $50k will have a 3-day lockup period, during which time the Think Tank can veto the spending request and cancel the disbursement of funds. For amounts over $150k, there will be a 10-day lockup period, during which time Terra governance can vote to veto the spending request and cancel the disbursement of funds. Once the requisite lockup periods have elapsed, funds will be disbursed to task forces, who will be held accountable to their agreements by the Stewardship Team.</p>\n<p>If Terra governance decides that the Phoenix Directive is not fulfilling its role, it can vote to stop funding the treasury at any time.  This system of checks and balances ensures that the Stewardship Team, Think Tank, and Terra Governance are aligned in their actions.</p>\n<p>This post represents an initial overview of the Directive\u2019s structure and funding. More detailed plans will be posted in the near future, detailing the intricacies of the Directive, funding, grants, and guidelines.</p>\n<p><strong>Proposal Agenda</strong></p>\n<p>The Phoenix Directive is designed to be agile and will accomplish its objectives in a timely manner.</p>\n<ol>\n<li>\n<p>Signaling Proposal: after conferring with the community, this proposal will be voted on by governance, signaling the community\u2019s adoption of the Phoenix Directive.</p>\n</li>\n<li>\n<p>Formation of the Think Tank, detailed planning and community feedback, and the development and audit of the Phoenix Treasury contract.</p>\n</li>\n<li>\n<p>Alliance Proposal: adding the virtual treasury token as an Alliance asset on Terra, providing funding for the Directive. This proposal will also detail funding and guidelines.</p>\n</li>\n<li>\n<p>Proposals outlining new initiatives and a cohesive direction for the chain.</p>\n</li>\n<li>\n<p>Continued community outreach and transparency, and the objective achievement of Phoenix Directive goals.</p>\n</li>\n</ol>\n<p>This proposal represents the hard work and dedication to the Terra community by those who want to see the phoenix spread its wings. Please provide your feedback in a respectful manner.</p>\n<p>The greatest chapter of Terra\u2019s history starts now. <strong>Let the journey begin!</strong></p>",
+      "post_number": 1,
+      "post_type": 1,
+      "posts_count": 1,
+      "updated_at": "2026-10-06T01:08:56.266Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 28,
+      "reads": 17,
+      "readers_count": 16,
+      "score": 173.4,
+      "yours": false,
+      "topic_id": 45,
+      "topic_slug": "the-phoenix-directive",
+      "display_username": null,
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 2,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "link_counts": [
+        {
+          "url": "https://common.xyz/terra/discussion/23826-the-phoenix-directive",
+          "internal": false,
+          "reflection": false,
+          "clicks": 9
+        },
+        {
+          "url": "https://dashboard.alliance.money/?selected=phoenix-1",
+          "internal": false,
+          "reflection": false,
+          "title": "Alliance Analytics Dashboard",
+          "clicks": 3
+        },
+        {
+          "url": "https://github.com/phoenix-directive/docs/blob/main/the-phoenix-directive.md",
+          "internal": false,
+          "reflection": false,
+          "title": "docs/the-phoenix-directive.md at main \u00b7 phoenix-directive/docs \u00b7 GitHub",
+          "clicks": 2
+        },
+        {
+          "url": "https://commonwealth.im/terra/discussion/12477-alliance-followon-proposal",
+          "internal": false,
+          "reflection": false,
+          "clicks": 1
+        },
+        {
+          "url": "https://metalex.substack.com/p/the-metalex-whitepaper",
+          "internal": false,
+          "reflection": false,
+          "title": "THE METALEX VISION PAPER - by Gabriel Shapiro",
+          "clicks": 1
+        },
+        {
+          "url": "https://delphilabs.medium.com/assimilating-the-borg-a-new-cryptolegal-framework-for-dao-adjacent-entities-569e54a43f83",
+          "internal": false,
+          "reflection": false,
+          "clicks": 1
+        },
+        {
+          "url": "https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance",
+          "internal": false,
+          "reflection": false,
+          "clicks": 0
+        },
+        {
+          "url": "https://commonwealth.im/terra/discussion/11500-alliance-signaling-proposal",
+          "internal": false,
+          "reflection": false,
+          "clicks": 0
+        },
+        {
+          "url": "https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/86",
+          "internal": true,
+          "reflection": true,
+          "title": "Phoenix Foundation: Appointment of an Emergency Supervisor",
+          "clicks": 1
+        }
+      ],
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [
+        {
+          "id": 2,
+          "count": 2
+        }
+      ],
+      "moderator": true,
+      "admin": true,
+      "staff": true,
+      "user_id": 3,
+      "hidden": false,
+      "trust_level": 2,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/the-phoenix-directive/45/1",
+      "reactions": [
+        {
+          "id": "hugs",
+          "type": "emoji",
+          "count": 2
+        }
+      ],
+      "current_user_reaction": null,
+      "reaction_users_count": 2,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null,
+      "can_vote": false
+    },
+    {
+      "id": 137,
+      "name": null,
+      "username": "0xPhilipp",
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+      "created_at": "2026-10-04T12:42:06.651Z",
+      "cooked": "",
+      "post_number": 2,
+      "post_type": 3,
+      "posts_count": 1,
+      "updated_at": "2026-10-04T12:42:06.651Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 0,
+      "reads": 1,
+      "readers_count": 0,
+      "score": 0.2,
+      "yours": false,
+      "topic_id": 45,
+      "topic_slug": "the-phoenix-directive",
+      "display_username": null,
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 1,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": true,
+      "admin": true,
+      "staff": true,
+      "user_id": 3,
+      "hidden": false,
+      "trust_level": 2,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "action_code": "pinned.enabled",
+      "post_url": "/t/the-phoenix-directive/45/2",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "sealed_utc": "2026-12-07T16:12:39.822688+00:00",
+  "manifest": "SCRUB_SCAN_SHA256SUMS.txt",
+  "manifest_sha256": "7eb4b441e0a79e4adac6e1cad5e15567c804dd487b56a1bdc96b73a8bff2d85b",
+  "rfc3161_tokens": [
+    {
+      "authority": "dfn_germany",
+      "url": "http://zeitstempel.dfn.de",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 16:12:40 2026 GMT",
+      "tsr_file": "proofs/SCRUB_SCAN_SHA256SUMS.dfn_germany.tsr",
+      "tsr_sha256": "3be13ed96bef894888feee062d9493d659288cbb9412f6bcb776591a89c3159d"
+    },
+    {
+      "authority": "digicert",
+      "url": "http://timestamp.digicert.com",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 16:12:40 2026 GMT",
+      "tsr_file": "proofs/SCRUB_SCAN_SHA256SUMS.digicert.tsr",
+      "tsr_sha256": "8975cee1e6de3c85c6f55b28a074151174d4fbf51011af270543bbb910bf3c9b"
+    },
+    {
+      "authority": "sectigo",
+      "url": "http://timestamp.sectigo.com",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 16:12:40 2026 GMT",
+      "tsr_file": "proofs/SCRUB_SCAN_SHA256SUMS.sectigo.tsr",
+      "tsr_sha256": "ea6f85fe7e9eff5d167157c0539cd911843c7877305d7a0fe1b60b0fa3dd4075"
+    },
+    {
+      "authority": "apple",
+      "url": "http://timestamp.apple.com/ts01",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 16:12:40 2026 GMT",
+      "tsr_file": "proofs/SCRUB_SCAN_SHA256SUMS.apple.tsr",
+      "tsr_sha256": "67613d2e3177c29971f6dff6a357f24ac35b7b64b2b6919a24a138bfa212ef60"
+    },
+    {
+      "authority": "freetsa",
+      "url": "https://freetsa.org/tsr",
+      "ok": false,
+      "status": "Status: Rejected.",
+      "timestamp": "",
+      "tsr_file": "proofs/SCRUB_SCAN_SHA256SUMS.freetsa.tsr",
+      "tsr_sha256": "4a7f78e0ab4664c20d721d3c2eedef9b471c42ee18a5da34ddc1ce0e03338e0b"
+    }
+  ],
+  "opentimestamps": [
+    {
+      "calendar": "ots_alice",
+      "url": "https://a.pool.opentimestamps.org/digest",
+      "ok": false,
+      "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1129)>"
+    },
+    {
+      "calendar": "ots_bob",
+      "url": "https://b.pool.opentimestamps.org/digest",
+      "ok": true,
+      "ots_file": "proofs/SCRUB_SCAN_SHA256SUMS.ots_bob.ots",
+      "ots_sha256": "50c36caee65b723a5c4813588f977550cd885881d04a6e4ad0a239dcc1e185fd"
+    },
+    {
+      "calendar": "ots_finney",
+      "url": "https://finney.calendar.eternitywall.com/digest",
+      "ok": true,
+      "ots_file": "proofs/SCRUB_SCAN_SHA256SUMS.ots_finney.ots",
+      "ots_sha256": "3a2b13a5f3abf2a9602f1659ef5ce5a1a2e73c45bd7d7223d13d0984a1e15aae"
+    }
+  ]
+}

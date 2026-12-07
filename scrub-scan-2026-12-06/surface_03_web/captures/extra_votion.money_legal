@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" prefix="og: http://ogp.me/ns#">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo-optimized.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Votion</title>
+
+    <meta property="og:title" content="Votion" />
+    <meta property="og:description" content="Premier Vote Aggregator in Cosmos" />
+    <meta property="og:url" content="https://votion.money" />
+    <meta property="og:image" content="/index.jpg" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+    </style>
+    <script type="module" crossorigin src="/assets/index-BshN2yU6.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-UrKyM0hh.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Hr0pUeKc.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

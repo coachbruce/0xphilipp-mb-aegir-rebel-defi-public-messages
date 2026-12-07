@@ -1,0 +1,422 @@
+{
+  "tx": {
+    "body": {
+      "messages": [
+        {
+          "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+          "sender": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+          "contract": "terra13qsr044zqh5c3a6vgtdtwquyz7yfj4204wn4v87cgr6rwelwejwsetfgca",
+          "msg": {
+            "execute": {
+              "proposal_id": 7
+            }
+          },
+          "funds": []
+        }
+      ],
+      "memo": "",
+      "timeout_height": "0",
+      "extension_options": [],
+      "non_critical_extension_options": []
+    },
+    "auth_info": {
+      "signer_infos": [
+        {
+          "public_key": {
+            "@type": "/cosmos.crypto.secp256k1.PubKey",
+            "key": "A/ye6k6ASmta7FIffRBjWxL1Jkz3ZvStp5UAjjEUnjN3"
+          },
+          "mode_info": {
+            "single": {
+              "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+            }
+          },
+          "sequence": "1336"
+        }
+      ],
+      "fee": {
+        "amount": [
+          {
+            "denom": "uluna",
+            "amount": "19376"
+          }
+        ],
+        "gas_limit": "968774",
+        "payer": "",
+        "granter": ""
+      },
+      "tip": null
+    },
+    "signatures": [
+      "bXKHNXweAM9L74H1RKtAI+YY75Ffwv0nvHNimHmt8zpNAqUtUdSV2GMqkTLMStSjPQB0VwqKJqqik2Eb7WoJoA=="
+    ]
+  },
+  "tx_response": {
+    "height": "24080969",
+    "txhash": "A142845F96190D678FAEAAF0B07D12051E96B203C00D0BC72C650395F2C897FC",
+    "codespace": "",
+    "code": 0,
+    "data": "122E0A2C2F636F736D7761736D2E7761736D2E76312E4D736745786563757465436F6E7472616374526573706F6E7365",
+    "raw_log": "",
+    "logs": [],
+    "info": "",
+    "gas_wanted": "968774",
+    "gas_used": "513569",
+    "tx": {
+      "@type": "/cosmos.tx.v1beta1.Tx",
+      "body": {
+        "messages": [
+          {
+            "@type": "/cosmwasm.wasm.v1.MsgExecuteContract",
+            "sender": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "contract": "terra13qsr044zqh5c3a6vgtdtwquyz7yfj4204wn4v87cgr6rwelwejwsetfgca",
+            "msg": {
+              "execute": {
+                "proposal_id": 7
+              }
+            },
+            "funds": []
+          }
+        ],
+        "memo": "",
+        "timeout_height": "0",
+        "extension_options": [],
+        "non_critical_extension_options": []
+      },
+      "auth_info": {
+        "signer_infos": [
+          {
+            "public_key": {
+              "@type": "/cosmos.crypto.secp256k1.PubKey",
+              "key": "A/ye6k6ASmta7FIffRBjWxL1Jkz3ZvStp5UAjjEUnjN3"
+            },
+            "mode_info": {
+              "single": {
+                "mode": "SIGN_MODE_LEGACY_AMINO_JSON"
+              }
+            },
+            "sequence": "1336"
+          }
+        ],
+        "fee": {
+          "amount": [
+            {
+              "denom": "uluna",
+              "amount": "19376"
+            }
+          ],
+          "gas_limit": "968774",
+          "payer": "",
+          "granter": ""
+        },
+        "tip": null
+      },
+      "signatures": [
+        "bXKHNXweAM9L74H1RKtAI+YY75Ffwv0nvHNimHmt8zpNAqUtUdSV2GMqkTLMStSjPQB0VwqKJqqik2Eb7WoJoA=="
+      ]
+    },
+    "timestamp": "2026-12-06T21:53:30Z",
+    "events": [
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "index": true
+          },
+          {
+            "key": "amount",
+            "value": "19376uluna",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "terra17xpfvakm2amg962yls6f84z3kell8c5lkaeqfa",
+            "index": true
+          },
+          {
+            "key": "amount",
+            "value": "19376uluna",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "terra17xpfvakm2amg962yls6f84z3kell8c5lkaeqfa",
+            "index": true
+          },
+          {
+            "key": "sender",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "index": true
+          },
+          {
+            "key": "amount",
+            "value": "19376uluna",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "tx",
+        "attributes": [
+          {
+            "key": "fee",
+            "value": "19376uluna",
+            "index": true
+          },
+          {
+            "key": "fee_payer",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "tx",
+        "attributes": [
+          {
+            "key": "acc_seq",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys/1336",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "tx",
+        "attributes": [
+          {
+            "key": "signature",
+            "value": "bXKHNXweAM9L74H1RKtAI+YY75Ffwv0nvHNimHmt8zpNAqUtUdSV2GMqkTLMStSjPQB0VwqKJqqik2Eb7WoJoA==",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "action",
+            "value": "/cosmwasm.wasm.v1.MsgExecuteContract",
+            "index": true
+          },
+          {
+            "key": "sender",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "index": true
+          },
+          {
+            "key": "module",
+            "value": "wasm",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra13qsr044zqh5c3a6vgtdtwquyz7yfj4204wn4v87cgr6rwelwejwsetfgca",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra13qsr044zqh5c3a6vgtdtwquyz7yfj4204wn4v87cgr6rwelwejwsetfgca",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "execute",
+            "index": true
+          },
+          {
+            "key": "sender",
+            "value": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+            "index": true
+          },
+          {
+            "key": "proposal_id",
+            "value": "7",
+            "index": true
+          },
+          {
+            "key": "dao",
+            "value": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "execute_proposal_hook",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra13p98tszw3750z5r02tzd5q9h570eu3tne4qxxxvas7amajnsuw2qg8vh2p",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra13p98tszw3750z5r02tzd5q9h570eu3tne4qxxxvas7amajnsuw2qg8vh2p",
+            "index": true
+          },
+          {
+            "key": "action",
+            "value": "update_members",
+            "index": true
+          },
+          {
+            "key": "added",
+            "value": "0",
+            "index": true
+          },
+          {
+            "key": "removed",
+            "value": "1",
+            "index": true
+          },
+          {
+            "key": "sender",
+            "value": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra127nxvd3us4q8kcuwerh20hhx804n9lpt3uv5wy753knxzmpt2yyqrs9u6r",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "terra127nxvd3us4q8kcuwerh20hhx804n9lpt3uv5wy753knxzmpt2yyqrs9u6r",
+            "index": true
+          },
+          {
+            "key": "deposit_info",
+            "value": "bnVsbA==",
+            "index": true
+          },
+          {
+            "key": "method",
+            "value": "execute_proposal_completed_hook",
+            "index": true
+          },
+          {
+            "key": "proposal",
+            "value": "7",
+            "index": true
+          },
+          {
+            "key": "msg_index",
+            "value": "0",
+            "index": true
+          }
+        ]
+      }
+    ]
+  }
+}

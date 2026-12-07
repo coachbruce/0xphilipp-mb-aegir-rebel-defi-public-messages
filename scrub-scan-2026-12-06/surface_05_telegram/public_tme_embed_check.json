@@ -1,0 +1,280 @@
+{
+  "scan_utc": "2026-12-06T21:56:01.113218+00:00",
+  "items": [
+    {
+      "group": "eris_protocol",
+      "msg_id": 24171,
+      "date": "2025-01-24",
+      "note": "0xPhilipp/Rebel: oh wow first to market",
+      "url": "https://t.me/eris_protocol/24171?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "I see that BoostDao, on their ignite page, have created the ability to trade LA Lock NFTs. First to the market with this solution??",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 24172,
+      "date": "2025-01-24",
+      "note": "0xPhilipp/Rebel: oh wow first to market",
+      "url": "https://t.me/eris_protocol/24172?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "i havent had time to look fully into what they provide, but finally getting an LA lock marketplace is huge&#33;",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 24173,
+      "date": "2025-01-24",
+      "note": "0xPhilipp/Rebel: oh wow first to market",
+      "url": "https://t.me/eris_protocol/24173?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "I see that BoostDao, on their ignite page, have created the ability to trade LA Lock NFTs. First to the market with this solution??",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 24470,
+      "date": "2025-01-31",
+      "note": "0xPhilipp: havent checked it out yet",
+      "url": "https://t.me/eris_protocol/24470?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Is there on Terra a secondary marketplace  for the locked Voting NFT\u2019s?",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 24471,
+      "date": "2025-01-31",
+      "note": "0xPhilipp: havent checked it out yet",
+      "url": "https://t.me/eris_protocol/24471?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Thanks will check. I use openXswap for the voting NFts from the ve3.3 dexes so something similar indeed",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 24473,
+      "date": "2025-01-31",
+      "note": "0xPhilipp: havent checked it out yet",
+      "url": "https://t.me/eris_protocol/24473?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Thanks will check. I use openXswap for the voting NFts from the ve3.3 dexes so something similar indeed",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 25839,
+      "date": "2025-02-15",
+      "note": "0xPhilipp/Rebel: think it is boostdao",
+      "url": "https://t.me/eris_protocol/25839?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Ah so we cannot talk about other coins in TLA. Good to know.  Personally not bothered about SWTH delisting as have minimal impact.  But sucks to have locked a decent quantity of LUNA for 2 years.",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 25840,
+      "date": "2025-02-15",
+      "note": "0xPhilipp/Rebel: think it is boostdao",
+      "url": "https://t.me/eris_protocol/25840?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Ignite:  https://www.boostdao.io/ignite/permissionless-terra",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 29971,
+      "date": "2025-10-10",
+      "note": "0xPhilipp: they are building liquidity",
+      "url": "https://t.me/eris_protocol/29971?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Fuel trap. Leaving the pool and selling fuel to Luna or usdc for A 10% loss   \ud83d\ude2c",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 30398,
+      "date": "2025-11-22",
+      "note": "Rebel: isnt it boost dao providing incentives",
+      "url": "https://t.me/eris_protocol/30398?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "According to the current incentive framework, pools are rewarded based on trading efficiency and volume, which is a great direction and we believe PD is moving on the right track. However, the FUEL\u2013LUNA pool does not appear to meet these metrics at the moment\u2026",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 30399,
+      "date": "2025-11-22",
+      "note": "Rebel: isnt it boost dao providing incentives",
+      "url": "https://t.me/eris_protocol/30399?embed=1",
+      "status": "PRESENT (EDITED)",
+      "author": "Eris Protocol Chat",
+      "text": "Having looked at the PD Stewardship prop, there are loads of pools that are being incentivised (including FUEL-LUNA).",
+      "edited_flag": true
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 30400,
+      "date": "2025-11-22",
+      "note": "Rebel: isnt it boost dao providing incentives",
+      "url": "https://t.me/eris_protocol/30400?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Maybe  @philipp_erisprotocol  can provide more details on the calculations, but it clearly looks like this is related to the title of the prop:  Adding vote incentives based on trading efficiency + volume",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 30401,
+      "date": "2025-11-22",
+      "note": "0xPhilipp: their grant migration luna raised",
+      "url": "https://t.me/eris_protocol/30401?embed=1",
+      "status": "PRESENT (EDITED)",
+      "author": "Eris Protocol Chat",
+      "text": "According to the current incentive framework, pools are rewarded based on trading efficiency and volume, which is a great direction and we believe PD is moving on the right track. However, the FUEL\u2013LUNA pool does not appear to meet these metrics at the moment\u2026",
+      "edited_flag": true
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 31131,
+      "date": "2026-01-12",
+      "note": "Rebel: raising issue with individual teams",
+      "url": "https://t.me/eris_protocol/31131?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Can you tell me about BD efforts/users acquisition that astroport, solid, fuel, or roar have contributed in the last 3 months other than an occasional x post?",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 33629,
+      "date": "2026-06-01",
+      "note": "Rebel: they seem to be charging fees",
+      "url": "https://t.me/eris_protocol/33629?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "I get the feeling Boost DAO could be successful as the ecosystem grows. They seem to be charging fees for OTC trades. Theoretically this could come back to token holders.",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 33631,
+      "date": "2026-06-01",
+      "note": "Rebel: they seem to be charging fees",
+      "url": "https://t.me/eris_protocol/33631?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Do we know how much OTC volume they&#39;re doing currently? That would be an interesting metric to track over time.",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 35297,
+      "date": "2026-09-22",
+      "note": "Rebel: maybe boostdao cut neutron same room",
+      "url": "https://t.me/eris_protocol/35297?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "The neutron chain automatically connects in boostdao, what should we do?",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 35298,
+      "date": "2026-09-22",
+      "note": "Rebel: maybe boostdao cut neutron same room",
+      "url": "https://t.me/eris_protocol/35298?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Anyone seen boostdao and rebel in the same room?  \ud83e\udd23",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 35512,
+      "date": "2026-10-04",
+      "note": "Rebel: good if they could do token migration",
+      "url": "https://t.me/eris_protocol/35512?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Boost DAO Ignite is live on Terra -  https://www.boostdao.io/ignite/permissionless-terra",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 35513,
+      "date": "2026-10-04",
+      "note": "Rebel: good if they could do token migration",
+      "url": "https://t.me/eris_protocol/35513?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "It would be good if they could do a token migration to become a Terra token.",
+      "edited_flag": false
+    },
+    {
+      "group": "eris_protocol",
+      "msg_id": 35698,
+      "date": "2026-10-15",
+      "note": "0xPhilipp: asked every team for roadmap",
+      "url": "https://t.me/eris_protocol/35698?embed=1",
+      "status": "PRESENT",
+      "author": "Eris Protocol Chat",
+      "text": "Back in early 2025 the PD asked for a roadmap from white whale.  Maybe the ask should be extended for every team on terra.  If the teams associated with fuel, astro, capa/solid, roar, or bluna can\u2019t provide a roadmap, maybe they need to be   \ud83e\udd7e",
+      "edited_flag": false
+    },
+    {
+      "group": "Lion_DAO",
+      "msg_id": 90537,
+      "date": "2025-02-08",
+      "note": "Rebel: voting for boost dao",
+      "url": "https://t.me/Lion_DAO/90537?embed=1",
+      "status": "PRESENT",
+      "author": "Lion DAO",
+      "text": "That\u2019s why many holders are voting for Boost DAO.",
+      "edited_flag": false
+    },
+    {
+      "group": "Lion_DAO",
+      "msg_id": 90538,
+      "date": "2025-02-08",
+      "note": "Rebel: voting for boost dao",
+      "url": "https://t.me/Lion_DAO/90538?embed=1",
+      "status": "PRESENT",
+      "author": "Lion DAO",
+      "text": "Boost DAO completes the loop, to a certain extent.",
+      "edited_flag": false
+    },
+    {
+      "group": "Lion_DAO",
+      "msg_id": 92537,
+      "date": "2025-xx-xx",
+      "note": "Lion DAO validator managed by 0xPhilipp",
+      "url": "https://t.me/Lion_DAO/92537?embed=1",
+      "status": "PRESENT",
+      "author": "Lion DAO",
+      "text": "hi  @philipp_erisprotocol  has Lion DAO been getting its monthly share of Terra validator revenues? any revenues coming in yet from the Lion DAO Pryzm genesis validator?  thanks for managing them for us   \ud83d\ude4f    \ud83e\udd81",
+      "edited_flag": false
+    },
+    {
+      "group": "Lion_DAO",
+      "msg_id": 95627,
+      "date": "2025-11-18",
+      "note": "Rebel: theres boost dao bribing",
+      "url": "https://t.me/Lion_DAO/95627?embed=1",
+      "status": "PRESENT",
+      "author": "Lion DAO",
+      "text": "There\u2019s Boost DAO also bribing a pool. Solid bribes have run out. But there is discussion on their TG about refilling the bribes bucket.",
+      "edited_flag": false
+    }
+  ]
+}

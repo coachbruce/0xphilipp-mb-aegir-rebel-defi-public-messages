@@ -1,0 +1,645 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 9,
+        "name": null,
+        "username": "0xPhilipp",
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "created_at": "2025-10-02T07:43:27.062Z",
+        "cooked": "<p><strong>Why use this category? What is it for?</strong><br>\nTo move ideas into action. Post decision-seeking proposals (policy changes, budgets, parameter updates, grants) for community review and a binding vote.</p>\n<p><strong>How is this different from other categories?</strong></p>\n<ul>\n<li>\n<p>Not for casual discussion \u2192 use <strong>General</strong>.</p>\n</li>\n<li>\n<p>Not for pure brainstorming \u2192 use <strong>Ideas</strong>.</p>\n</li>\n<li>\n<p>Not for status updates \u2192 use <strong>Announcements</strong>.</p>\n</li>\n</ul>\n<p><strong>What should topics here contain?</strong><br>\nA complete proposal following the template below: concise summary, problem, solution, scope, budget (if any), milestones, risks, and measurable outcomes.</p>\n<hr>\n<h2><a name=\"p-9-posting-guidelines-1\" class=\"anchor\" href=\"#p-9-posting-guidelines-1\" aria-label=\"Heading link\"></a>Posting guidelines</h2>\n<ol>\n<li>\n<p><strong>Use clear prefixes</strong> in the title: <code>[DRAFT]</code>, <code>[FINAL]</code>, <code>[AMENDMENT]</code>, <code>[PARAMETER]</code>, <code>[FUNDING]</code>.</p>\n</li>\n<li>\n<p><strong>Share evidence.</strong> Link prior threads, docs, metrics, and alternatives considered.</p>\n</li>\n<li>\n<p><strong>State costs and trade-offs.</strong> Be explicit about risks, maintenance, and who owns delivery.</p>\n</li>\n<li>\n<p><strong>Set success metrics.</strong> Define how we\u2019ll know this worked.</p>\n</li>\n<li>\n<p><strong>Timeline.</strong> Provide milestones and reporting cadence.</p>\n</li>\n<li>\n<p><strong>Disclosure.</strong> Declare conflicts of interest or affiliations.</p>\n</li>\n<li>\n<p><strong>Voting readiness.</strong> Mark <code>[FINAL]</code> only after at least <strong>5\u20137 days</strong> of public review (or your project\u2019s standard).</p>\n</li>\n</ol>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 1,
+        "updated_at": "2025-10-02T07:50:29.444Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 14,
+        "readers_count": 13,
+        "score": 7.8,
+        "yours": false,
+        "topic_id": 8,
+        "topic_slug": "about-the-proposals-category",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 3,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/about-the-proposals-category/8/1",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      }
+    ],
+    "stream": [
+      9
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      431
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Sustainable tokenomics and building on revenue generating POL deployment",
+      "id": 28,
+      "title": "Sustainable tokenomics and building on revenue generating POL deployment",
+      "slug": "sustainable-tokenomics-and-building-on-revenue-generating-pol-deployment",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2026-02-21T14:52:43.946Z",
+      "last_posted_at": "2026-02-26T12:43:12.198Z",
+      "bumped": true,
+      "bumped_at": "2026-02-26T12:43:12.198Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Proposal: Automated Burn &amp; Compound Mechanism with Inflation Adjustments\nOverview\nThis proposal builds upon the existing community pool deployment in the ampLUNA/USDC and LUNA/ampLUNA liquidity pools. Its primary objecti&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 1,
+          "name": "liquidity",
+          "slug": "liquidity"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 218,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 10,
+            "username": "Unhappy",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/unhappy/{size}/31_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Conditional, Gradual Reduction of Mint Inflation (Subject to Chain Health)",
+      "id": 16,
+      "title": "Conditional, Gradual Reduction of Mint Inflation (Subject to Chain Health)",
+      "slug": "conditional-gradual-reduction-of-mint-inflation-subject-to-chain-health",
+      "posts_count": 22,
+      "reply_count": 15,
+      "highest_post_number": 23,
+      "image_url": null,
+      "created_at": "2026-01-19T08:09:15.573Z",
+      "last_posted_at": "2026-01-27T10:38:20.154Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T10:38:20.154Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "One-line summary \nThis is not a proposal to eliminate inflation, nor a claim that lower inflation leads to higher price. \nIt proposes a conditional framework to reduce long-run dilution only if the chain can afford it. \nI&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 22,
+      "views": 467,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 3,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 39,
+            "username": "CharlesKim",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/85e7bf/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 40,
+            "username": "dog",
+            "name": "Dog",
+            "avatar_template": "/user_avatar/forum.phoenix.money/dog/{size}/42_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 1,
+            "username": "vini",
+            "name": "Vini",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Add dedi\u0307cated lst category",
+      "id": 46,
+      "title": "Add dedi\u0307cated lst category",
+      "slug": "add-dedi-cated-lst-category",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-10-12T06:07:03.911Z",
+      "last_posted_at": "2026-10-19T13:53:09.338Z",
+      "bumped": true,
+      "bumped_at": "2026-10-19T13:53:09.338Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Title: Proposal: Addition of a Dedicated \u201cLST Section\u201d and Optimizing Stake Reward Allocation to 40% \nHello Phoenix Community, \nI would like to propose a structural update aimed at accelerating our platform\u2019s growth, sig&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 95,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[Discussion] Hyperlane Integration on Terra: Community-Owned Cross-Chain Bridges for LUNA to Ethereum, BNB Chain, and Solana",
+      "id": 86,
+      "title": "[Discussion] Hyperlane Integration on Terra: Community-Owned Cross-Chain Bridges for LUNA to Ethereum, BNB Chain, and Solana",
+      "slug": "discussion-hyperlane-integration-on-terra-community-owned-cross-chain-bridges-for-luna-to-ethereum-bnb-chain-and-solana",
+      "posts_count": 16,
+      "reply_count": 9,
+      "highest_post_number": 16,
+      "image_url": null,
+      "created_at": "2026-11-27T21:39:58.744Z",
+      "last_posted_at": "2026-11-29T01:02:10.499Z",
+      "bumped": true,
+      "bumped_at": "2026-11-29T01:02:10.499Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Author: Igor Soares \u00b7 Pre-proposal for discussion \u00b7 2026-11-27 \nThe forum limits a post to 10,000 characters, so the proposal is in three posts: this one has the summary, payment, timeline and the questions for you; the &hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 90,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 102,
+            "username": "Igorsoares62",
+            "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 103,
+            "username": "Igor_Veras",
+            "name": "Igor Veras",
+            "avatar_template": "/user_avatar/forum.phoenix.money/igor_veras/{size}/143_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Discussion: Stabilising Core Liquidity and Reduce Churn and build POL on Terra",
+      "id": 22,
+      "title": "Discussion: Stabilising Core Liquidity and Reduce Churn and build POL on Terra",
+      "slug": "discussion-stabilising-core-liquidity-and-reduce-churn-and-build-pol-on-terra",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-01-24T01:19:05.964Z",
+      "last_posted_at": "2026-01-27T22:02:53.722Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T22:02:53.722Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "This proposal seeks to stabilise Core Liquidity and Reduce Churn and build POL. \nPart 1 \u2014 TL;DR (Summary) \nProposal: Identify and governance-control a formalised and acknowledged Strategic Pool Set on TLA (Eris Liquidity&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 136,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "About the Proposals category",
+  "id": 8,
+  "title": "About the Proposals category",
+  "posts_count": 1,
+  "created_at": "2025-10-02T07:43:27.045Z",
+  "views": 77,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2025-10-02T07:43:27.062Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "about-the-proposals-category",
+  "category_id": 5,
+  "word_count": 166,
+  "deleted_at": null,
+  "user_id": 3,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": "2025-10-02T07:43:27.035Z",
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_8",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": true,
+  "current_post_number": 1,
+  "highest_post_number": 1,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 3,
+        "username": "0xPhilipp",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 3,
+      "username": "0xPhilipp",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "0xPhilipp",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png"
+    }
+  },
+  "bookmarks": [],
+  "_all_posts_hydrated": [
+    {
+      "id": 9,
+      "name": null,
+      "username": "0xPhilipp",
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+      "created_at": "2025-10-02T07:43:27.062Z",
+      "cooked": "<p><strong>Why use this category? What is it for?</strong><br>\nTo move ideas into action. Post decision-seeking proposals (policy changes, budgets, parameter updates, grants) for community review and a binding vote.</p>\n<p><strong>How is this different from other categories?</strong></p>\n<ul>\n<li>\n<p>Not for casual discussion \u2192 use <strong>General</strong>.</p>\n</li>\n<li>\n<p>Not for pure brainstorming \u2192 use <strong>Ideas</strong>.</p>\n</li>\n<li>\n<p>Not for status updates \u2192 use <strong>Announcements</strong>.</p>\n</li>\n</ul>\n<p><strong>What should topics here contain?</strong><br>\nA complete proposal following the template below: concise summary, problem, solution, scope, budget (if any), milestones, risks, and measurable outcomes.</p>\n<hr>\n<h2><a name=\"p-9-posting-guidelines-1\" class=\"anchor\" href=\"#p-9-posting-guidelines-1\" aria-label=\"Heading link\"></a>Posting guidelines</h2>\n<ol>\n<li>\n<p><strong>Use clear prefixes</strong> in the title: <code>[DRAFT]</code>, <code>[FINAL]</code>, <code>[AMENDMENT]</code>, <code>[PARAMETER]</code>, <code>[FUNDING]</code>.</p>\n</li>\n<li>\n<p><strong>Share evidence.</strong> Link prior threads, docs, metrics, and alternatives considered.</p>\n</li>\n<li>\n<p><strong>State costs and trade-offs.</strong> Be explicit about risks, maintenance, and who owns delivery.</p>\n</li>\n<li>\n<p><strong>Set success metrics.</strong> Define how we\u2019ll know this worked.</p>\n</li>\n<li>\n<p><strong>Timeline.</strong> Provide milestones and reporting cadence.</p>\n</li>\n<li>\n<p><strong>Disclosure.</strong> Declare conflicts of interest or affiliations.</p>\n</li>\n<li>\n<p><strong>Voting readiness.</strong> Mark <code>[FINAL]</code> only after at least <strong>5\u20137 days</strong> of public review (or your project\u2019s standard).</p>\n</li>\n</ol>",
+      "post_number": 1,
+      "post_type": 1,
+      "posts_count": 1,
+      "updated_at": "2025-10-02T07:50:29.444Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 1,
+      "reads": 14,
+      "readers_count": 13,
+      "score": 7.8,
+      "yours": false,
+      "topic_id": 8,
+      "topic_slug": "about-the-proposals-category",
+      "display_username": null,
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 2,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": true,
+      "admin": true,
+      "staff": true,
+      "user_id": 3,
+      "hidden": false,
+      "trust_level": 2,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/about-the-proposals-category/8/1",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null,
+      "can_vote": false
+    }
+  ]
+}

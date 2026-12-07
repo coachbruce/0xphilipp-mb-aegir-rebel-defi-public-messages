@@ -1,0 +1,44 @@
+{
+  "sealed_utc": "2026-12-07T17:16:14.544056+00:00",
+  "manifest_file": "CAPTURE_SHA256SUMS.txt",
+  "manifest_file_count": 108,
+  "manifest_sha256": "0bc639d6e8b8cab7cdeefba6014afac27724f93a5c2ce2b18e3f786a4882e6fc",
+  "rfc3161_tsas": {
+    "dfn_germany": {
+      "url": "http://zeitstempel.dfn.de",
+      "granted": true,
+      "timestamp": "Dec  7 17:16:09 2026 GMT",
+      "bytes": 6659
+    },
+    "digicert": {
+      "url": "http://timestamp.digicert.com",
+      "granted": true,
+      "timestamp": "Dec  7 17:16:10 2026 GMT",
+      "bytes": 5995
+    },
+    "sectigo": {
+      "url": "http://timestamp.sectigo.com",
+      "granted": true,
+      "timestamp": "Dec  7 17:16:11 2026 GMT",
+      "bytes": 6625
+    },
+    "apple": {
+      "url": "http://timestamp.apple.com/ts01",
+      "granted": true,
+      "timestamp": "Dec  7 17:16:11 2026 GMT",
+      "bytes": 4297
+    }
+  },
+  "opentimestamps": {
+    "ots_bob": {
+      "url": "https://b.pool.opentimestamps.org/digest",
+      "ok": true,
+      "bytes": 270
+    },
+    "ots_finney": {
+      "url": "https://finney.calendar.eternitywall.com/digest",
+      "ok": true,
+      "bytes": 256
+    }
+  }
+}

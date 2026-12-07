@@ -1,0 +1,1337 @@
+{
+  "scan_utc": "2026-12-06T21:56:07.817242+00:00",
+  "terra_height": "24080995",
+  "terra_time": "2026-12-06T21:55:59.372441064Z",
+  "neutron_height": null,
+  "neutron_time": null,
+  "registry_contracts_total": 84,
+  "registry_contracts_drifted": [
+    {
+      "address": "terra14mmvqn0kthw6sre75vku263lafn5655mkjdejqjedjga4cw0qx2qlf4arv",
+      "label": "ve3-asset-staking",
+      "diffs": {
+        "code_id": {
+          "before": 4038,
+          "after": 4092
+        },
+        "wasm_sha256": {
+          "before": "814ad478aa883d23ba5effc9591ad683d31db329a645972001c0d426eeb31ee2",
+          "after": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4092,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+    },
+    {
+      "address": "terra16l43xt2uq09yvz4axg73n8rtm0qte9lremdwm6ph0e35r2jnm43qnl8h53",
+      "label": "ve3-connector-alliance",
+      "diffs": {
+        "code_id": {
+          "before": 3120,
+          "after": 4094
+        },
+        "wasm_sha256": {
+          "before": "b49ca398f084614b87a90d5cb63e44ea7466bafe24cafbcd8dfd066fff5c097f",
+          "after": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4094,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+    },
+    {
+      "address": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+      "label": "phoenix_treasury",
+      "diffs": {
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 3347,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd"
+    },
+    {
+      "address": "terra19v058dytxxwdwada9zla0v7my9kjr5z4dtqp9efzn96q79uxdersl7wy9g",
+      "label": "phoenix_axelar_recovery",
+      "diffs": {
+        "wasm_admin": {
+          "before": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 3347,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd"
+    },
+    {
+      "address": "terra1awq6t7jfakg9wfjn40fk3wzwmd57mvrqtt3a39z9rmet7wdjj3ysgw3lpa",
+      "label": "ve3-asset-staking",
+      "diffs": {
+        "code_id": {
+          "before": 4038,
+          "after": 4092
+        },
+        "wasm_sha256": {
+          "before": "814ad478aa883d23ba5effc9591ad683d31db329a645972001c0d426eeb31ee2",
+          "after": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4092,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+    },
+    {
+      "address": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+      "label": "ve3-asset-gauge",
+      "diffs": {
+        "code_id": {
+          "before": 3436,
+          "after": 4091
+        },
+        "wasm_sha256": {
+          "before": "3c7ccde810e6670e8453305b5db06cdc5939406f5fdeb5e748a9dd170a74cc7e",
+          "after": "75d3d58869149f7fecdf8d31bd56f897a288460567c5329e5167a13de3061a3c"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4091,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "75d3d58869149f7fecdf8d31bd56f897a288460567c5329e5167a13de3061a3c"
+    },
+    {
+      "address": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+      "label": "ve3-global-config",
+      "diffs": {
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        },
+        "config_owner": {
+          "before": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 3121,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "99bebb1ea63e2eca916ea3a16e87ea3a2147126b8755b29530a766bd3142b06b"
+    },
+    {
+      "address": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+      "label": "ve3-zapper",
+      "diffs": {
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 3845,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "2ec66c22ad202992fc892c771ea46e707b7065a6d1b09e456974ce8fbdcb41b2"
+    },
+    {
+      "address": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+      "label": "ve3-asset-staking",
+      "diffs": {
+        "code_id": {
+          "before": 4038,
+          "after": 4092
+        },
+        "wasm_sha256": {
+          "before": "814ad478aa883d23ba5effc9591ad683d31db329a645972001c0d426eeb31ee2",
+          "after": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4092,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+    },
+    {
+      "address": "terra1tuuwm8yrj54qeg0c8xu00aha9ryatyhtczq8qq2q8tntuw0auzas9037wh",
+      "label": "ve3-bribe-manager",
+      "diffs": {
+        "code_id": {
+          "before": 3494,
+          "after": 4093
+        },
+        "wasm_sha256": {
+          "before": "6042437ed4effd02e05de8048c5a67d7ff1ca6221a64c66d6f1ee58a80a4af31",
+          "after": "a3842f92bc25b014061c36c876bd6f17bfcde7a1328ed3f77111c3d07f3e815f"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4093,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "a3842f92bc25b014061c36c876bd6f17bfcde7a1328ed3f77111c3d07f3e815f"
+    },
+    {
+      "address": "terra1u72y7gppxrsncctvgfyqduv3md6pgq77pqhz9rxgwl3dqgye00cq7vmf8u",
+      "label": "ve3-connector-alliance",
+      "diffs": {
+        "code_id": {
+          "before": 3120,
+          "after": 4094
+        },
+        "wasm_sha256": {
+          "before": "b49ca398f084614b87a90d5cb63e44ea7466bafe24cafbcd8dfd066fff5c097f",
+          "after": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4094,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+    },
+    {
+      "address": "terra1uqhj8agyeaz8fu6mdggfuwr3lp32jlrx5hqag4jxexde92rzkamq3l62zg",
+      "label": "ve3-voting-escrow",
+      "diffs": {
+        "code_id": {
+          "before": 3694,
+          "after": 4095
+        },
+        "wasm_sha256": {
+          "before": "35fb6b70d887e3b6081758a10bf98f9bfd7f93bfea42adbdfa0b41ea59d8d4bb",
+          "after": "dc49524ac6e479d6b10cc0681c60dea5d7d6a1a81c136c0d7090616a2babf758"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4095,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "dc49524ac6e479d6b10cc0681c60dea5d7d6a1a81c136c0d7090616a2babf758"
+    },
+    {
+      "address": "terra1v399cx9drllm70wxfsgvfe694tdsd9x96p9ha36w7muffe4znlusqswspq",
+      "label": "ve3-asset-staking",
+      "diffs": {
+        "code_id": {
+          "before": 4038,
+          "after": 4092
+        },
+        "wasm_sha256": {
+          "before": "814ad478aa883d23ba5effc9591ad683d31db329a645972001c0d426eeb31ee2",
+          "after": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4092,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+    },
+    {
+      "address": "terra1x8v9fujf3c78q2we23x0vgzmxgtt0hgvuvfsxy4w3ar9kcua4c6qqcnhyh",
+      "label": "ve3-connector-alliance",
+      "diffs": {
+        "code_id": {
+          "before": 3120,
+          "after": 4094
+        },
+        "wasm_sha256": {
+          "before": "b49ca398f084614b87a90d5cb63e44ea7466bafe24cafbcd8dfd066fff5c097f",
+          "after": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4094,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+    },
+    {
+      "address": "terra1ym2495f63mdx63tu96085x2vf3xpy9z9k5urxwhvmf9jldm99q5qr4q6n8",
+      "label": "ve3-connector-alliance",
+      "diffs": {
+        "code_id": {
+          "before": 3120,
+          "after": 4094
+        },
+        "wasm_sha256": {
+          "before": "b49ca398f084614b87a90d5cb63e44ea7466bafe24cafbcd8dfd066fff5c097f",
+          "after": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+        },
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 4094,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+    },
+    {
+      "address": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+      "label": "ve3-asset-compounding",
+      "diffs": {
+        "wasm_admin": {
+          "before": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "after": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      },
+      "live_code_id": 3778,
+      "live_admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "live_hash": "4120ac051446134526d1896d79ce4e6268bf369b8f05b6def0d47003fe747c23"
+    }
+  ],
+  "registry_contracts_unchanged_count": 68,
+  "key_contract_states": {
+    "svrpcqa_ve3_global_config": {
+      "address": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+      "code_id": "3121",
+      "admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "data_hash": "99bebb1ea63e2eca916ea3a16e87ea3a2147126b8755b29530a766bd3142b06b",
+      "queries": {
+        "ownership": {
+          "owner": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+          "pending_owner": null,
+          "pending_expiry": null
+        },
+        "addresses": {
+          "error": [
+            500,
+            "{\"code\":2,\"message\":\"Error parsing into type ve3_shared::msgs_global_config::QueryMsg: Invalid type: query wasm contract failed\",\"details\":[]}\n"
+          ]
+        }
+      }
+    },
+    "ye0me5_phoenix_treasury": {
+      "address": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+      "code_id": "3347",
+      "admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "data_hash": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd",
+      "queries": {
+        "config": {
+          "global_config_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+          "reward_denom": "uluna",
+          "alliance_token_denom": "factory/terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5/vt",
+          "veto_owner": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+          "vetos": [
+            {
+              "vetoer": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+              "spend_above_usd": "0",
+              "spend_above_usd_30d": "0",
+              "delay_s": 0
+            },
+            {
+              "vetoer": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+              "spend_above_usd": "150000",
+              "spend_above_usd_30d": "450000",
+              "delay_s": 864000
+            },
+            {
+              "vetoer": "terra15l7567hhxttv2k5enmu4k8uez8e3cx3sxqfg6fsq4zzuwuzy2fqsjq00gr",
+              "spend_above_usd": "50000",
+              "spend_above_usd_30d": "150000",
+              "delay_s": 259200
+            }
+          ],
+          "allowed_actions": null
+        },
+        "state": {
+          "max_id": 129,
+          "reserved": [
+            {
+              "info": {
+                "native": "uluna"
+              },
+              "amount": "108626"
+            },
+            {
+              "info": {
+                "native": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB"
+              },
+              "amount": "485000000"
+            },
+            {
+              "info": {
+                "native": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B"
+              },
+              "amount": "82500000000"
+            }
+          ],
+          "clawback": false
+        }
+      }
+    },
+    "l7wy9g_axelar_recovery": {
+      "address": "terra19v058dytxxwdwada9zla0v7my9kjr5z4dtqp9efzn96q79uxdersl7wy9g",
+      "code_id": "3347",
+      "admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "data_hash": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd",
+      "queries": {
+        "config": {
+          "global_config_addr": "terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa",
+          "reward_denom": "uluna",
+          "alliance_token_denom": "factory/terra19v058dytxxwdwada9zla0v7my9kjr5z4dtqp9efzn96q79uxdersl7wy9g/vt",
+          "veto_owner": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+          "vetos": [
+            {
+              "vetoer": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+              "spend_above_usd": "0",
+              "spend_above_usd_30d": "0",
+              "delay_s": 0
+            },
+            {
+              "vetoer": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+              "spend_above_usd": "300000",
+              "spend_above_usd_30d": "1000000",
+              "delay_s": 0
+            },
+            {
+              "vetoer": "terra15l7567hhxttv2k5enmu4k8uez8e3cx3sxqfg6fsq4zzuwuzy2fqsjq00gr",
+              "spend_above_usd": "50000",
+              "spend_above_usd_30d": "150000",
+              "delay_s": 0
+            }
+          ],
+          "allowed_actions": null
+        }
+      }
+    },
+    "yd3enk_ampLUNA_hub": {
+      "address": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+      "code_id": "2726",
+      "admin": "terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg",
+      "data_hash": "97ce00513d6913bc78470f85032854c034e6785967c530f168ed1895cba711a1",
+      "queries": {
+        "config": {
+          "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "new_owner": null,
+          "stake_token": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+          "epoch_period": 259200,
+          "unbond_period": 1814400,
+          "validators": [
+            "terravaloper15lsftv92eyssjwkh2393s0nhjc07kryqen2fqf",
+            "terravaloper1f6wuq93320s6w7vvnkc0576g9mtqfmz9a8wqxk",
+            "terravaloper1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcfs5wf",
+            "terravaloper1u8lglu36g5x6shp2xyd35hcs45x9cvmj6tmvd8",
+            "terravaloper1tm0xkark2ufecmdhgaaw7gqsycyt4qag6py8x6",
+            "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
+            "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
+            "terravaloper1yy5379nk24xffpq4egw7ue4ad3j7l79ma2enmz",
+            "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
+            "terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j"
+          ],
+          "fee_config": {
+            "protocol_fee_contract": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa",
+            "protocol_reward_fee": "0.08"
+          },
+          "delegation_strategy": "uniform"
+        },
+        "state": {
+          "total_ustake": "14989148878776",
+          "total_uluna": "37563458947878",
+          "exchange_rate": "2.506043488637721585",
+          "unlocked_coins": [
+            {
+              "denom": "uluna",
+              "amount": "4288543537"
+            }
+          ],
+          "unbonding": "3192418914843",
+          "available": "66478136346",
+          "tvl_uluna": "40822355999067"
+        }
+      }
+    },
+    "sv67pq6_eris_admin_dao_cw4": {
+      "address": "terra13p98tszw3750z5r02tzd5q9h570eu3tne4qxxxvas7amajnsuw2qg8vh2p",
+      "code_id": "2628",
+      "admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+      "data_hash": "0becec3ec8eb38e6421c90d1a91986be7ead8b394f60da4dace21a5d7a49be36",
+      "queries": {
+        "list_members": {
+          "members": [
+            {
+              "addr": "terra18e0s500zwjx8at0mns540c0et4nwu66jcvnw8u",
+              "weight": 10
+            },
+            {
+              "addr": "terra1dklsd4qrm0unmf8fep9kfyu6wzl6ceedyc66c7",
+              "weight": 10
+            },
+            {
+              "addr": "terra1j00tmfa8el568llp3y96dquc9j2fcczmccnsn0",
+              "weight": 10
+            },
+            {
+              "addr": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+              "weight": 60
+            }
+          ]
+        },
+        "admin": {
+          "admin": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6"
+        }
+      }
+    },
+    "s2c6gmg_ignite_terra": {
+      "address": "terra1xype2z9pqp3rtysxa4s78w2deees3hfc5ua28z06tta4m8l32v2s2c6gmg",
+      "code_id": "3787",
+      "admin": "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+      "data_hash": "a9f295919d5155bc2e7444df0a712e9f3bb4a94172d3c9521d668e3b641793b0",
+      "queries": {
+        "config": {
+          "fee_lbp": "0.05",
+          "fee_otc": "0.01",
+          "fee_stream": "0.05",
+          "fee_recipient": "terra1rppeahhmtvy4fs9xr9zkjrf4xs9ak4ygy62slq",
+          "denom_creation_fee": {
+            "info": {
+              "native": "uluna"
+            },
+            "amount": "10000000"
+          },
+          "whitelist": [],
+          "zapper": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl"
+        },
+        "ownership": {
+          "owner": "terra1rppeahhmtvy4fs9xr9zkjrf4xs9ak4ygy62slq",
+          "pending_owner": null,
+          "pending_expiry": null
+        }
+      }
+    },
+    "xyej6c_creda_global_config": {
+      "address": "terra1skhnhcj653zfkqzd4txcashg0qu4v0vnpckeztgmsm46cqn33lhsxyej6c",
+      "code_id": "3745",
+      "admin": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "data_hash": "d77f1bc1601df8657e5db0531293192a91846a15ab4d09e15adf7ce7e53ab641",
+      "queries": {
+        "ownership": {
+          "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "pending_owner": null,
+          "pending_expiry": null
+        },
+        "addresses": {
+          "error": [
+            500,
+            "{\"code\":2,\"message\":\"Error parsing into type creda::msgs_global_config::QueryMsg: Invalid type: query wasm contract failed\",\"details\":[]}\n"
+          ]
+        }
+      }
+    },
+    "sktdnp_estima_global_config": {
+      "address": "terra1af3xzx9qg9fgarjtk6zh7042v5gq6kph5wuc8zurqw53enra29xssktdnp",
+      "code_id": "4006",
+      "admin": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "data_hash": "a494c0e156758db8b349149a1d2dbfa86177b7faa737b6f0f0e4803105d1a4f5",
+      "queries": {
+        "ownership": {
+          "owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+          "pending_owner": null,
+          "pending_expiry": null
+        },
+        "addresses": {
+          "error": [
+            500,
+            "{\"code\":2,\"message\":\"Error parsing into type estima::msgs_global_config::QueryMsg: Invalid type: query wasm contract failed\",\"details\":[]}\n"
+          ]
+        }
+      }
+    },
+    "6rp48_ampz_automation": {
+      "address": "terra1kgqwwdyg0sq05tjl34qh48ewu6ln3q0ds63hl87tjdrp80e5s0yqt6rp48",
+      "code_id": "3801",
+      "admin": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+      "data_hash": "dc23d63ee3de1039721c9cf9249be3f21769129bd773ed2c4687ec6780f74910",
+      "queries": {
+        "config": {
+          "hub": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+          "arb_vault": "terra1r9gls56glvuc4jedsvc3uwh6vj95mqm9efc7hnweqxa2nlme5cyqxygy5m",
+          "farms": [
+            "terra1lv2cscvakmtaahj8a6kw43zaefzemydwaswrf38sn2s2depv0wls6ut57q",
+            "terra1r0ykpvttzxdx573hypmmdzq4g8e2k5cf5ur0rrjhp6mxrux9rmaq9xw9ff",
+            "terra1c6vzxwfcfur2fg08n3nhtdlaxpmjd5wk9nztv8fjgfsjgagtghzsfftutt",
+            "terra1xskgvsew6u6nmfwv2mc58m4hscr77xw884x65fuxup8ewvvvuyysr5k3lj",
+            "terra1q3q88nyhn7a206djjk40xespszrwg26s8j5fswfgsv6cyu8qlsmsncmppe",
+            "terra1qv5pklpnqmugqfehsytakk7tj2fsw4kt69xn2gvaq0edsynm9c7qnjecq2",
+            "terra1c98f5dg90cyx5uklezsvac46e4c3msq3ghktkmeksyahytsvuh0q438m6c",
+            "terra129jsdzd9nm7ywuyr0hlxs3zqm7jle00vtl4akf4wuke4yr5zs82qafcm4n",
+            "terra1v4gh6nrps2yjdzqct5m7mwqkfusxgghjvd7sy5dsndsyy86pfyasum2qh5",
+            "terra1g0g5ehu2lvdrta9m62yggaa6x375lz5t5zas3xnzmna7kx74szlsw20es6",
+            "terra1l4phwrfqyg9l0vzlqcxn0vmnjd45rp5gx620zc2updpc9peazteqfk3y2p",
+            "terra1zsm7cgu3vg2kwwzzehl38ft7z2ffksql9d6twh3pugvf0yl0u5vs74xx55",
+            "terra1yfmpzj79n8g356kp6xz0rkjehegwqw7zhus8jzreqvec5ay9a7kqs7a6hc"
+          ],
+          "owner": "terra1q0vny4wx2pfteh9zq323wh48c654xacpfq5tew",
+          "new_owner": null,
+          "controller": "terra1gtuvt6eh4m67tvd2dnfqhgks9ec6ff08c5vlup",
+          "zapper": "terra1qdjsxsv96aagrdxz83gwtjk8qvf2mrg4y8y3dqjxg556lm79pg5qdgmaxl",
+          "astroport": {
+            "generator": "terra1ksvlfex49desf4c452j6dewdjs6c48nafemetuwjyj6yexd7x3wqvwa7j9",
+            "coins": [
+              {
+                "token": {
+                  "contract_addr": "terra1nsuqsk6kh58ulczatwev87ttq2z6r3pusulg9r24mfj2fvtzd4uq3exn26"
+                }
+              },
+              {
+                "token": {
+                  "contract_addr": "terra1x62mjnme4y0rdnag3r8rfgjuutsqlkkyuh4ndgex0wl3wue25uksau39q8"
+                }
+              },
+              {
+                "token": {
+                  "contract_addr": "terra13j2k5rfkg0qhk58vz63cze0uze4hwswlrfnm0fa4rnyggjyfrcnqcrs5z2"
+                }
+              },
+              {
+                "token": {
+                  "contract_addr": "terra1xp9hrhthzddnl7j5du83gqqr4wmdjm5t0guzg9jp6jwrtpukwfjsjgy4f3"
+                }
+              },
+              {
+                "token": {
+                  "contract_addr": "terra1xe8umegahlqphtpvjsuwfzfvyjfvag5h8rffsx6ezm0el4xzsf8s7uzezk"
+                }
+              }
+            ]
+          },
+          "capapult": {
+            "market": "terra1h4cknjl5k0aysdhv0h4eqcaka620g8h69k8h0pjjccxvf9esfhws3cyqnc",
+            "overseer": "terra10qnsw3wn4uaxs7en2kynhet2dsyy76lmprh2ptcz85d8hu59gkuqcpndnv",
+            "stable_cw": "terra10aa3zdkrc7jwuf8ekl3zq7e7m42vmzqehcmu74e4egc7xkm5kr2s0muyst",
+            "custody": "terra18uxq2k6wpsqythpakz5n6ljnuzyehrt775zkdclrtdtv6da63gmskqn7dq"
+          },
+          "fee": {
+            "fee_bps": 300,
+            "operator_bps": 0,
+            "tla_source_fee": 1000,
+            "receiver": "terra1rgggsspquaxjp4lmegx7a3q4l9lg44hnu7rjxa"
+          },
+          "tla": {
+            "compounder": "terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx",
+            "amp_luna_addr": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+            "gauges": {
+              "bluechip": {
+                "staking": "terra14mmvqn0kthw6sre75vku263lafn5655mkjdejqjedjga4cw0qx2qlf4arv",
+                "connector": "terra16l43xt2uq09yvz4axg73n8rtm0qte9lremdwm6ph0e35r2jnm43qnl8h53"
+              },
+              "project": {
+                "staking": "terra1awq6t7jfakg9wfjn40fk3wzwmd57mvrqtt3a39z9rmet7wdjj3ysgw3lpa",
+                "connector": "terra1x8v9fujf3c78q2we23x0vgzmxgtt0hgvuvfsxy4w3ar9kcua4c6qqcnhyh"
+              },
+              "single": {
+                "staking": "terra1qdz5qgafx88kp5mf6m2tah8742g4u5g2cek0m3jrgssexexk7g4qw6e23k",
+                "connector": "terra1u72y7gppxrsncctvgfyqduv3md6pgq77pqhz9rxgwl3dqgye00cq7vmf8u"
+              },
+              "stable": {
+                "staking": "terra1v399cx9drllm70wxfsgvfe694tdsd9x96p9ha36w7muffe4znlusqswspq",
+                "connector": "terra1ym2495f63mdx63tu96085x2vf3xpy9z9k5urxwhvmf9jldm99q5qr4q6n8"
+              }
+            }
+          },
+          "creda": {
+            "portfolio": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz"
+          }
+        }
+      }
+    }
+  },
+  "l1_proposals": {
+    "4862": {
+      "status": "PROPOSAL_STATUS_VOTING_PERIOD",
+      "title": "Preserve TLA liquidity incentives while removing validator stake and ending PD Treasury Alliance funding",
+      "voting_end_time": "2026-12-07T15:52:21.119907930Z",
+      "tally": {
+        "yes_count": "111584210696729",
+        "abstain_count": "46037005184228",
+        "no_count": "37401444615349",
+        "no_with_veto_count": "9551766811527"
+      },
+      "vote_count": 100,
+      "votes_sample_nwv": [
+        {
+          "proposal_id": "4862",
+          "voter": "terra1pectvqt502w2246vg6tm29c7e3kf9uz0g9ktqq",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4862",
+          "voter": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4862",
+          "voter": "terra1djm4z6lth3hrvtqz0apqgtam4zh3n8rn0nkk67",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4862",
+          "voter": "terra1en0qzvutst4g5aze9hx9j3dclxx9qzgqslrl8t",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        }
+      ]
+    },
+    "4863": {
+      "status": "PROPOSAL_STATUS_VOTING_PERIOD",
+      "title": "Transfer TLA and Treasury upgrade authority to PD Stewardship",
+      "voting_end_time": "2026-12-10T21:22:29.039170347Z",
+      "tally": {
+        "yes_count": "102167139742276",
+        "abstain_count": "28017684292898",
+        "no_count": "1128542243",
+        "no_with_veto_count": "21741053932150"
+      },
+      "vote_count": 71,
+      "votes_sample_nwv": [
+        {
+          "proposal_id": "4863",
+          "voter": "terra1pectvqt502w2246vg6tm29c7e3kf9uz0g9ktqq",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1xx7urrkusgyf4vknxlvjvfefew0kxpf45uwaqj",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1vv63kw6a4raueauqkyvydsu73gft7g2acfg6el",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1djm4z6lth3hrvtqz0apqgtam4zh3n8rn0nkk67",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1ed3nvkwug9csjtsqrvvxlqwfeuk8t6n46lddax",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1en0qzvutst4g5aze9hx9j3dclxx9qzgqslrl8t",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra16lqtdsdr3a2fapflulvyr20gx4vjd5akf2qhcg",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra17xdw3zunn06ahl509tmyf2k302pput5hv4030n",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        },
+        {
+          "proposal_id": "4863",
+          "voter": "terra1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcxuf76",
+          "options": [
+            {
+              "option": "VOTE_OPTION_NO_WITH_VETO",
+              "weight": "1.000000000000000000"
+            }
+          ],
+          "metadata": ""
+        }
+      ]
+    }
+  },
+  "dao_proposals": {
+    "pd_stewardship_4lppjg": {
+      "module": "terra1660g9mle5kfsq8c0p4k4hgr9ujdyr3m48c22cawy0akr98rmwksqehqnup",
+      "latest_proposals": [
+        {
+          "id": 314,
+          "title": "Request for Transfer of PF Treasury Contract Ownership to PF Stewardship Multisig",
+          "status": "open",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "0",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 0
+        },
+        {
+          "id": 313,
+          "title": "Protection of the Foundation Against Unlawfully Seized Assets",
+          "status": "open",
+          "proposer": "terra1vv9zaygt7csc4wnufwk4snq2jle2sdh73vml73",
+          "votes": {
+            "yes": "50",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 0
+        },
+        {
+          "id": 312,
+          "title": "[asset-staking] Remove SkeletonSwap LPs from the gauges",
+          "status": "open",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "25",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 3
+        },
+        {
+          "id": 311,
+          "title": "[asset-staking] Remove Noble EURe LPs from the gauges",
+          "status": "open",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "50",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 2
+        },
+        {
+          "id": 310,
+          "title": "[asset-staking] Remove Kava-bridged USDT LPs from the gauges",
+          "status": "open",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "50",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 2
+        },
+        {
+          "id": 309,
+          "title": "[pdt] Approval of US$10,000 Legal Retainer",
+          "status": "open",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "50",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 308,
+          "title": "[pdt] Setup USDC.inj Migration App - Part 2",
+          "status": "open",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "25",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 307,
+          "title": "[tla] Adding vote incentives based on trading efficiency + volume",
+          "status": "executed",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "75",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 11
+        },
+        {
+          "id": 306,
+          "title": " Executed Transfer Missed Skeleton Swap USDC.n LPs to Operations Wallet",
+          "status": "executed",
+          "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+          "votes": {
+            "yes": "75",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 305,
+          "title": "[asset-staking] Whitelist 0, Remove 3",
+          "status": "rejected",
+          "proposer": "terra14p3mc04s7jcaxvvetlzehvhx9gdx6w4nm3zzw3",
+          "votes": {
+            "yes": "25",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        }
+      ]
+    },
+    "eris_admin_sv67pq6": {
+      "module": "terra13qsr044zqh5c3a6vgtdtwquyz7yfj4204wn4v87cgr6rwelwejwsetfgca",
+      "latest_proposals": [
+        {
+          "id": 7,
+          "title": "Remove terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys from ERIS Community Admin Multi-Sig",
+          "status": "executed",
+          "proposer": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+          "votes": {
+            "yes": "80",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 6,
+          "title": "Accept Ownership Transfer",
+          "status": "executed",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "80",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 5,
+          "title": "Test Refund 0.1 LUNA",
+          "status": "executed",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "80",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 4,
+          "title": "Test refund 0.1 LUNA",
+          "status": "open",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "70",
+            "no": "20",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 3,
+          "title": "Test refund 0.1 LUNA",
+          "status": "executed",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "60",
+            "no": "0",
+            "abstain": "30"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 2,
+          "title": "Remove Multiple Choice Proposal Module",
+          "status": "executed",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "90",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        },
+        {
+          "id": 1,
+          "title": "Test Multi Sig - Refund 1 LUNA",
+          "status": "executed",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "100",
+            "no": "0",
+            "abstain": "0"
+          },
+          "total_power": "100",
+          "msgs_count": 1
+        }
+      ]
+    },
+    "lion_dao_9eu6cm": {
+      "module": "terra1qj7n3vgttdel0pgynzmneh6k82mzu80tk6gk5qjp6rs0uksvuxlq9eu6cm",
+      "latest_proposals": [
+        {
+          "id": 43,
+          "title": "Change Prop 4862 to No with Veto",
+          "status": {
+            "veto_timelock": {
+              "expiration": {
+                "at_time": "1796704200226521895"
+              }
+            }
+          },
+          "proposer": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+          "votes": {
+            "yes": "7608129893568386",
+            "no": "4067162190048668",
+            "abstain": "124155271320634979"
+          },
+          "total_power": "228053274379922945",
+          "msgs_count": 0
+        },
+        {
+          "id": 42,
+          "title": "Signalling Prop: Prop 4863 - Transfer TLA and Treasury upgrade authority to PD Stewardship",
+          "status": {
+            "veto_timelock": {
+              "expiration": {
+                "at_time": "1796681564045580082"
+              }
+            }
+          },
+          "proposer": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+          "votes": {
+            "yes": "4067162190048668",
+            "no": "0",
+            "abstain": "124074683789192554"
+          },
+          "total_power": "228053274379922945",
+          "msgs_count": 0
+        },
+        {
+          "id": 41,
+          "title": "Signalling Proposal: Terra Governance Proposal 4862 - Preserve TLA liquidity incentives while removing validator stake and ending PD Treasury Alliance funding",
+          "status": "closed",
+          "proposer": "terra1nrt0tcqc3kazztzfhyd2pf9q59p49ywu9g36w8",
+          "votes": {
+            "yes": "0",
+            "no": "8131394977515793",
+            "abstain": "127572890414877437"
+          },
+          "total_power": "227604421583865273",
+          "msgs_count": 0
+        },
+        {
+          "id": 40,
+          "title": "Signalling Proposal: Terra Governance Proposal 4861 - Raise the expedited governance deposit to 50,000 LUNA",
+          "status": "passed",
+          "proposer": "terra1nrt0tcqc3kazztzfhyd2pf9q59p49ywu9g36w8",
+          "votes": {
+            "yes": "11703454399258348",
+            "no": "0",
+            "abstain": "124000830993134882"
+          },
+          "total_power": "227604421583865273",
+          "msgs_count": 0
+        },
+        {
+          "id": 39,
+          "title": "Signalling Proposal: DAO Validator to Vote \"No with Veto\" to Terra Emergency Proposals",
+          "status": "passed",
+          "proposer": "terra1nrt0tcqc3kazztzfhyd2pf9q59p49ywu9g36w8",
+          "votes": {
+            "yes": "8131394977515793",
+            "no": "3573184704976483",
+            "abstain": "124000830993134882"
+          },
+          "total_power": "227604421583865273",
+          "msgs_count": 0
+        },
+        {
+          "id": 38,
+          "title": "Signalling Prop: Prop 4857 - Community governance and independent Foundation accountability",
+          "status": "executed",
+          "proposer": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+          "votes": {
+            "yes": "580587531442425",
+            "no": "0",
+            "abstain": "131217161133337927"
+          },
+          "total_power": "230739338955707010",
+          "msgs_count": 0
+        },
+        {
+          "id": 37,
+          "title": "Signalling Prop: Prop 4856 - Removal of 0xPhilipp and a Controlled transition",
+          "status": "closed",
+          "proposer": "terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+          "votes": {
+            "yes": "3577956585865161",
+            "no": "4250033667588506",
+            "abstain": "132086407090538267"
+          },
+          "total_power": "230686006767649828",
+          "msgs_count": 0
+        },
+        {
+          "id": 36,
+          "title": "Continue Incentives for ampROAR-ROAR LP (White Whale / SkeletonSwap) on the Terra Liquidity Alliance \u2014 10 Weeks (Epochs 212\u2013221)",
+          "status": "executed",
+          "proposer": "terra1xzf6rm7hwa095g43jpjt27qj9682jhun4kadg7",
+          "votes": {
+            "yes": "4036232359056091",
+            "no": "0",
+            "abstain": "131727243493905150"
+          },
+          "total_power": "231247728917137729",
+          "msgs_count": 2
+        },
+        {
+          "id": 35,
+          "title": "Continue Incentives for LUNA-ROAR Astroport LP on the Terra Liquidity Alliance \u2014 10 Weeks (Epochs 212\u2013221)",
+          "status": "executed",
+          "proposer": "terra1xzf6rm7hwa095g43jpjt27qj9682jhun4kadg7",
+          "votes": {
+            "yes": "4036232359056091",
+            "no": "0",
+            "abstain": "131727243493905150"
+          },
+          "total_power": "231247728917137729",
+          "msgs_count": 2
+        },
+        {
+          "id": 34,
+          "title": "Signal Proposal - Fund Lion Grant #2 - Expanded Lion DAO Creative Marketing Efforts",
+          "status": "passed",
+          "proposer": "terra16d6pzemu64ckee4l9t2ryrpjdgdrmxzd5jaajp",
+          "votes": {
+            "yes": "330698642442425",
+            "no": "0",
+            "abstain": "131596822286025687"
+          },
+          "total_power": "228786732247746822",
+          "msgs_count": 0
+        }
+      ]
+    },
+    "think_tank_jq00gr": {
+      "module": "terra1ykz3hhlpxu7820vkn5ucfzlf4tx2wuqehg026n4x2ha08k4f0fwqw0jl8e",
+      "latest_proposals": [
+        {
+          "id": 5,
+          "title": "Optional Veto to USDC.inj migration tool",
+          "status": "rejected",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "0",
+            "no": "0",
+            "abstain": "1"
+          },
+          "total_power": "6",
+          "msgs_count": 0
+        },
+        {
+          "id": 4,
+          "title": "Optional Veto to Estima DEX grant",
+          "status": "rejected",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "0",
+            "no": "0",
+            "abstain": "1"
+          },
+          "total_power": "6",
+          "msgs_count": 1
+        },
+        {
+          "id": 3,
+          "title": "Optional Veto to Creda grant",
+          "status": "rejected",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "0",
+            "no": "0",
+            "abstain": "2"
+          },
+          "total_power": "6",
+          "msgs_count": 1
+        },
+        {
+          "id": 2,
+          "title": "Optional Veto to Votion grant",
+          "status": "rejected",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "0",
+            "no": "0",
+            "abstain": "2"
+          },
+          "total_power": "6",
+          "msgs_count": 1
+        },
+        {
+          "id": 1,
+          "title": "Test transaction, refund 0.1 LUNA",
+          "status": "executed",
+          "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+          "votes": {
+            "yes": "4",
+            "no": "0",
+            "abstain": "1"
+          },
+          "total_power": "6",
+          "msgs_count": 1
+        }
+      ]
+    }
+  },
+  "neutron_boostdao_drift": [
+    {
+      "label": "boost_dao_core",
+      "address": "neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43",
+      "error": "HTTP 404"
+    },
+    {
+      "label": "boost_dao_staking",
+      "address": "neutron19740eh6mqdmgudy0y9at3a3sr54juu0p4lurt7asd5yx74wslycqrsdpy2",
+      "error": "HTTP 404"
+    },
+    {
+      "label": "boost_treasury",
+      "address": "neutron1th9pqj2an2uyu80qwk0w9uvm0funyw679fj48u3vaqkv89vg3ttsn6eugz",
+      "error": "HTTP 404"
+    },
+    {
+      "label": "ignite_neutron_1",
+      "address": "neutron1926ks2plcsnz45p6nk9gr02p5xc6a5a23jvpwq8ljzdhpk0k9fmsljfqr5",
+      "error": "HTTP 404"
+    },
+    {
+      "label": "ignite_neutron_2",
+      "address": "neutron1e0n8uu8cz36z5yvexra2ay5z2akgy30r2d5ampsfd83m9gq7wa4qw0gjlh",
+      "error": "HTTP 404"
+    },
+    {
+      "label": "boost_contract_3",
+      "address": "neutron16d4a7q3wfkkawj4jwyzz6g97xtmj0crkyn06ev74fu4xsgkwnreswzfpcy",
+      "error": "HTTP 404"
+    }
+  ],
+  "neutron_states": {},
+  "registry_baseline_utc": "2026-12-03T20:35:33.146506255Z",
+  "registry_baseline_block": 24035326,
+  "terra_ignite_config_changed_since_dec6": true,
+  "terra_ignite_ownership_changed_since_dec6": true
+}

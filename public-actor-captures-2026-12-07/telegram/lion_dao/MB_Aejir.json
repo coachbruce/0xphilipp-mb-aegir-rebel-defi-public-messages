@@ -1,0 +1,1537 @@
+{
+  "captured_utc": "2026-12-07T15:52:41.854Z",
+  "source": "telegram_public_supergroup",
+  "group": {
+    "key": "lion_dao",
+    "title": "Lion DAO",
+    "channel_id": 1973697638,
+    "username": "Lion_DAO"
+  },
+  "actor": {
+    "key": "MB_Aejir",
+    "user_id": 554547296,
+    "username": "MBaejir",
+    "display_name": "mb aejir"
+  },
+  "total_reported": 174,
+  "captured_count": 174,
+  "pages_fetched": 2,
+  "done": true,
+  "next_offset_id": null,
+  "last_error": null,
+  "messages": [
+    {
+      "id": 100923,
+      "date_utc": "2026-12-06T00:49:47.000Z",
+      "edit_date_utc": "2026-12-06T00:51:12.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 100920,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 100912,
+      "date_utc": "2026-12-06T00:29:04.000Z",
+      "edit_date_utc": "2026-12-06T00:32:26.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 100907,
+      "text": "Thanks for deleting your posts @bigb4ever \n\nTo recap, you said that there is no need for validators to be impartial or bother with facts, that they should just follow their own views on things"
+    },
+    {
+      "id": 100907,
+      "date_utc": "2026-12-06T00:07:36.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 100904,
+      "text": "Thank you for confirming that your views are not fact based. \n\nTerra is in safe hands."
+    },
+    {
+      "id": 100903,
+      "date_utc": "2026-12-06T00:00:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 100891,
+      "text": "If there is a travesty here, it is your apparent lack of impartiality throughout this dispute.\n\nYou voted against the original PF proposal seeking validator support for an independent emergency supervisor to assess the internal allegations against Vini, specifically noting your personal relationship with him to justify this.\n\nA responsible validator should be able to set aside personal relationships and support an independent assessment of the facts, particularly in a matter that was originally entirely internal to the Foundation.\n\nSince then, you have openly supported a series of proposals targeting PF while seemingly accepting unverified allegations without applying the same level of scrutiny to those making them.\n\nWhat is particularly concerning is that you opposed the very mechanism intended to establish the facts independently, yet continue to support governance interventions based on allegations that have not been independently assessed.\n\nImpartiality, critical judgment and respect for due process should be fundamental expectations of any validator.\n\nThat, to me, is the real travesty."
+    },
+    {
+      "id": 100674,
+      "date_utc": "2026-12-04T10:37:14.000Z",
+      "edit_date_utc": "2026-12-04T11:06:53.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 100672,
+      "text": "No"
+    },
+    {
+      "id": 100660,
+      "date_utc": "2026-12-04T04:44:27.000Z",
+      "edit_date_utc": "2026-12-04T04:44:36.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "When you have signed the TTA retainer you can ask them directly. Thats the whole point!"
+    },
+    {
+      "id": 100658,
+      "date_utc": "2026-12-04T04:43:02.000Z",
+      "edit_date_utc": "2026-12-04T04:43:16.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 100655,
+      "text": "Its a payment to retain the services of TTA, PF's supervisors and lawyers. \n\nwdym you are getting a your own personal lawyer to review a standard retainer payment for PF's own law firm? \n\nThat doesnt make sense"
+    },
+    {
+      "id": 100652,
+      "date_utc": "2026-12-04T04:38:07.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 100649,
+      "text": "We have received legal advice from TTA and they requested initial payment. The dao vote has been up for several days and is waiting for your signature."
+    },
+    {
+      "id": 98654,
+      "date_utc": "2026-10-29T10:38:22.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "\"join the group, each person gets 20 (rmb?)\"...def spam"
+    },
+    {
+      "id": 95698,
+      "date_utc": "2025-11-18T09:37:41.000Z",
+      "edit_date_utc": "2025-11-18T09:37:46.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "yawn"
+    },
+    {
+      "id": 95650,
+      "date_utc": "2025-11-18T08:51:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 95598,
+      "text": "seems i totally missed that message, apologies 🙏"
+    },
+    {
+      "id": 95590,
+      "date_utc": "2025-11-18T08:15:15.000Z",
+      "edit_date_utc": "2025-11-18T10:38:44.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "So I recall that chat discussion mentioned above. It was generally constructive: there were 2 perspectives, though neither side had fully understood the other's, Philipp felt at one point that Llwelyn was putting a case forward for that came across as 'entitled' and used that word once (tbh so what?). \n\nOnline chats with issues that people are passionate about can easily get a bit choppy and  taken the wrong way. A poor choice of word can happen, but it also to takes someone to choose to take personal offence rather than ignore it. \n\nIm disappointed that some language in a chat group used in a way that bothered someone and that it was taken the wrong way and seems to have created unnecessary friction. It wouldnt have taken much for people to have pushed ahead or had a call to better understand each other and figure out how to more forward. \n\nI'd like to see everyone just find some common understanding and figure out constructively what can be done to help instead of rehashing this stuff."
+    },
+    {
+      "id": 95546,
+      "date_utc": "2025-11-18T07:33:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "pre-koffee jkg"
+    },
+    {
+      "id": 95543,
+      "date_utc": "2025-11-18T07:32:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "@Kiruse are you pre-kopi? lol ♥️"
+    },
+    {
+      "id": 90882,
+      "date_utc": "2025-02-15T04:48:02.000Z",
+      "edit_date_utc": "2025-02-15T15:11:42.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://twitter.com/phoenix_dir/status/1890619680613888251",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://twitter.com/phoenix_dir/status/1890619680613888251",
+        "title": "Phoenix Directive 🌕 (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 90804,
+      "date_utc": "2025-02-12T01:56:55.000Z",
+      "edit_date_utc": "2025-02-13T19:52:17.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 90800,
+      "text": "wdym? if you check their announcement channel in their discord over the past yr there is a stream of new features, functionality, UI improvements, new pools types, bribes etc etc \nThey also list ongoing developments they plan to launch soon too.\n= roadmap"
+    },
+    {
+      "id": 90501,
+      "date_utc": "2025-02-08T04:33:12.000Z",
+      "edit_date_utc": "2025-02-08T08:53:34.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "So I just want to  clarify the changes that were made to Liquidity Alliance (LA) and why they are correct and the right growth platform for Terra.\n\nFirst, LA has been able to build up huge on chain liquidity as noted above by USAF ($5-10m depending on the price). No denying this is a major win, and only after several months and in fairly adverse market conditions. \n\nSecond.  Realigning incentives to promote building on Terra. Existing projects have been provided substantial token liquidity incentives to build out and further develop their apps and build new apps in the ecosystem.\n\nWhy has this not attracted additional new builders from outside the ecosystem to build just yet? Why would it, when existing projects are not fully onboard yet themselves with the agreement and arguably treating the builder liquidity incentives like the old chain alliance model rather than as liquidity and incentive support to develop and build out their apps? \n\nA clear incentivized framework for builders has been created, with its unique application of the Alliance module to create ecosystem growth.\n\nBut builders benefiting from this, need to do their part. Receive support<> build and expand ecosystem apps. That’s the agreement and everyone needs to do their part to make it work. This will attract other builders. \n\n(Carbon has not been able to fulfill their half of the incentivized building agreement. They acknowledge this and new arrangements are being figured out that make more sense for both them and Terra.)"
+    },
+    {
+      "id": 90500,
+      "date_utc": "2025-02-08T04:32:44.000Z",
+      "edit_date_utc": "2025-02-08T09:07:27.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 90449,
+      "text": "Some good discussion here."
+    },
+    {
+      "id": 90497,
+      "date_utc": "2025-02-08T04:26:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "but ok to discuss"
+    },
+    {
+      "id": 90496,
+      "date_utc": "2025-02-08T04:26:18.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "maybe lol"
+    },
+    {
+      "id": 90494,
+      "date_utc": "2025-02-08T04:25:10.000Z",
+      "edit_date_utc": "2025-02-08T04:25:38.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 90493,
+      "text": "You are part of the PD group that provides input on this Llewyn."
+    },
+    {
+      "id": 90305,
+      "date_utc": "2025-02-07T14:40:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 90304,
+      "text": "That makes no sense to me...but you are talking 'what ifs' anyway, so a fun read"
+    },
+    {
+      "id": 89644,
+      "date_utc": "2024-12-31T14:57:25.000Z",
+      "edit_date_utc": "2024-12-31T15:41:07.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 89635,
+      "text": "close by, Happy new year!"
+    },
+    {
+      "id": 87988,
+      "date_utc": "2024-12-07T05:57:18.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/phoenix_dir/status/1865262033522024622",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1865262033522024622",
+        "title": "Phoenix Directive 🌕 (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 84563,
+      "date_utc": "2024-11-19T01:54:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "a sprint is a project management concept, small intervals...bit jargony"
+    },
+    {
+      "id": 82032,
+      "date_utc": "2024-10-11T04:26:10.000Z",
+      "edit_date_utc": "2024-10-11T04:26:59.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "wen Tesla...🫴"
+    },
+    {
+      "id": 82031,
+      "date_utc": "2024-10-11T04:25:18.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "lol"
+    },
+    {
+      "id": 81989,
+      "date_utc": "2024-10-10T14:04:16.000Z",
+      "edit_date_utc": "2024-10-10T15:25:00.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/phoenix_dir/status/1844370729699246548?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1844370729699246548?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+        "title": "Terra Phoenix (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 81538,
+      "date_utc": "2024-10-08T10:22:32.000Z",
+      "edit_date_utc": "2024-10-08T11:22:16.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/phoenix_dir/status/1843593094023000274?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1843593094023000274?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+        "title": "Terra Phoenix (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 81193,
+      "date_utc": "2024-10-04T15:03:01.000Z",
+      "edit_date_utc": "2024-10-04T15:26:47.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Frankly, I don’t want to hear people talking about new chain alliances right now. \n\nI want to hear people talking about new apps and building ideas they have for Terra. \n\nEveryone should be focused on this."
+    },
+    {
+      "id": 81192,
+      "date_utc": "2024-10-04T14:51:08.000Z",
+      "edit_date_utc": "2024-10-04T15:01:15.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "We can also take a step back and think about what the overall strategy is here: \n\nRight now the biggest opportunity for Terra to promote Alliance is to use it as we have started doing through Liquidity Alliance and other Phoenix initiatives to grow and make the Terra Ecosystem a stand out success.\n\nThis will be the most compelling evidence that the Alliance module has value for other chains. Persistence, Pryzm etc understand this and have integrated alliance module for their chain’s domestic growth. Others will do the same. It’s an easy sell because Alliance just clearly works when it’s focused on domestic growth.  \n\nThen, as more chains throughout Cosmos take advantage of the Alliance module to grow their own ecosystems, this will create a network of Alliance chains. And having tuned up their own domestic ecosystems, these chains will be in economically viable positions to easily make cross chain partnerships that offer value with other chains. This is the strategy."
+    },
+    {
+      "id": 81191,
+      "date_utc": "2024-10-04T14:50:36.000Z",
+      "edit_date_utc": "2024-10-05T06:35:26.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Terra needs to use Alliance to build out its DeFi ecosystem first. We need to be able to give new users from other chains things to do and reasons to stay. This must be done first before new chain alliances. There will not be a return otherwise. \n\nThere is no justification right now for spending $1 million worth of Luna annually or any other amount to engage with other chains that Terra cannot benefit from. We don’t have the DeFi apps on Terra that can capture new users and activity attracted from chain alliances. Spending Luna inflation is wasted this way. It will just be dumped or recycled in farming without value capture for the Terra ecosystem. Bottom line.\n\nHopes and aspirations for future chain alliances are great and we all share them. But we need to put our business hats on and think clearly about what makes economic sense now. This means fully utilising Alliance on concrete initiatives to grow our own DeFi ecosystem. This must take precedence over giving away chain inflation to other chains with the hope it will give clear ROI in some distant future, and where it hasn’t proven to be able to in the past."
+    },
+    {
+      "id": 81190,
+      "date_utc": "2024-10-04T14:49:15.000Z",
+      "edit_date_utc": "2024-10-05T03:33:24.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 81186,
+      "text": "I do see where you are coming from. Its an appealing narrative on the surface:  that since TFL has just left the building, that the way Terra is perceived by other chains has suddenly changed, which I don’t believe, and it will be easier to make alliances with other chains. Or that TFL did nothing, which is just inaccurate, and new BD will change everything. I helped with BD efforts in the past as did Rebel so have a first hand experience of the issues faced. These narratives may have a little truth in them, hard to say. And its possible that another small chain could put their hand up if you offer free LUNA inflation.  Im sure Lunc would as you say…\n\nBut it is the wrong discussion to have."
+    },
+    {
+      "id": 81189,
+      "date_utc": "2024-10-04T14:48:11.000Z",
+      "edit_date_utc": "2024-10-04T19:38:41.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 81188,
+      "text": "Thats a big, but interesting topic..and a bit of crazy is ok of course ; )"
+    },
+    {
+      "id": 81160,
+      "date_utc": "2024-10-04T06:48:04.000Z",
+      "edit_date_utc": "2024-10-04T07:22:08.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 81140,
+      "text": "I share the passion for alliance and its potential. But the situation is like this: chain alliances only benefit Terra if there is a way to attract users/new activity from other chains. For this to happen, Terra’s DeFi ecosystem needs to be built out first. Users have to have things to do, apps to use when they come to Terra. Without building these first, every LUNA given away through alliances with other chains will have little benefit or value capture for Terra. \nBottom line, we need to focus completely on building out the DeFi ecosystem first. Then consider new chain alliances that will bring value back to Terra. This is the only way."
+    },
+    {
+      "id": 81076,
+      "date_utc": "2024-10-02T09:14:27.000Z",
+      "edit_date_utc": "2024-10-02T09:15:33.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "oh please add Juno and Lunc to the list, which clearly prove the opposite."
+    },
+    {
+      "id": 81073,
+      "date_utc": "2024-10-02T09:04:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 81072,
+      "text": "Join facebook then"
+    },
+    {
+      "id": 81071,
+      "date_utc": "2024-10-02T08:59:56.000Z",
+      "edit_date_utc": "2024-10-02T09:11:03.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 81065,
+      "text": "David is going beyond the call of duty in helping explain to the community how Liquidity Alliance and the goals of Phoenix are soley focused on resurrecting Terra. \n\nThere is so much misinformation from vested interests advocating for regressive changes that will only hold things back.\n\nI fully appreciate All of David's efforts across multiple community channels raising the level of discussion and understanding."
+    },
+    {
+      "id": 80788,
+      "date_utc": "2024-09-28T12:54:02.000Z",
+      "edit_date_utc": "2024-09-28T15:49:18.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 80786,
+      "text": "Yes it seems that the choice of wording in the TFL post may made people concerned...There is frankly no need to worry. \n\nhttps://x.com/phoenix_dir/status/1839312459464847419",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1839312459464847419",
+        "title": "Phoenix Directive 🌕 (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 80728,
+      "date_utc": "2024-09-27T07:31:27.000Z",
+      "edit_date_utc": "2024-09-27T07:36:23.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "(if only all discussions around terra were as reasonably debated as this one! 🤝 )"
+    },
+    {
+      "id": 80654,
+      "date_utc": "2024-09-27T03:11:19.000Z",
+      "edit_date_utc": "2024-09-27T03:11:36.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "PD could ask for a large chunk of the CP to be used to run the chain. And then come back for another bite later when that runs out. Im not in favour of this. Using Alliance turns an otherwise unproductive inflation (staked/accrued in dormant wallets or dumped) for productive and activity generating development on Terra, while preserving the cp. This imo is one of the strengths of the way its designed."
+    },
+    {
+      "id": 80639,
+      "date_utc": "2024-09-27T03:00:15.000Z",
+      "edit_date_utc": "2024-09-27T03:00:24.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "New unknown project, credible business plan to build new app/tool, launches unknown token, provides as pool incentives...would this work?"
+    },
+    {
+      "id": 80637,
+      "date_utc": "2024-09-27T02:58:06.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 80633,
+      "text": "Has this worked in the past?"
+    },
+    {
+      "id": 80629,
+      "date_utc": "2024-09-27T02:48:44.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 80616,
+      "text": "PD needs to have VP on LA for the purpose of incentivising new projects building on Terra. Its a core part of what PD will be doing, funding growth. Those projects/dexs with large VP are not going to do this."
+    },
+    {
+      "id": 80538,
+      "date_utc": "2024-09-26T14:39:18.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/phoenix_dir/status/1839312459464847419",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1839312459464847419",
+        "title": "Phoenix Directive 🌕 (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 80356,
+      "date_utc": "2024-09-23T12:10:09.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Live now"
+    },
+    {
+      "id": 80355,
+      "date_utc": "2024-09-23T12:10:01.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/orbital_command/status/1838186367471484968?s=46"
+    },
+    {
+      "id": 80016,
+      "date_utc": "2024-09-16T07:11:27.000Z",
+      "edit_date_utc": "2024-09-16T07:14:02.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 80009,
+      "text": "The problem I have is a Terra personality FUD’g other chains and projects on those chains as you choose to do regularly. I respect that you have different views (us vs them/all chains are competing/take no prisoners etc) on the way you see the world, and u seem pretty fixed on this kind of tribalism. \nBut I 100% believe this is damaging Terra’s attractiveness to users on other chains. The users that we want to come and participate on LA or any future projects on Terra. Drawing battle lines and creating friction between Terra and users/apps/chains throughout Cosmos shuts the door on attracting  new users to Terra. Don’t know how to help you see what everyone else already gets, but know that you are damaging Terra’s prospects, not helping them."
+    },
+    {
+      "id": 79627,
+      "date_utc": "2024-09-11T03:54:04.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "agree, the more locked up the better"
+    },
+    {
+      "id": 79624,
+      "date_utc": "2024-09-11T03:51:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 79618,
+      "text": "wasnt it the gui that you mentioned u found inconvenient? Think rose mentioned you can open tabs for different chains while using Astroport...were there other things that didnt vibe well? interested... i use it all the time and seems smooth"
+    },
+    {
+      "id": 79622,
+      "date_utc": "2024-09-11T03:49:13.000Z",
+      "edit_date_utc": "2024-09-11T03:51:28.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "but its comments from others realated to the 'Astroport jumping ship/leaving' narrative...this is obviously wrong and just not helpful for Terra. Dont push projects away from Terra, encourage all terra projects to invest more, contribute more, and improve their products."
+    },
+    {
+      "id": 79616,
+      "date_utc": "2024-09-11T03:46:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 79611,
+      "text": "ah then i misunderstood what you meant but Astroport's past actions impacting sentiment"
+    },
+    {
+      "id": 79610,
+      "date_utc": "2024-09-11T03:43:32.000Z",
+      "edit_date_utc": "2024-09-11T05:01:16.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "yes, this should be the focus, product"
+    },
+    {
+      "id": 79608,
+      "date_utc": "2024-09-11T03:43:01.000Z",
+      "edit_date_utc": "2024-09-11T04:35:07.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Compete with a strong product, not by making up bs about a competitor"
+    },
+    {
+      "id": 79607,
+      "date_utc": "2024-09-11T03:42:19.000Z",
+      "edit_date_utc": "2024-09-11T03:43:52.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Absolutely, but not peddling completely false narratives"
+    },
+    {
+      "id": 79598,
+      "date_utc": "2024-09-11T03:36:08.000Z",
+      "edit_date_utc": "2024-09-11T03:36:14.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 79596,
+      "text": "from here down https://t.me/Lion_DAO/79575",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://t.me/Lion_DAO/79575",
+        "title": "Migalunatic in Lion DAO"
+      }
+    },
+    {
+      "id": 79595,
+      "date_utc": "2024-09-11T03:35:23.000Z",
+      "edit_date_utc": "2024-09-11T03:35:28.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "most of the conversation above"
+    },
+    {
+      "id": 79593,
+      "date_utc": "2024-09-11T03:19:49.000Z",
+      "edit_date_utc": "2024-09-11T03:35:00.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Can someone tell me why Astroport is any less of a Terra project than WhiteWhale dex? 😁"
+    },
+    {
+      "id": 78815,
+      "date_utc": "2024-08-26T05:15:24.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Hurry up and vote Lions. This is no joke. If the prop doesnt pass everyone might as well go home."
+    },
+    {
+      "id": 78814,
+      "date_utc": "2024-08-26T05:14:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "This is for Prop #4817 Terra Recovery Proposal."
+    },
+    {
+      "id": 78769,
+      "date_utc": "2024-08-25T09:27:28.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/orbital_command/status/1585357113030647808?s=46&t=Tjhx3BR5SnpgS0U6zjRdGQ",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/orbital_command/status/1585357113030647808?s=46&t=Tjhx3BR5SnpgS0U6zjRdGQ",
+        "title": "Orbital Command 🌎 (@orbital_command) on X"
+      }
+    },
+    {
+      "id": 78768,
+      "date_utc": "2024-08-25T09:12:37.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 78741,
+      "text": "May be wrong but i suspect Story was spun out of TFL back in 2022..."
+    },
+    {
+      "id": 78141,
+      "date_utc": "2024-08-07T04:35:03.000Z",
+      "edit_date_utc": "2024-08-07T05:08:29.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/phoenix_dir/status/1821040630988206588?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1821040630988206588?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+        "title": "Phoenix Directive 🌕 (@phoenix_dir) on X"
+      }
+    },
+    {
+      "id": 78123,
+      "date_utc": "2024-08-06T03:06:22.000Z",
+      "edit_date_utc": "2024-08-06T03:20:32.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 78120,
+      "text": "In fact there is a group working on this right now with Astroport, Delphi, Legal, Phoenix contributors. Whats needed is pretty clear so working out the mechanics is whats going on now. There should be a proposal put together this week I hope outlining the plan and asking for community input and support."
+    },
+    {
+      "id": 78118,
+      "date_utc": "2024-08-06T01:02:11.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 78117,
+      "text": "There is more context in the original proposal, linked in the tweet.\nLmk if you have any specific details that are unclear, happy to try to explain"
+    },
+    {
+      "id": 78115,
+      "date_utc": "2024-08-05T15:38:32.000Z",
+      "edit_date_utc": "2024-08-05T16:56:59.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/phoenix_dir/status/1820483969072443655",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/phoenix_dir/status/1820483969072443655",
+        "title": null
+      }
+    },
+    {
+      "id": 78099,
+      "date_utc": "2024-08-05T12:42:44.000Z",
+      "edit_date_utc": "2024-08-05T12:42:56.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 78091,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 76814,
+      "date_utc": "2024-07-22T15:22:03.000Z",
+      "edit_date_utc": "2024-07-22T15:31:13.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "bottom line imo, Cosmos is not short of devs, but it does need more business minded entrepreneur types to think up, incubate and take to market (profitably) cool projects"
+    },
+    {
+      "id": 76702,
+      "date_utc": "2024-07-20T09:33:17.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "by Stride…"
+    },
+    {
+      "id": 75359,
+      "date_utc": "2024-06-24T08:45:43.000Z",
+      "edit_date_utc": "2024-06-24T08:51:37.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "If the reasons you liked any token when they were up at 10c or $1 or whatever havent changed then you should like them even more when they are heavily discounted 😆"
+    },
+    {
+      "id": 75305,
+      "date_utc": "2024-06-23T10:17:58.000Z",
+      "edit_date_utc": "2024-06-23T16:42:11.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "And when you see those same signs in the adult world, its always safer to assume its conspiracy o’clock too than any other reason right ; ) … though tbh I reckon that history is dominated by human incompetency rather than conspiracy though conspiracy does make good tv!"
+    },
+    {
+      "id": 75304,
+      "date_utc": "2024-06-23T10:17:19.000Z",
+      "edit_date_utc": "2024-06-23T12:42:49.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 75277,
+      "text": "Im surprised you didnt figure out that the kids are probably conspiring against you too Floris!…its happened in many kids parties throughout history, watch them whispering to each other and look for signs of parents getting worn out…bang, kids conspiracy~!"
+    },
+    {
+      "id": 73588,
+      "date_utc": "2024-06-02T00:04:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/The_AllianceDAO/status/1797050926101823846",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 73351,
+      "date_utc": "2024-05-28T14:21:34.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance"
+    },
+    {
+      "id": 70382,
+      "date_utc": "2024-04-27T15:50:21.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 70379,
+      "text": "No you were kicked out."
+    },
+    {
+      "id": 70376,
+      "date_utc": "2024-04-27T15:48:39.000Z",
+      "edit_date_utc": "2024-04-27T15:49:12.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 70372,
+      "text": "And incase you weren’t clear, your posts: [Terra is dead, Terra is now LUNC, a meme chain; Sometimes letting go is love; Prepare for the worst etc]..are FUD!"
+    },
+    {
+      "id": 70371,
+      "date_utc": "2024-04-27T15:48:17.000Z",
+      "edit_date_utc": "2024-04-27T15:49:10.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 70368,
+      "text": "You only have one mode mate: negative-only and fud to fill the gaps. And when you do get an answer to your endless questions, you just come back asking the same questions the next day. It’s the reason they kicked you from the main Terra chat. You were asked to change and you didn’t. And now Lion Dao is your outlet to torture people. Why dont you take up journaling or something?"
+    },
+    {
+      "id": 70366,
+      "date_utc": "2024-04-27T15:47:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 70355,
+      "text": "someone needs to ask…seriously when are you going to stop? 🤦"
+    },
+    {
+      "id": 70321,
+      "date_utc": "2024-04-27T15:32:01.000Z",
+      "edit_date_utc": "2024-04-27T15:32:45.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "oh they deserve it lol"
+    },
+    {
+      "id": 70317,
+      "date_utc": "2024-04-27T15:30:52.000Z",
+      "edit_date_utc": "2024-04-27T15:42:13.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 70218,
+      "text": "Just thinking about this and you are probably right. Its been pretty easy to dump on TFL’s law firm for failing to deliver. Hey, they deserve it, and no one here would ever use them for sure. But actually the defense’s closing argument (read the transcripts) was really very strong. A strong close and crap performance otherwise? probably, who knows… \n\nRegardless, the SEC totally had the advantage from the start and played it really well. \n\nThis was a jury of 7 local NYCers with zero crypto or finance knowledge, being given 10 days of court time, to understand and judge degrees of right and wrong on issues related to an algo stablecoin mechanism, market maker interventions, and a pos/onchain settlement via a server bridge…let alone wtf crypto is all about anyway (scam right?). It was never going to happen. \n\nThe SEC just had to -and did- hold up slides with big Red circles crossed through with the word Fraud continuously. The outcome wasn’t such a surprise in hindsight."
+    },
+    {
+      "id": 68934,
+      "date_utc": "2024-04-19T00:05:59.000Z",
+      "edit_date_utc": "2024-04-19T00:07:12.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 68752,
+      "text": "New ‘Prysm’ sounds very not legit tbh, its just mumbo jumbo 😂"
+    },
+    {
+      "id": 68438,
+      "date_utc": "2024-04-14T14:00:12.000Z",
+      "edit_date_utc": "2024-04-14T14:48:23.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "People are asking why you havent asked Astroport yet lol"
+    },
+    {
+      "id": 68435,
+      "date_utc": "2024-04-14T13:59:05.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Havent you asked them yet?"
+    },
+    {
+      "id": 68422,
+      "date_utc": "2024-04-14T13:21:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "I really think you might be the only one concerned…and do recommend asking them directly\nLet us know what you find out 😆"
+    },
+    {
+      "id": 68420,
+      "date_utc": "2024-04-14T13:16:29.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Wouldnt it be so much more helpful to have found out the answer to that concern first and then presented it as a - problem resolved -?"
+    },
+    {
+      "id": 68418,
+      "date_utc": "2024-04-14T13:10:58.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "But dont you think the first place to ask would be the Astroport discord or TG? its a friendly place~ ! lol"
+    },
+    {
+      "id": 68416,
+      "date_utc": "2024-04-14T13:05:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 68413,
+      "text": "mate…why all the passion about Astroport mc…and why here in Lion DAO?😂"
+    },
+    {
+      "id": 68066,
+      "date_utc": "2024-04-08T00:09:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "#value capture ; )"
+    },
+    {
+      "id": 62773,
+      "date_utc": "2024-02-20T00:19:26.000Z",
+      "edit_date_utc": "2024-02-20T00:20:03.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Looked at another way, if you have the option to vote, any time, then it can be used strategically."
+    },
+    {
+      "id": 62771,
+      "date_utc": "2024-02-20T00:16:23.000Z",
+      "edit_date_utc": "2024-02-20T00:17:10.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 62769,
+      "text": "Just an idea but might be worth considering doing discord polls (like GPs do) to gauge sentiment on terra gov props rather than Enterprise voting. Depending on when a DAO vote is put up on Enterprise and is completed days later, it effectively means the actual Terra gov vote can only be submitted on the last day/s of its voting period. \nA poll could be put up on discord or TG, say as soon as a prop goes on chain and with a shorter time window. Or a Forum/thread could be put up on discord/TG for community discussion even earlier, say when the prop goes up on Agora to allow for debate in advance.    \nBeing able to vote early on any Terra gov prop can give the DAO/validator the option to show  leadership (if they want) within the wider community on the direction of a prop, which can be useful. 🤷‍♂️"
+    },
+    {
+      "id": 62598,
+      "date_utc": "2024-02-17T14:37:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "done"
+    },
+    {
+      "id": 62597,
+      "date_utc": "2024-02-17T14:29:45.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 62594,
+      "text": "Happened to me once too, maybe yesterday? Did the usual refresh and restart of ledger etc and it went through. Not sure what the issue is. I will report it to the Station team now if you havent already"
+    },
+    {
+      "id": 62533,
+      "date_utc": "2024-02-16T22:07:02.000Z",
+      "edit_date_utc": "2024-02-16T22:07:13.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 62512,
+      "text": "idk, 7 days seems pretty normal ?"
+    },
+    {
+      "id": 62487,
+      "date_utc": "2024-02-16T15:05:44.000Z",
+      "edit_date_utc": "2024-02-16T15:06:02.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Thinking of starting a VC fund, whose with me? 🤝 😆"
+    },
+    {
+      "id": 62442,
+      "date_utc": "2024-02-16T09:18:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "this is pretty true"
+    },
+    {
+      "id": 62438,
+      "date_utc": "2024-02-16T09:16:50.000Z",
+      "edit_date_utc": "2024-02-16T09:17:33.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "as does Lion DAO i think?"
+    },
+    {
+      "id": 62436,
+      "date_utc": "2024-02-16T09:15:34.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "a bit of trivia: as of mid-Nov 2023 Astroport emissions on Terra totalled 108.37M ASTRO, roughly worth about $7.13M at that time, or at an average price since launch on Terra around $10M+ …"
+    },
+    {
+      "id": 61739,
+      "date_utc": "2024-02-09T12:23:19.000Z",
+      "edit_date_utc": "2024-02-09T12:26:49.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 61734,
+      "text": "Honestly this flags out, them against us WW dex vs Astroport-delphi stuff is hilarious…its just like sports between Australia and New Zealand (US /Canada..). Kiwis are doing war dances and tattoo’g their faces for days (the spectators even!) while the Ozzies are like: whats on tv after the footy lol…\nWW Migaloo is doing just great doing their own thing…Astroport Delphi are doing something completely different. Both are strong Terra supporters and continue to be.  Just set your own path and dont worry about the others. Not as if there hasnt been enough liquidity shared around anyway!Storm in tea cup dude 😆"
+    },
+    {
+      "id": 61516,
+      "date_utc": "2024-02-08T01:07:47.000Z",
+      "edit_date_utc": "2024-02-08T01:07:59.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "End of the day Alliance integration is about a couple of things: \n\n- Pretty cool cross chain staking infrastructure that then opens up possibilities for different chains to do creative stuff (attract liquidity, users, increase activity etc)\n- Gives chains a viable alternative to avoid getting tied up with Mesh security/Osmosis or the Hub’s shared security.  \n-Along with the other infra stuff TFL is pushing out, builds back credibility for Terra in Cosmos\n- And perhaps provides the rails that can be built on later to bring value back to Terra"
+    },
+    {
+      "id": 61514,
+      "date_utc": "2024-02-08T01:06:24.000Z",
+      "edit_date_utc": "2024-02-08T01:10:18.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Terra cant get much value from Alliance unless other chains integrate it first. The more chains that use it the more possibilities there will be. \n\nI think tfl said that the first 10 chains/protocols that integrate Alliance will have an asset WL’d on Terra to earn LUNA staking rewards. This should open up some possibilities…"
+    },
+    {
+      "id": 61513,
+      "date_utc": "2024-02-08T01:06:06.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 61510,
+      "text": "I mean, Alliance is an open source SDK without ties attached. If chains find the tech useful, they will use it."
+    },
+    {
+      "id": 61421,
+      "date_utc": "2024-02-07T15:13:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "lol"
+    },
+    {
+      "id": 61420,
+      "date_utc": "2024-02-07T15:13:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "assume its all bs or believe whatever…and buy mint cash!"
+    },
+    {
+      "id": 61419,
+      "date_utc": "2024-02-07T15:13:19.000Z",
+      "edit_date_utc": "2024-02-07T15:13:27.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "its a rug"
+    },
+    {
+      "id": 61416,
+      "date_utc": "2024-02-07T15:12:36.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "he sold them out"
+    },
+    {
+      "id": 61414,
+      "date_utc": "2024-02-07T15:11:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "its him"
+    },
+    {
+      "id": 61411,
+      "date_utc": "2024-02-07T15:10:08.000Z",
+      "edit_date_utc": "2024-02-07T15:14:22.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "totally entertaining…but unfortunately they are going to rug a lot of lunc people with this"
+    },
+    {
+      "id": 61410,
+      "date_utc": "2024-02-07T15:08:33.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 61382,
+      "text": "that was a pretty outrageous space…lol…scam city"
+    },
+    {
+      "id": 58951,
+      "date_utc": "2024-01-22T13:21:06.000Z",
+      "edit_date_utc": "2024-01-22T13:23:03.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 58893,
+      "text": "Churchkey! completely forgot that you were Primal Flux lol ❤️🔥"
+    },
+    {
+      "id": 58895,
+      "date_utc": "2024-01-22T11:29:37.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 58893,
+      "text": "point being it allows the firm to continue operating within some guidelines and provides protection from creditors\n\nlots of stuff becoming a public record is an interesting point..maybe not all negative if they want certain things made public that might have been blocked by other courts..sure they would have thought this through"
+    },
+    {
+      "id": 58891,
+      "date_utc": "2024-01-22T11:17:05.000Z",
+      "edit_date_utc": "2024-01-22T11:18:38.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 58890,
+      "text": "exactly, and the creditor they’d have in mind would be the sec and some hefty fines possibly incoming soon. Kind of predictable legal maneuver in hindsight"
+    },
+    {
+      "id": 58840,
+      "date_utc": "2024-01-22T05:28:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://twitter.com/zGuz/status/1749292983868969062?t=EYoK3DIWtM4Pcu8IN2oKfQ&s=19",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://twitter.com/zGuz/status/1749292983868969062?s=19&t=EYoK3DIWtM4Pcu8IN2oKfQ",
+        "title": "Zack Guzmán (@zGuz) on X"
+      }
+    },
+    {
+      "id": 58824,
+      "date_utc": "2024-01-22T04:05:48.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "$roids! lol"
+    },
+    {
+      "id": 58822,
+      "date_utc": "2024-01-22T04:05:16.000Z",
+      "edit_date_utc": "2024-01-22T04:05:28.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "(that said, i do agree completely about TFL comms..just assume they have their reasons)"
+    },
+    {
+      "id": 58819,
+      "date_utc": "2024-01-22T04:02:48.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 58818,
+      "text": "OTC TG channels"
+    },
+    {
+      "id": 58817,
+      "date_utc": "2024-01-22T04:01:22.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 58814,
+      "text": "go and buy some $ROIDS….i did! lol"
+    },
+    {
+      "id": 58815,
+      "date_utc": "2024-01-22T04:00:51.000Z",
+      "edit_date_utc": "2024-01-22T04:01:00.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "And happy birthday btw!"
+    },
+    {
+      "id": 58812,
+      "date_utc": "2024-01-22T04:00:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "@Tweeterazzis I dont get it dude? arnt you a GP’s ‘leader’ or something now? whats with the unloading here? or anywhere? \nObviously there are reasons why things are happening. We havent been told yet. All these posts add zero value to helping the situation. Why not go talk to TFL directly and tell them what you think…that might be useful ,or they might also tell you to go x..I dont know….but thinking about posting before posting is what I do bro"
+    },
+    {
+      "id": 58448,
+      "date_utc": "2024-01-19T21:18:05.000Z",
+      "edit_date_utc": "2024-01-19T21:29:21.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Alliance NFT Mint p2 proposal - Lions WL’d \n\nhttps://chain-lark-95a.notion.site/AllianceDAO-Growth-Proposal-ba2c8efd98314b5e9043df6820680f5d?pvs=4",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://chain-lark-95a.notion.site/AllianceDAO-Growth-Proposal-ba2c8efd98314b5e9043df6820680f5d?pvs=4",
+        "title": "AllianceDAO Growth Proposal | Notion"
+      }
+    },
+    {
+      "id": 58403,
+      "date_utc": "2024-01-18T14:20:21.000Z",
+      "edit_date_utc": "2024-01-18T14:23:10.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 58402,
+      "date_utc": "2024-01-18T14:20:13.000Z",
+      "edit_date_utc": "2024-01-18T17:03:07.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "General rule of thumb, the more outlandish the leader’s uniforms are, the more fkd up the country is 😆"
+    },
+    {
+      "id": 56678,
+      "date_utc": "2023-12-31T14:40:47.000Z",
+      "edit_date_utc": "2023-12-31T14:41:30.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Happy New Years Lions, we are already in 2024 down here, hurry and catch up !!! 🥂 🤣"
+    },
+    {
+      "id": 52994,
+      "date_utc": "2023-12-15T02:11:31.000Z",
+      "edit_date_utc": "2023-12-15T02:12:33.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 52993,
+      "text": "wen mint? ; )"
+    },
+    {
+      "id": 52990,
+      "date_utc": "2023-12-15T02:08:55.000Z",
+      "edit_date_utc": "2023-12-15T02:09:09.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 52984,
+      "text": "and sparrows"
+    },
+    {
+      "id": 52981,
+      "date_utc": "2023-12-15T02:03:53.000Z",
+      "edit_date_utc": "2023-12-15T02:05:16.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 52979,
+      "text": "not where i come from, its state by state, with 'the cows' having a voice in some states (different times) bc DS might upset their milking schedule = total confusion lol"
+    },
+    {
+      "id": 52978,
+      "date_utc": "2023-12-15T01:58:54.000Z",
+      "edit_date_utc": "2023-12-15T06:11:15.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 52975,
+      "text": "LP's....",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 52783,
+      "date_utc": "2023-12-14T21:46:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://vxtwitter.com/ledger/status/1735326240658100414?s=46&t=drjRFCD-UxAsov9wuegK6w",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://vxtwitter.com/ledger/status/1735326240658100414?s=46&t=drjRFCD-UxAsov9wuegK6w",
+        "title": "Ledger (@Ledger)"
+      }
+    },
+    {
+      "id": 52741,
+      "date_utc": "2023-12-14T15:14:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "But worth mentioning (so that people dont lose their minds worrying), if you Have used ledger to do txns in last few hours, as you are in Cosmos, you are probably less likely to be facing an imminent wallet drain or whatever might be happening to some users in the EVM world...but obviously stay off ledger until this is sorted"
+    },
+    {
+      "id": 52738,
+      "date_utc": "2023-12-14T15:03:28.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "From a fren:\n\nI don’t want to say its “safe” because surely there are shared libraries; but cosmos generally doesn’t use the connect kit library (outside of some evm bridging integrations)\nCosmos built and supplied the ledger dependencies as a public good for the ecosystem and initial ledger integration way back in the days of the gaia5000 testnet circa 2018….\nAs an ecosystem We chose to provide our own libraries than wait on ‘Live’ to build them.\nBut I don’t know enough/dug deep enough about the specifics to say if we are safe or not."
+    },
+    {
+      "id": 52735,
+      "date_utc": "2023-12-14T14:57:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://vxtwitter.com/dogemos/status/1735287404960096487?s=46&t=Ulph02UPHK8MvpD-q7hFgA",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://vxtwitter.com/dogemos/status/1735287404960096487?s=46&t=Ulph02UPHK8MvpD-q7hFgA",
+        "title": "josh lee (@dogemos)"
+      }
+    },
+    {
+      "id": 52734,
+      "date_utc": "2023-12-14T14:57:11.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Mainly affecting EVM chains, and less so Cosmos"
+    },
+    {
+      "id": 47513,
+      "date_utc": "2023-10-26T11:53:38.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "I guess so"
+    },
+    {
+      "id": 47511,
+      "date_utc": "2023-10-26T11:51:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "bullish Astro tbh"
+    },
+    {
+      "id": 47510,
+      "date_utc": "2023-10-26T11:50:49.000Z",
+      "edit_date_utc": "2023-10-26T11:50:56.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Neutron buy backs have started"
+    },
+    {
+      "id": 47507,
+      "date_utc": "2023-10-26T10:26:20.000Z",
+      "edit_date_utc": "2023-10-26T11:49:25.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "58% APY on staked Astro"
+    },
+    {
+      "id": 47255,
+      "date_utc": "2023-10-23T12:24:52.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://twitter.com/eris_protocol/status/1716427782736212072",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://twitter.com/eris_protocol/status/1716427782736212072",
+        "title": "Eris Protocol (@eris_protocol) on X"
+      }
+    },
+    {
+      "id": 46986,
+      "date_utc": "2023-10-19T13:39:38.000Z",
+      "edit_date_utc": "2023-10-19T14:50:28.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 46985,
+      "text": "I’d say that award goes to Lion Dao myself  🫡"
+    },
+    {
+      "id": 46467,
+      "date_utc": "2023-10-11T12:24:49.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 46464,
+      "text": "Yep… someone better ask the man that question on the space in a bit"
+    },
+    {
+      "id": 46461,
+      "date_utc": "2023-10-11T12:15:49.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 46455,
+      "text": "Nice post，RT’d"
+    },
+    {
+      "id": 46261,
+      "date_utc": "2023-10-08T21:49:32.000Z",
+      "edit_date_utc": "2023-10-08T22:05:43.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 46259,
+      "text": "I think im the only one buying 😆"
+    },
+    {
+      "id": 45886,
+      "date_utc": "2023-10-02T12:57:26.000Z",
+      "edit_date_utc": "2023-10-02T13:00:50.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Friend was traveling through Turkey recently, reckons there are more crypto kiosks than fiat exchange shops in the streets…some will also exchange NFTs for cash…sounds a bit more progressive than Australia lol"
+    },
+    {
+      "id": 45378,
+      "date_utc": "2023-09-27T05:38:58.000Z",
+      "edit_date_utc": "2023-09-27T08:47:08.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 45203,
+      "text": "And you would like community funding of $100,000 USD luna equivalent for your btc mining project?"
+    },
+    {
+      "id": 45318,
+      "date_utc": "2023-09-26T16:17:43.000Z",
+      "edit_date_utc": "2023-09-26T16:21:45.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 45305,
+      "text": "Redacted himself…"
+    },
+    {
+      "id": 43650,
+      "date_utc": "2023-09-10T02:12:36.000Z",
+      "edit_date_utc": "2023-09-10T02:15:05.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "the nft glitch has been reported in the TFM discord and devs looking at it apparently"
+    },
+    {
+      "id": 43619,
+      "date_utc": "2023-09-09T12:23:50.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Vid on Carbon Alliance staking coming soon"
+    },
+    {
+      "id": 43618,
+      "date_utc": "2023-09-09T12:22:49.000Z",
+      "edit_date_utc": "2023-09-09T12:47:40.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 43615,
+      "text": "this might help: \n\nhttps://twitter.com/rebel_defi/status/1695026713598800075\n\nhttps://twitter.com/0xcarbon/status/1698949813289791693",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://twitter.com/rebel_defi/status/1695026713598800075",
+        "title": null
+      }
+    },
+    {
+      "id": 43104,
+      "date_utc": "2023-08-26T16:23:04.000Z",
+      "edit_date_utc": "2023-08-26T16:24:58.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 43103,
+      "text": "ya Luna lions were pretty lousy from the beginning, I think I chose it at the time as a bit of protest pfp vs all the GPs and other big $ pfps everyone seemed to be rocking lol … they havent done much better in polygon either..lion dao could prob buy them for pennies and bring them back home"
+    },
+    {
+      "id": 43098,
+      "date_utc": "2023-08-26T13:56:24.000Z",
+      "edit_date_utc": "2023-08-26T13:57:32.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 43095,
+      "text": "tks David, we are big supporters of the Lion Dao and do our best to feature Lion Dao in almost every edition of OC’s Terra Weekly… any support and retweets from Lions for the Terra content OC makes here and there is certainly appreciated, if people like it of course 🙏."
+    },
+    {
+      "id": 42970,
+      "date_utc": "2023-08-25T13:22:19.000Z",
+      "edit_date_utc": "2023-08-26T12:22:01.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://x.com/mb_aejir/status/1695063076712632775?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://x.com/mb_aejir/status/1695063076712632775?s=46&t=fEDUoK92MwLAjqowSQ8-eA",
+        "title": null
+      }
+    },
+    {
+      "id": 42712,
+      "date_utc": "2023-08-22T08:14:51.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://kiwibrowser.com/",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://kiwibrowser.com/",
+        "title": "GitHub - kiwibrowser/src.next: Source-code for Kiwi Next, a Kiwi Browser auto-rebased with latest Chromium"
+      }
+    },
+    {
+      "id": 42711,
+      "date_utc": "2023-08-22T08:14:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 42704,
+      "text": "yep Kiwi browser has been around for a few years now"
+    },
+    {
+      "id": 42636,
+      "date_utc": "2023-08-21T07:02:00.000Z",
+      "edit_date_utc": "2023-08-21T07:02:34.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 42624,
+      "text": "Safest approach is to turn Extension off in the browser. Otherwise don’t try to use any version of Station as a precaution till things are cleared up."
+    },
+    {
+      "id": 42467,
+      "date_utc": "2023-08-19T05:37:49.000Z",
+      "edit_date_utc": "2023-08-19T08:27:11.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 42459,
+      "text": "Guess if someone comes and tags your house with graffiti you probably want to check all the doors and windows thoroughly ✅"
+    },
+    {
+      "id": 42458,
+      "date_utc": "2023-08-19T02:15:48.000Z",
+      "edit_date_utc": "2023-08-19T02:16:01.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 42456,
+      "text": "Hey ser, what happened to Terra.Engineer! that was a great site. Good to see deving.zone up though."
+    },
+    {
+      "id": 42376,
+      "date_utc": "2023-08-18T15:22:46.000Z",
+      "edit_date_utc": "2023-08-18T15:23:41.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "100% Terra and all Cosmos chains (few do unfortunately) should consider supporting the ongoing development of Cosmwasm with groups like Confio (there are others). Cosmwasm is argubly the most important public good project out there and everyone benefits from it. But yer..@Rebel_Defi sets out a few of the issues above and there were more. Best thing would be for Confio to approach Terra/TFL themselves next time and work out a proper agreement with deliverables etc. The initial funding prop was the worst and was part of the reason the whole thing flopped. They werent required to do anything in the first place - though obviously should have taken some initiative themselves."
+    },
+    {
+      "id": 42375,
+      "date_utc": "2023-08-18T15:10:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Thats a legit quote btw"
+    },
+    {
+      "id": 42374,
+      "date_utc": "2023-08-18T15:09:14.000Z",
+      "edit_date_utc": "2023-08-18T15:09:41.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Confio: “What is Alliance? And why is there a conflict with (us as the lead dev team building) Mesh Security?”"
+    },
+    {
+      "id": 41968,
+      "date_utc": "2023-08-12T07:02:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Correct"
+    },
+    {
+      "id": 41962,
+      "date_utc": "2023-08-12T04:41:05.000Z",
+      "edit_date_utc": "2023-08-12T04:41:23.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "As a Terra validator, providing a public good or service shows a meaningful contribution to the ecosystem and rightly deserves support from delegators. $luna at $5 equates to over $0.5m in validator income in their case. But with the price down, validators are near broke rn so moving to a fee generating model makes sense. But you could reasonably say that the explorer has not been provided for free when delegators have been contributing to its cost in the past."
+    },
+    {
+      "id": 41960,
+      "date_utc": "2023-08-12T04:36:31.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "A block explorer requires a frontend UI/UX and a backend dev. The additional features being proposed and funded are fine. But these will also benefit other chains."
+    },
+    {
+      "id": 41959,
+      "date_utc": "2023-08-12T04:33:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "yes"
+    },
+    {
+      "id": 41957,
+      "date_utc": "2023-08-12T04:32:00.000Z",
+      "edit_date_utc": "2023-08-12T07:53:36.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "And they have delivered a solid product. But I’d argue that this is a forward looking proposal now and fairly needs to be judged on its own merits now as a multi-year service contract. . Support for chainscope’s services should be supported. But at a fair price and not as an ultimatum."
+    },
+    {
+      "id": 41952,
+      "date_utc": "2023-08-12T03:03:29.000Z",
+      "edit_date_utc": "2023-08-13T12:45:52.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Chainscope (ex-Terrascope) has offered their explorer as a pubic good in the past and it is recognised as a useful and high quality platform. While their validator income has subsidized this cost in the past, validator commission earned when the price of $LUNA is down does not make this sustainable. Moving to an annual fee based business model make sense. \n\nBut $360,000 each year for both a mainnet and testnet block explorer is too much. Comparable explorers are less than half this.\n\nChainscope is also offering other chains a standalone mainnet explorer for $220,000. But Terra is not being given a choice. Current activity on Terra is low and there is little need for a second testnet explorer. Finder is a sufficient alternative\n\nThey wouldnt agree to adding some sponsered by Terra branding on the site either. \n\nAnd then the proposal concludes: accept our offer or we will no longer support Terra with any explorer services. I dont think this is the right way to engage with the community for funding.\n\nChainscope deserves support but not at this price imo. Looking forward to a new approach to managing funding to projects from the community pool. Its a bit broken rn."
+    },
+    {
+      "id": 41951,
+      "date_utc": "2023-08-12T02:49:50.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Must have missed that discussion, thanks."
+    },
+    {
+      "id": 41949,
+      "date_utc": "2023-08-12T02:36:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 41947,
+      "text": "Surprised on Lion Dao’s Chainscope vote"
+    },
+    {
+      "id": 40140,
+      "date_utc": "2023-07-30T09:49:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://lunarichlist.money/richlist",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://lunarichlist.money/richlist",
+        "title": "LUNA Rich List"
+      }
+    },
+    {
+      "id": 39571,
+      "date_utc": "2023-07-23T13:29:07.000Z",
+      "edit_date_utc": "2023-07-23T13:56:45.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "https://vxtwitter.com/orbital_command/status/1683105100733243393?s=20",
+      "media": {
+        "type": "messageMediaWebPage",
+        "url": "https://vxtwitter.com/orbital_command/status/1683105100733243393?s=20",
+        "title": "Orbital Command 🌎 (@orbital_command)"
+      }
+    },
+    {
+      "id": 32759,
+      "date_utc": "2023-06-11T14:41:05.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 32757,
+      "text": "nice mint"
+    },
+    {
+      "id": 32228,
+      "date_utc": "2023-06-11T00:23:41.000Z",
+      "edit_date_utc": "2023-06-11T00:23:47.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "LFG!",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 31790,
+      "date_utc": "2023-06-10T11:02:30.000Z",
+      "edit_date_utc": "2023-06-10T11:02:44.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 31785,
+      "text": "ya thats my sunday morning, will have to cancel church and yoga…Buy Lions"
+    },
+    {
+      "id": 31782,
+      "date_utc": "2023-06-10T10:58:55.000Z",
+      "edit_date_utc": "2023-06-10T11:00:11.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "im hungry…want more"
+    },
+    {
+      "id": 31771,
+      "date_utc": "2023-06-10T10:51:57.000Z",
+      "edit_date_utc": "2023-06-10T10:52:48.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": "Lets go! 🫡",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 29009,
+      "date_utc": "2023-06-02T09:43:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 28980,
+      "text": "Curious how this compares to Agoric, which I think is also Java based smart contracts ?"
+    },
+    {
+      "id": 26559,
+      "date_utc": "2023-05-19T15:30:36.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "text": ""
+    }
+  ]
+}

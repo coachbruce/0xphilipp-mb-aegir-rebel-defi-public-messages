@@ -1,0 +1,3409 @@
+{
+  "captured_utc": "2026-12-07T16:03:14.361Z",
+  "source": "discord_terra_validators",
+  "guild": {
+    "id": "976127574252060703",
+    "name": "Terra Validators"
+  },
+  "actor": {
+    "key": "Rebel_Defi",
+    "user_id": "727571567587885118",
+    "username": "rebel_defi",
+    "global_name": "Rebel Defi"
+  },
+  "total_reported": "191 Results",
+  "captured_count": 191,
+  "channels_seen": [
+    "🌉│relayers",
+    "👋🏼│newcomers",
+    "💬│general-chat",
+    "🔵│node-operators",
+    "🗯│governance-discussion"
+  ],
+  "messages": [
+    {
+      "id": "1576480026835296317",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-29T06:08:47.980Z",
+      "edited_timestamp": "2026-11-29T06:09:27.146Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I agree, contract ownership must be resolved.\n\nThe issue is PFC's new proposal, which will have the same outcome as his the expedited one he put up - the closing down of TLA and DeFi on Terra.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1576480026835296317",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1576427602409820203",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-29T02:40:29.023Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "## Preserve TLA? Show the Plan Before Cutting the Funding.\n\n**Keeping reward settings does not keep a protocol maintained.** This proposal ends Treasury Alliance funding without identifying who will maintain TLA, respond to security incidents or pay its operating costs. Liquidity incentives pay users. Who pays for the people and infrastructure supporting them?\n\n**The funding cut is concrete. The replacement mechanism is a promise.** Removing synthetic validator stake while preserving rewards requires a future software upgrade. Where is the implementation, independent review and testing demonstrating that rewards and existing claims will remain correct? Voters are being asked to approve the package before seeing how its central promise will be delivered.\n\n**“Rectify issues” is not a defined scope of work.** The proposal authorises changes across TLA and PD, referencing three other proposals without specifying the exact changes. That wording is too broad for voters to know what they are endorsing.\n\nConcerns about concentrated control deserve an accountable handover and clearly defined powers. TLA also needs funded maintenance and independently reviewed changes.\n\n**Publish the code. Define the authority. Secure the maintenance. Then ask for approval.**",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1576343716099129566",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1576427602409820203",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575898709320011990",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-27T15:38:51.084Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "It is important to understand how Alliance delegations work: \n\n1. Validators who receive the PF delegations are the ones who vote with the synthetic LUNA from the virtual stake.\n\n2. Neither Eris nor PF can over ride this.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1575850253414830151",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575898709320011990",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575892063751246057",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-27T15:12:26.657Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I thought you were NWV on Philipp's version #4860. But you're also NWV on the Cosmosrescue version #4861? That one was discussed on the forum - https://forum.phoenix.money/t/increase-terras-expedited-governance-deposit-to-50-000-luna/71\n\nIt has been up for close to three weeks. <@394997549452492802>, myself, <@481744390671564818>, <@690642399222825031> all commented in support. No one commented against. This is not a rushed proposal, rather something that has been discussed sensibly on the forum.\n\nI thought you were NWV on #4860 because Philipp used different parameters than were discussed on the forum. I certainly think that it's legitimate to vote NO on that proposal due to parameters being different from what was discussed.\n\nBut NWV on the Cosmosrescue prop #4861 which used the exact parameters on the original forum post published 19 days ago seems surprising tbh - they followed typical governance etiquette, in fact waited much longer than the \"unofficial\" 7 day rule.\n\nEverything about that prop seems to have followed governance best practice: forum post -> 7+ days discussion -> widespread agreement in comments -> proposal posted on chain with same parameters as discussed on forum.\n\nIncidentally, current Expedited proposal deposit is less than $2.",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Increase Terra's expedited governance deposit to 50,000 LUNA",
+          "url": "https://forum.phoenix.money/t/increase-terras-expedited-governance-deposit-to-50-000-luna/71",
+          "description": "Increase Terra’s expedited governance deposit to 50,000 LUNA Cosmos Rescue proposes raising Terra’s expedited governance deposit from 50 LUNA to 50,000 LUNA to deter spam and potentially malicious proposals from entering a 24-hour vote. We believe proposals should follow the regular seven-day voting"
+        }
+      ],
+      "referenced_message_id": "1575878784580845588",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575892063751246057",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575880753877745675",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-27T14:27:30.173Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I'm not sure we need to vote on that proposal. Just let it expire, and it will not pass.<@868399347061108786> and <@378804733487480834> put up proposal #4861 which has the values that were discussed on the forum: no change to regular prop deposit - expedited prop deposit raised to 50,000 LUNA.\n\n<@210410375752056834> put up expedited props without any forum discussion. This breaches typical governance etiquette - particularly the CosmWasm upload proposal. Why the rush?\n\nAt the same time, <@690642399222825031> should not have posted a proposal with different parameters to what had been discussed on the forum. For new parameters to be considered, they should have been discussed beforehand on the forum.\n\nGalactic Punks will vote YES to proposal #4861 posted by Cosmosrescue. We do not intend to vote on the proposal posted by Philipp. We shall only do so if NWV vote appears to be winning. NWV is punitive and un-necessary. All that matters is that the proposal does not pass.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1575878784580845588",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575880753877745675",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1575796130900348960",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-27T08:51:14.483Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Missing context:\n\nProps to <@400514913505640451> for working towards a constructive path forward with Philipp.\n\nIn Terra TG:\n> **SmartStake accepts the removal of its TLA delegations as a condition for Phil to restore delegation management to PF. Smart Stake has changed the vote on Proposal 4858 to No in the interest of restoring normalcy.**\n\nhttps://t.me/c/1767997115/247794\n\nAll existing validators in the Delegation Program received additional synthetic LUNA stake - coming from the stake removed from SmartStake and the stake that was with two non-operational validators.\n\n| Validator | Additional synthetic LUNA stake |\n|---|---:|\n| The Lion DAO | 1,329,391.52 |\n| Stakely.io | 1,112,978.95 |\n| polkachu.com | 865,650.29 |\n| Orbital Command | 857,374.85 |\n| Terrascope | 834,734.21 |\n| Galactic Punks | 834,734.21 |\n| ERIS | 786,084.15 |\n| Synergy Nodes | 772,902.05 |\n| Lavender.Five Nodes | 772,902.05 |\n| Active Nodes | 772,902.05 |\n| cosmosrescue | 714,621.96 |\n| SCV-Security | 625,294.21 |\n| SOLID | 618,259.81 |\n| HighStakes.ch | 587,345.87 |\n| 0base.vc | 556,489.48 |\n| Pro-Nodes75 | 525,573.39 |\n| 01node | 432,825.15 |\n| WildSage | 432,825.15 |\n| Stakin by The Tie | 422,519.79 |\n| TdrSys | 370,992.98 |\n| owlstake | 358,023.69 |\n| Node39.TOP | 358,023.69 |\n| **Total¹** | **14,942,449.49** |\n\nGoing forward, I believe improvements can be made to the Delegation Program in order for validators to be aware of the rules and what metrics are important in terms of being eligible to receive synthetic LUNA stake as part of the program.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1575796130900348960",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574595774904410164",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-24T01:21:27.312Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "> tbh. tribalism is such a low-iq thing.\n\nSays *tribalism bad*. Then decides to proceed with tribalism 🤦‍♂️\n\nWhy not show a bit of patience and wait for the standing supervisor procedure to play out? You know, like the formal legal process for settling disputes within Phoenix Foundation.\n\n(because it doesn't fit your agenda. Right, right)",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574563066589347911",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574595774904410164",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574408266262249485",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T12:56:21.768Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You're asking questions. But you don't listen to any answers. When the responses don't jive with your AI attacks, you just change the subject - clearly not here to debate in good faith.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574407111029297307",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574408266262249485",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574403478430949449",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T12:37:20.260Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "(evidence of *Philipp bad!* no doubt)",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574403478430949449",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574403265066442753",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T12:36:29.390Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "What say thee about Vini putting up a PF prop to pay a grant to his personal wallet, then voting YES on the prop to pay the grant to his personal wallet?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574401863934017578",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574403265066442753",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574397404961181828",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T12:13:12.232Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Gish Gallop.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574395914582229033",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574397404961181828",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574391538698424341",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T11:49:53.606Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Have you looked to see if Vini's wallet does any DeFi on Terra? How aligned with the success of Terra is he?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574390092959846411",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574391538698424341",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574373281308479539",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T10:37:20.705Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I think this gets to the crux of the matter - you've had your AI run a report, but without an understanding of how PF operates you are misinterpreting (on purpose?) what your AI has \"discovered\".\n\nPF creates OTC offers. These must be approved by PF multisig.\n\nTerra users are then free to take these OTC trades. The fact that you think what your AI is telling you is some kind of gotcha is concerning. All it shows is that Eris uses Terra DeFi.\n\nI would suggest it's more concerning if PF directors are not participating in Terra DeFi.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574371788648091830",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574373281308479539",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574358940236652676",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T09:40:21.527Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Utter nonsense!\n\n> What's also clear is the abuse of power, using funds that were never intended to be used as weapons, alongside deleting posts and heavily moderating forums and chats they control.\n\n<@400514913505640451> literally using ampLUNA stake against the interests of Eris (as this is how the Amp Governance is setup).\n\nYou literally don't know what you are talking about.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574354286501044246",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574358940236652676",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574296941901254658",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T05:33:59.972Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Bearing in mind that you self voted on the audit grant.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574296941901254658",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574296708811194399",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T05:33:04.399Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Agree that your grant was approved by PF board - as were all grants that have been paid to Eris.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574292633675759709",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574296708811194399",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574296389813272587",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T05:31:48.344Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Simply stating a fact which Interstellar continues to ignore in his AI generated 'Philipp bad' rants.\n\nMaybe suggest that 'your side' stop repeating themselves 😆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574292633675759709",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574296389813272587",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574291100657655830",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T05:10:47.311Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Not for you really. The issue is Interstellar bias. If there was any balance in his \"analysis\" it would be looking at all PF director wallets.\n\nBut he has a viewpoint and is only sharing \"evidence\" to back up an already formed conclusion.\n\nIt would be good to see evidence that all PF directors have skin in the game on Terra - this would show alignment.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574289875426091132",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574291100657655830",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574288850832859147",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T05:01:50.911Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Yes. This is the wallet which the $16,900 Atrium audit grant was sent to. The prop you also voted YES on yourself. The funds were promptly sent off chain.\n\nInteresting that Interstellar is not interested. \"Philipp bad!\" 😂",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574287124243423333",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574288850832859147",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574281114879533119",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T04:31:06.516Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "There's unacceptable levels of AI generated spam.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574280687492534283",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574281114879533119",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1574256526112202825",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-23T02:53:24.097Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You're the Fox News of crypto - agenda driven governance 🤦‍♂️",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1574217564463046707",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1574256526112202825",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573534085509288038",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-21T03:02:40.835Z",
+      "edited_timestamp": "2026-11-21T03:12:41.394Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Ask yourself a simple question: Why is it typically the same member who does not vote?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573414801990754405",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573534085509288038",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573198234883723345",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T04:48:07.806Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "This is so lame. Proposal A231 was **Setup stewardship payments** for all 4 PF directors. Voters were Philipp, MB, and Rose. Vini did not vote. If you run your AI you can see that Vini's voting participation is much lower than the other 3 directors.\n\nBut *Philipp bad*, mkay.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573135755130183710",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573198234883723345",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573134547980132433",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:35:03.665Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "<@400514913505640451> care to dispel this myth?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573131799104716841",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573134547980132433",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573131197905768531",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:21:44.945Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You have no clue. This is not true.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573131092087545977",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573131197905768531",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573131134412259339",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:21:29.807Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Much larger whitelisted validator set than the LST PFC created - boneLUNA.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573131134412259339",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573130986894528633",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:20:54.636Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "The remaining 23 validators choose not to engage in Amp Governance...and this is Philipp's fault!?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573130711391666338",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573130986894528633",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573130299485987009",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:18:10.745Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "\"So you agree with me\" - so lame.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573130123669016667",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573130299485987009",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573130022150217789",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:17:04.623Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Your opinion on \"what is best for the chain\" is just that...your opinion.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573129841237172375",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573130022150217789",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573129650429759509",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:15:35.998Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Why are you concerned only with Philipp? What about Vini's personal wallet...where he himself voted on PF prop to send a grant payment to? $16,900 I believe.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573129322527596597",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573129650429759509",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573129385777823877",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:14:32.900Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You funny. GPs keeps all assets on Terra - I take no payment for running the validator.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573129113642733593",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573129385777823877",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573128570174185503",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:11:18.445Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Facts...PFC hosted multiple Terra validators, yet he has provided no transparency. So their voting record cannot be reviewed. Why are you only concerned with Eris hosted validators?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573128570174185503",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573127532855697580",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:07:11.129Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Eris does not host Orbital Command validator.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573127532855697580",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573127426433884221",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:06:45.756Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Still banging on with your one sided narrative 😂",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573127334221848647",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573127426433884221",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573127208627740826",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:05:53.827Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "<@210410375752056834> please share full list of Terra validators you used to run, so we call review their voting record.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573127208627740826",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573126245670191236",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-20T00:02:04.240Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Standing Supervisor update from Rose https://discord.com/channels/976127574252060703/976145389814157322/1573112348431093982",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573126245670191236",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573122963497292008",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T23:49:01.709Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "One sided narrative 😂",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573122837257134194",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573122963497292008",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573122822631596073",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T23:48:28.124Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Trying to derail the discussion again. Rose's update was welcome. Shows you are trying to rush through your anit-Philipp proposal before actually waiting for the standing supervisor process to play out.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573122822631596073",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1573121604492468387",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T23:43:37.697Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Thank you Rose. This is a welcome message 🙏 \n\n<@875319025058594896> made a good point on Telegram. As these updates are valuable, perhaps they could be posted in an announcements channel so that they are easy to access, and@everyone is notified.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1573112348431093982",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1573121604492468387",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572960881266925753",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T13:04:58.294Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Validator shaming is disgraceful.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572958998523543633",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572960881266925753",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572938797367435335",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T11:37:13.082Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Much more than BBL who PFC was associated with.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572938725133000785",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572938797367435335",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572938750915518646",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T11:37:02.007Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Again, this highlights your ignorance. For any validator to receive an Eris delegation, it must compete in Amp Governance. Relationship to Philipp is immaterial.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572938368516489269",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572938750915518646",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572938431699488800",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T11:35:45.900Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "<@400514913505640451> explains it from here https://discord.com/channels/976127574252060703/976145389814157322/1572862872642527283",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572938368516489269",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572938431699488800",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572938145627111435",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T11:34:37.695Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "> how many actually receive any delegations at all lmao\n\nThis comment just exposes that you really don't understand the mechanism. You're embarrassing yourself here and you don't even realise 🤦‍♂️ \n\nPhilipp does not hand out Eris delegations. Validators have to compete for them by locking ampLUNA. If a whitelisted validator chooses not to participate, that is their decision, not Philipp's.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572937338315870249",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572938145627111435",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572937131423178854",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T11:30:35.890Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "That's because he doesn't. You simply don't understand how Amp Governance works.\n\n> and ERIS has 23 whitelisted validators? are you serious lmao\n\nYes. They do. You're laughing at real facts, while creating your own fake \"facts\".\n\nYou're just making a fool of yourself at this stage.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572922340084416565",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572937131423178854",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572921614557909106",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T10:28:56.381Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Interstellar voted YES on prop #4844 **Phoenix Directive - Revenue Generating PoL Deployment** which he now seems to be criticising 🤦‍♂️",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572921614557909106",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572915191983640688",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T10:03:25.120Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You are making some wild accusations.\n\nLST providers typically have a validator white list procedure. Perhaps Interstellar is not involved with LST providers, idk. Stride had a whitelisted validator set. Backbone Labs (who PFC was involved with, building their LST boneLUNA) had a whitelisted validator set. Eris is far more decentralised than BBL, who had a much smaller whitelisted validator set.\n\nEris currently has 23 whitelisted validators. <@400514913505640451> is in the Eris validator set and voted against the Emergency Supervisor proposal, as are others who voted against the Emergency Supervisor proposal.\n\nThe narrative you are trying to create is false. Stop validator vote shaming. Individual validators decide their own votes.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572903635128422553",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572915191983640688",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572901815144415255",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T09:10:15.833Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "<@400514913505640451> did you pay to become an Eris whitelisted validator? Please tell Interstellar that his accusation is absurd.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572893824693440513",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572901815144415255",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572873013878333475",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T07:15:49.076Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Missed that. Thanks 🫡",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572869385163509780",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572873013878333475",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572868930026999900",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:59:35.410Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I was looking at Governance tab within the Validators page. Will check the Proposals page.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572868586228293852",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572868930026999900",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572868323786629253",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:57:10.871Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "(I was thinking you were just holding ampLUNA)",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572868323786629253",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572868183017390113",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:56:37.309Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Yes, of course. I just got muddled up. You're right. This is how it works.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572867995506577480",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572868183017390113",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572867823141920791",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:55:11.508Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "> I have ampLUNA locked into vAMP.\n\nAnd you delegate that to a validator in the Eris set, right?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572867823141920791",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572867363618168853",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:53:21.949Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Really? I wasn't aware it worked that way. Do you simply hold ampLUNA in your wallet?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572867175289589803",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572867363618168853",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572867121854161018",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:52:24.308Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "ampLUNA holders don't vote. It's the validators in the Eris validator set, holding vAMP voting power that vote.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572865886346285168",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572867121854161018",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572864739397075005",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:42:56.286Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Smartstake's contribution to Terra over the years has been legendary. The dashboard was one of the first I used back in the day, and still do. (prop #4853 is missing from Smartstake dashboard - and prop history only includes the last 10 props - apart from that, there's tons of useful info available)\n\nAs you say, Amp Goverance requires validators to put skin in the game, which not all are willing to do. It cuts both ways though. The more skin in the game we have, the larger the share of ampLUNA delegations we receive.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572863418593972295",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572864739397075005",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572863119888220220",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:36:30.165Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You got involved with Amp Governance early on. I think a lot of validators have been sleeping on it.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572862872642527283",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572863119888220220",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572862742660907029",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:35:00.227Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Shame you decided to go this way. But unlike <@894940725387599893>, I do not question your right to vote how you choose.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572862469842669601",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572862742660907029",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572862243010379797",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:33:01.101Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Validators using Amp Governance don't simply have delegations placed. Validators have to lock ampLUNA, supporting Terra, to be awarded delegations. It's an open market.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572862243010379797",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572862045135835169",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:32:13.924Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "\"was placed\" is not accurate.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572862045135835169",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572861945625976853",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:31:50.199Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Into all validators.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572861945625976853",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572861874825994343",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:31:33.319Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Keep doing your research.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572861817250779338",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572861874825994343",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572861791426580511",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:31:13.435Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I make that decision.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572861791426580511",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572861745763065927",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:31:02.548Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "It's not up to you how Galactic Punks votes.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572861633112318074",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572861745763065927",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572861624908390522",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:30:33.734Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "`SCV 3.8M. 84.9% PF stake`",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572861624908390522",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572861288906760245",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:29:13.625Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "`Cosmosrescue 8.49M. 96.3% PF/ERIS stake`",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572861288906760245",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572860868818112564",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:27:33.468Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Why are you only focusing upon these 4 validators?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572860868818112564",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572860657705943151",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:26:43.135Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You're cherry picking to fit the conclusion you've already made in your head.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572859777963262074",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572860657705943151",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572859430083629059",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T06:21:50.447Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "> i was on the topic on delegation transparency\n\nBut you're just throwing out accusations without doing any research. When it's explained that you're in error, you don't acknowlege it, you just make up a new bit of propaganda. You just have to do your own research. Just takes a bit of effort on your part.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572852886130532525",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572859430083629059",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572845830048718939",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T05:27:47.946Z",
+      "edited_timestamp": "2026-11-19T05:27:59.375Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Do you want to start by investigating for yourself?\n\nRather than concede you were in error about Amp Governance, you simply attempt to change the topic.\n\nThis is a clear sign of someone not engsging in good faith.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572841653478359143",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572845830048718939",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572841203958022165",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-19T05:09:25.000Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "This shows you have a clear misconception about Eris Amp Governance. GPs, like Smartstake, Highstakes and others - locks ampLUNA to increase its share of ampLUNA delegations.\n\nWhy not mention how much <@400514913505640451> or <@875319025058594896> have increased their delegations, perfectly legitimatrly, by locking ampLUNA in Eris Amp Governance?\n\nDid they break any rules? Of course they didn't. Just like Galactic Punks didn't.\n\nBut you continue trying to fabricate an agenda 🤡",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572806586710364291",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572841203958022165",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572756617143918694",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-18T23:33:17.932Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "## Prop #4855\n\n**A YES vote opens nominations for a fifth director**\n\n• are you not running the nomination process?\n• where will it be run, a dedicated forum page, website, etc?\n• why hasn't it been started yet?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572733189615648821",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572756617143918694",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572755948601213100",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-18T23:30:38.539Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "@here",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572723895516008600",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572755948601213100",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572249549819486381",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:58:23.661Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I don't know why you have such difficulty in understanding. PFC was sharing a doxxing site about Philipp. I simply asked you to share a wallet address - that is not doxxing. Doxxing would be me going off to find your wallet address and then sharing it widely. This is not a difficult concept 😵‍💫",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572249182876606645",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572249549819486381",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572248911878422649",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:55:51.564Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I understand you don't like transparency 😵‍💫",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572248911878422649",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572248731586138254",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:55:08.579Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "No doxxing. I am asking you to be transparent.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572248633913380948",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572248731586138254",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572248540045115623",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:54:22.912Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "There has been no action taken on the search for a 5th director. Wasn't this the proposed focus of #4855? Why isn't <@210410375752056834> leading on the process?\n\n- Who is running the nomination process?\n- Where will it be run, a dedicated forum page? A website?\n- Why hasnt it been started yet?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572245994773417997",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572248540045115623",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572247618250211500",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:50:43.139Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Share your wallets for transparency.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572247400653791365",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572247618250211500",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572247276464644207",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:49:21.651Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "What have you ever done for Terra other than farming validator commission? Do you use Terra DeFi? Has Interstellar built a dashboard? Does Interstellar run additional services, e.g. relayers, indexers? Have you promoted Terra on social media? Is it financially corrupt to farm validator commission without providing anything to the chain?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572246578373337091",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572247276464644207",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572239570920144937",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:18:44.506Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "> 1. They have been contacted (but not when)\n\n*2. Blame Philipp* 😵‍💫",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572238829123801181",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572239570920144937",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572237273674555463",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:09:36.800Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Genuinely would love you to get back to building. It would be great if you brought some value to Terra users instead of this governance strife.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572237021840412863",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572237273674555463",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572236136938741811",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:05:05.781Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I still can't believe you don't get this.\n\nI mean I know you have an issue with ampLUNA. You're salty that it is a more efficient LST than your boneLUNA. I can understand how this would frustrate you.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572235644812529745",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572236136938741811",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572235545206202521",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:02:44.701Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You absolutely want to do this. You have been dreaming about it. You left Terra over a year ago. But you can't stop thinking about Philipp...so here you are.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572234927288881293",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572235545206202521",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572235359507456011",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T13:02:00.427Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Chain governance can kill PF if it chooses. What seems much less clear is the micro-management of PF which you are trying to institute.\n\nPF was set up as an arms length foundation - voted through by Terra governance. Precisely because managing a chain directly via chain governance turns into an absolute mess - just look at Terra Classic.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572234663009714298",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572235359507456011",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572234785450102835",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:59:43.561Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "> Try to sow discord,\n\nYou are a master at trying to sow discord. You left Terra...but came back for exactly that purpose.",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1572234784912973907/image.png?ex=6b17ff3f&is=6b16adbf&hm=d0e982e77f25761d307f971f26b51948baa451bff53f2de0e4525344c97fd119&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1572234182803857440",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572234785450102835",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572234500497342505",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:58:35.623Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You have an agreement with a CEX who give you a massive delegation. And you claim to be expressing the \"will of the community\". You represent yourself. Really interesting that LUNC crew are showing up on Terra all of a sudden.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572231843330134138",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572234500497342505",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572234172255183011",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:57:17.364Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Any comments about this tweet saying you were \"basically Vegas' back-channel minion\".\n\nhttps://x.com/_4lex_4/status/1616024146349101059",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/_4lex_4/status/1616024146349101059",
+          "description": "Interstellar Lounge \\(at Interstellounge\\) insta\\-blocked me over this reply\n\nThey were Vegas’s back\\-channel minion on every key vote over past 6 months; biggest mismatch of power vs\\. responsibility of any LUNC validator\\.\n\nWhy do they still have so many delegates?"
+        }
+      ],
+      "referenced_message_id": "1572233304873115650",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572234172255183011",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572231039277994027",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:44:50.404Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I don't think you understand how the delegation program works. It is related to contributions to Terra. Lion DAO makes a contribution, hence gets a delegation. You make no contribution, hence you don't.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572230789582692375",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572231039277994027",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572230391291580507",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:42:15.912Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "*Ad hominem* is his game.\n\nPFC wants no transparency and accountability.\n\nHe is obsessed with trying to tear Philipp down.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572229562987978805",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572230391291580507",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572229799261245504",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:39:54.761Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "No. Lion DAO and Galactic Punks have nothing to hide and are proud that Eris manages the dev ops for our validators.\n\nYou however would never disclose which validators were part of PFC Validator Conglomerate...as if you had something to hide.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572229484269150279",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572229799261245504",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572229302408183850",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:37:56.302Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Is @interstellarlounge your X account?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572229148548661362",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572229302408183850",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572228868113432587",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:36:12.758Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Yes. Hardware is managed by Eris. Your questions are so boring.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572228241601593435",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572228868113432587",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572228629595689114",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:35:15.891Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Of course he doesn't know you are a long standing member of Lion DAO.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572228629595689114",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572228531226681444",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:34:52.438Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1572228530819964960/image.png?ex=6b17f96c&is=6b16a7ec&hm=83e4f90b8bb2b5661d7d4739167c6835cdb5a49ceb5ddaca8e7cc1037404a652&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1572225505674141709",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572228531226681444",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572228388716937288",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T12:34:18.461Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I represent Galactic Punks validator.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572220638087741462",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572228388716937288",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572195202851020834",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T10:22:26.334Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I agree. PFC's proposal re: Philipp removal is so hypocritical.\n\n\"Let's not have an independent investigation into conduct of all 4 directors. Let's just attempt to remove Philipp.\"\n\nWhy? Because PFC holds a grudge.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572191717795565570",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572195202851020834",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572182082929688587",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:30:18.301Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You are literally just repeating propaganda.\n\nYou lack a conceptual understanding of how the ampLUNA vote is directed.\n\nMultiple validators in this chat directed a portion of the ampLUNA vote.\n\nI'm guessing you have never used Eris protocol. Both <@400514913505640451> and <@875319025058594896> understand and use it to direct a share of the ampLUNA vote, as do other validators.\n\nI know you think you're right - but you're wrong 😆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572180396941254749",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572182082929688587",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572177716965281833",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:12:57.374Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I can't fix your gaps in understanding. You're just repeating PFC talking points without making any effort to learn.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572177371757285488",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572177716965281833",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572176567013081179",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:08:23.204Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You literally don't know how Eris works.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572175821093994609",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572176567013081179",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572174477121556480",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T09:00:04.935Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "A proposal to bring accountability to all four directors is sinister?\n\nYet a proposal to simply vote a director off without any due process is fine?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1572173912697999413",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572174477121556480",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1572065984477401110",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-17T01:48:58.273Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "So you don't want transparency and accountability. You just want to remove Philipp 🤦‍♂️",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1571894538308550717",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1572065984477401110",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1570643628089548851",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-13T03:37:02.084Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "We need to knock this \"community\" stuff on the head.\n\nValidators speak for the validator community - which is indeed a community.\n\nBut let's not get it twisted. The validator community is not the wider Terra community.\n\nOn-chain users, LUNA investors, and developers are all different communities - which may agree or disagree with the way validators vote.\n\nIf you read any Terra TG groups, you quickly realise that the Terra community is not a homogeneous group.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1570643628089548851",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1569165944847081606",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-09T01:45:14.945Z",
+      "edited_timestamp": "2026-11-09T01:59:49.866Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "### Galactic Punks — Position on Proposal #4855\n\nGalactic Punks has reservations about Proposal #4855.\n\nThe Phoenix Foundation's Board is deadlocked 2–2 over serious disagreements concerning governance and accountability. Adding a fifth director may break the deadlock, but it does not address the underlying issues. It changes the balance of power without establishing accountability.\n\nProposal #4853 offered an independent investigation under the existing PF bylaws. It was rejected. Now #4855 proposes changing the Board's composition without examining the dispute.\n\nWe recognise Terra governance's right to propose candidates for the PF Board. However, **under the existing bylaws, PF retains the authority to appoint directors independently through its Stewardship Multisig.** Terra governance cannot compel those appointments through an ordinary governance vote.\n\nPF is an independent Cayman Islands legal entity. Its directors owe legal and contractual duties to the Foundation, not to validators, and must exercise independent judgment.\n\nNeither the Phoenix Directive nor the published bylaws clearly establishes that a non-executable Terra governance vote can compel directors to appoint an individual or amend the bylaws. Section 7.3 requires Stewardship Multisig approval for amendments, subject to applicable governance and veto requirements.\n\n**Before implementing #4855, the PF Board should obtain independent Cayman Islands legal advice on its authority and obligations, and consult the existing Standing Supervisor.**\n\nTerra governance has an important oversight role, but that authority must operate within the Foundation's legal framework.\n\n**Breaking a deadlock by changing who holds power is not the same as resolving the problems that caused it.**",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1569165944847081606",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567853362899197975",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T10:49:31.022Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Your actions on Terra Classic completely undermines yours.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567853209161306224",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567853362899197975",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567853159655800938",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T10:48:42.565Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Not when you are asking this of only one party. You are not acting in good faith.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567852817367175211",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567853159655800938",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567852586944692245",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T10:46:26.020Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Are you saying: Using Eris and Terra DeFi to generate yield = bad?\n\nGPs re-invests all validator revenue on Terra. I manage it, but do not make a penny.\n\nI notice you keep asking questions, but not so good at answering.\n\nCome on Vini. Can't we have a good faith discussion?\n\nWhich of the allegations in A272 are untrue?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567848482038087721",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567852586944692245",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567847926720630885",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T10:27:54.936Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "1. You are part of PF. You should be aware of our relationship. Indeed we have a group about something you were building, but never finished. You and I are also have Telegram DMs.\n2. I use Eris for DeFi on Terra. Do you?\n3. I have been involved with Orbital Command since 2021. Validator rewards, like I am sure SCV receives.\n\nYour turn. Which of the allegations in A272 are untrue?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567846981534224442",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567847926720630885",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567846535398424627",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T10:22:23.219Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "And maybe you can share which validators you have been DMing since prop A272 went up.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567845919250980895",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567846535398424627",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567845513028440186",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T10:18:19.467Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Security was one of the issues in prop A272.\n\n> **Risk Management / Trust:** Serious failures in the handling of material ecosystem risks. Written security concerns about Astroport's dependency on Neutron governance were dismissed days before that risk materialized, potentially exposing about $4.4M of Terra liquidity.\n\nIf this allegation is true, it is highly concerning. A $900K grant to provide Security on Terra is absolutely relevant.\n\nThe $1.5M figure includes all the other security audit grants awarded to SCV.\n\nFull disclosure: Orbital Command validator voted in favour of these proposals. I value chain security. That's why the allegation in prop A272 is so concerning to me.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567843708836249742",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567845513028440186",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567839699840532481",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:55:13.495Z",
+      "edited_timestamp": "2026-11-05T09:58:20.118Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Were any deliverables ever been produced for the $900K Terra Security Expansion grant paid to SCV?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567837478830874705",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567839699840532481",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567837674658865305",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:47:10.654Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I take the security risks seriously as I have assets on Terra.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567837497508241490",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567837674658865305",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567837282084327505",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:45:37.057Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "True. And then we go back to raids on the community pool - something I remember LDK opposed. There is no evasion on my part.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567837036621332511",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567837282084327505",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567836803329818625",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:43:42.913Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Wait. Do validators not receive rewards also?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567836645628186635",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567836803329818625",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567836352127438929",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:41:55.338Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Conveniently forgetting <@394997549452492802>'s $1.5M from Terra 2.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567836012237951017",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567836352127438929",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567836110644584540",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:40:57.764Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Ah, that old chestnut 😆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567836012237951017",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567836110644584540",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567835367346798713",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:38:00.548Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Agreed. Oversight is important. However your vote against prop #4853 doesn't seem to align with *oversite*. Voting NO was a vote for no oversight.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567834600116453397",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567835367346798713",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567834339738124440",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:33:55.547Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "My read is *the ultimate decision as to whether PF continues or not.*",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567833739755655222",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567834339738124440",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567833534444347464",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T09:30:43.550Z",
+      "edited_timestamp": "2026-11-05T09:31:12.597Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Correct. Chain governance maintains veto power. It does not have the power to compel PF directors to take a specific course of action - other than dissolving PF.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567828384199872542",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567833534444347464",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567820563693568071",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T08:39:11.082Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I have no issue with Terra governance proposing candidates. The issue as far as I see it is that Terra governance cannot force directors of PF to make specific msig tx. Specifically because it is a separate legal entity - one which they must follow the bylaws.\n\nAs <@821718084146298901> said above:\n\n> PF is in the process of engaging its Supervisor (neutral legal specialists in its legal domicile) to assess and resolve its recent internal issues. \n\nhttps://discord.com/channels/976127574252060703/976145389814157322/1567487606671933551\n\nFor me, the current prop is simply too early. Firstly PF need to resolve their internal issues. Then they need to appoint at least one new director.\n\nAppointing a new director before the issues in A272 are resolved seems like an effort to sweep the concerns raised in A272 under the carpet.\n\nhttps://daodao.zone/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A272",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567818087749910539",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567820563693568071",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1567816825700614215",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-11-05T08:24:19.875Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I think the issue is that this prop is seeking to circumvent established Phoenix Foundation bylaws.\n\nIn the founding prop #4816 validators voted to approve setting up Phoenix Foundation.\n\n> The Directive uses a BORG structure which is an innovation in DAO implementation pioneered by MetaLeX.\n\nDirectors cannot base their decisions upon the whims of Terra governance votes, when that may then expose them to real world legal implications based upon how PF was constituted.\n\nThe accountability mechanism, in prop #4816, which validators voted on initially is as follows:\n\n> The Stewardship Team will be held accountable by Terra Governance, which retains veto rights to stop funding the Directive.\n\nIt is curious that validators chose to vote down the Emergency Supervisor option, if genuine accountability is the actual goal.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1567806395825258567",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1567816825700614215",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565363216685727755",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T13:54:33.900Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "People who don't use Terra DeFi likely don't understand the mechanics.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565363216685727755",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565362846139687092",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T13:53:05.555Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "",
+      "attachments": [
+        {
+          "filename": "Screenshot_2026-10-29_at_20.52.59.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1565362845812527215/Screenshot_2026-10-29_at_20.52.59.png?ex=6b180bc1&is=6b16ba41&hm=04fbc67ea4456b4f10de416cbb01755bed0e238aed739eb3d8fc12c0a550b616&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565362846139687092",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565362781115654147",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T13:52:50.052Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "This shows you simply don't understand how ampLUNA voting works.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565362463912759437",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565362781115654147",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565303826083483679",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T09:58:34.077Z",
+      "edited_timestamp": "2026-10-29T09:59:03.926Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "It's funny the amount of people who are quick to judge <@690642399222825031> when people talk about their feelings, yet seem to have no concern for doxxing/harassment websites.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565303826083483679",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565204377755586681",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T03:23:23.748Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Do you understand \"recusal\". How many grant requests did Philipp recuse himself from?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565201473313181698",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565204377755586681",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565200882361049219",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T03:09:30.381Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Is it a PF multisig nor not? How is he \"paying himself\". That just doesn't make sense.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565198567076004017",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565200882361049219",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565200293229240464",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T03:07:09.921Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "The one PFC was actlively sharing.",
+      "attachments": [
+        {
+          "filename": "image.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1565200293061464194/image.png?ex=6b181d1d&is=6b16cb9d&hm=3fdaa88c29f1180596137041ace65e7b0f384462cef50c33dd89f7ba7f54ffa7&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1565197440540483616",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565200293229240464",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1565196460549611581",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-29T02:51:56.139Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Have you not seen the Philipp doxxing/harassment website going round?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1565194821667135489",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1565196460549611581",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564570293693845554",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T09:23:46.327Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I think this PF prop addresses your concerns.\n\n> ## Board Resolution: Safeguards for Emergency Supervisor under Proposal 4853\n> In the event that Terra Governance Proposal 4853 passes, the Board of Directors resolves that:\n> \n> 1. The Board will not support or implement any Emergency Supervisor decision that would reduce the Board of Directors or its multisig to three members without separate approval from Terra Governance.\n> 2. The Emergency Supervisor shall seek a solution that respects the community's wishes to maintain more than three directors at all times.\n> 3. Any proposed governance or multisig structure must ensure that no two directors acting together can exercise an effective veto over decisions supported by a majority of the Board.\n> \n> These principles shall guide the Emergency Supervisor's recommendations and the Board's consideration and implementation of those recommendations.\n\nhttps://daodao.zone/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A291",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "DAO DAO",
+          "url": "https://daodao.zone/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A291",
+          "description": "Create a DAO to manage your community, protocol, or entire blockchain in just a few clicks. We support multisig, token-based, and NFT-based DAOs that can be as simple or complex as you want. Set up SubDAOs, manage interchain assets, and interact with dApps across the Cosmos."
+        }
+      ],
+      "referenced_message_id": "1564565601421361233",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564570293693845554",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564474280773951510",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T03:02:15.063Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "This is the entire point of the proposal. So if you agree \"the foundation as a stewardship structure is no longer functional.\" - doesn't it follow that a YES vote makes sense?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564471652060766299",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564474280773951510",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564469310838022196",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:42:30.138Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Well you could use your AI to continue your campaign of hate. Stay classy.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564469204311351317",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564469310838022196",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564468908147216427",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:40:54.129Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Why not build something for Terra with your AI? Grants available.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564468908147216427",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564468351332253809",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:38:41.374Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Ah. Only haters can have valid opinions, is it?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564465936927563898",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564468351332253809",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564465003661230091",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-27T02:25:23.227Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Have your AI look over the PF bylaws. Then get some sleep.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564464530799468597",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564465003661230091",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564290817856901151",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:53:14.095Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Vibe coding like a boss!",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564290533969633361",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564290817856901151",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564289743284338820",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:48:57.897Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Wen disclosure?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564289743284338820",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564289702658449422",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:48:48.211Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Remember PFC validator conglomerate? Never did want to \"make a disclosure\" about how many validators you ran on Terra 😆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564289702658449422",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564288553402237044",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:44:14.207Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Why not use a gravedigger?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564288476969701517",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564288553402237044",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564288446120595549",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:43:48.629Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "PFC is well known for impartiality 😆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564288344702189649",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564288446120595549",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564288224019615825",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:42:55.676Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Funny that you're not concerned with Vini \"disclosing\" that he's received ~$1.5M of Terra 2 funds 😬",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564286923483123723",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564288224019615825",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564287626658316473",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:40:33.254Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "You're not making much sense. Hard to have a discussion in good faith with you, as you clearly have an axe to grind.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564287418708926506",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564287626658316473",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564287284935655435",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:39:11.781Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "What do you mean, \"not disclosing\". You never asked. LOL!",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564286923483123723",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564287284935655435",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564287145525387375",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:38:38.543Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "That old chestnut. I'm sure your name is somewhere out there in the public domain. I would not find it acceptable if that hate site were about you.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564286923483123723",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564287145525387375",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1564286741530284163",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-10-26T14:37:02.223Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Interesting...did you not find issue with the doxxing?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1564282484131364965",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1564286741530284163",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1427090579711590462",
+      "channel_id": "976127575158042650",
+      "timestamp": "2025-10-13T00:28:28.264Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Votion protocol encourages greater LUNA delegations via ampLUNA and arbLUNA. Amplification from Terra validators appreciated https://x.com/Onome_defi/status/1976292424004591819\n\nThanks to Galactic Punks, Orbital Command, and Smart Stake for RTs.",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/Onome_defi/status/1976292424004591819",
+          "description": "Here’s how I’m earning 86% APY farming bribes on @votion\\_money the most advanced Vote Aggregator in the Cosmos ecosystem\\.\n\nFirst, I staked LUNA on @eris\\_protocol to receive ampLUNA, a liquid staking token that automatically compounds staking rewards\\.\n\nampLUNA can be traded, added"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1427090579711590462",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1421123710017867861",
+      "channel_id": "976127575158042650",
+      "timestamp": "2025-09-26T13:18:15.670Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Quality video tutorial of bringing funds on-chain. The sort of thing that dedicated Terra validators may want to amplify - https://fxtwitter.com/nirmaldarji0/status/1971543989158662173",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://fxtwitter.com/nirmaldarji0/status/1971543989158662173",
+          "description": "How to send USDC from [@solana](https://x.com/solana) to the Terra Phoenix ecosystem using Skip\\:GO\n︀︀\n︀︀Skip Go by [@cosmoslabs_io](https://x.com/cosmoslabs_io) makes cross\\-chain transfers as easy as pie 🥧\n︀︀\n︀︀📽️ video\\: $USDC on Solana to $LUNA on Terra Phoenix\\.\n︀︀\n︀︀This real\\-time video sho"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1421123710017867861",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1407675369196228658",
+      "channel_id": "976127575158042650",
+      "timestamp": "2025-08-20T10:39:21.360Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Cool new logo. I like how it kind of ends in a 9 shape.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1404143492732813433",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1407675369196228658",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1167817608796581938",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-10-28T13:30:14.939Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "https://x.com/orbital_command/status/1718257242649288916?s=20",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1167817608796581938",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1167817603096518777",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-10-28T13:30:13.580Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "RTs of this edition of Terra Weekly appreciated 🙏",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1167817603096518777",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1135206845150134292",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-07-30T13:46:43.007Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Considering putting prop on chain this week to pause Confio funding.\n\nQuestions, comments, criticisms welcome. \n\nhttps://agora.terra.money/discussion/12352-confio-funding-halt-signalling-proposal-by-orbital-command",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "CONFIO funding halt - Signalling Proposal - by Orbital Command",
+          "url": "https://agora.terra.money/discussion/12352-confio-funding-halt-signalling-proposal-by-orbital-command",
+          "description": "PURPOSE\n\nThis proposal is being put forward as a result of discussions and feedback received from members of the Terra community.\n\nA YES vote on this proposal w..."
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1135206845150134292",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1124763859455058072",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-07-01T18:10:01.196Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Support the growth of Terra ecosystem by sharing news of projects who continue to build 🏗️ \n\nhttps://vxtwitter.com/orbital_command/status/1675200022785441793?s=20",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Orbital Command 🌎 (@orbital_command)",
+          "url": "https://vxtwitter.com/orbital_command/status/1675200022785441793?s=20",
+          "description": "This week in Terra Weekly the news includes:\n\n- TFL updates\n- project releases\n- pre-announcements\n- governance votes\n- community thread\n\nAnd maybe some alpha 🧵👇\n\n💖 6 🔁 3"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1124763859455058072",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1122155204125675570",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-06-24T13:24:09.299Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "If you validate on Terra, please consider RTing the Terra Weekly newsletter. If you have a story that you think deserves inclusion, please slide into the DMs https://twitter.com/orbital_command/status/1672584198295785472?s=20",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/orbital_command/status/1672584198295785472?s=20",
+          "description": "We're in the midst of a Terra resurgence 🌖\n\n- Huge liquidity prop being discussed on Agora 💰\n- A host of new TFL projects announced 📝\n- Warp protocol $LUNA burn mechanism announced 🔥\n\nand loads more...🧵👇"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1122155204125675570",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1114468014209912912",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-06-03T08:18:00.402Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "https://twitter.com/orbital_command/status/1664772176690708480?s=46&t=rrJMQKgNwFWrqXDEsA46Lg",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/orbital_command/status/1664772176690708480?s=46&t=rrJMQKgNwFWrqXDEsA46Lg",
+          "description": "Terra Weekly is under new management 💼\n\nStarted by @Deebs_DeFi as a solo project in June 2022, he's passed the baton to the Orbital Command crew 🫡\n\nWe won't let you down 💪\n\nRead to the end for some NFT alpha 👀"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1114468014209912912",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1086334850363031743",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-03-17T17:06:51.452Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Send tokens from Terra to any directly connected IBC L1 using IBCBridge https://twitter.com/tfm_com/status/1636772670523031556",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/tfm_com/status/1636772670523031556",
+          "description": "TFM IBCBridge is connecting Terra $LUNA L1 to Cosmos like never before 🔥\n\nWith IBCBridge users can now send tokens to/from Terra from any IBC connected network. Do you recognise them all⁉️\n\nFind out how easy it is to use 🧵👇"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1086334850363031743",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1073643295063953418",
+      "channel_id": "976127575158042650",
+      "timestamp": "2023-02-10T16:35:08.871Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Have to give Kucoin props for getting back into the Terra LUNA validator game 👍  https://twitter.com/rebel_defi/status/1624083741046984705?s=20&t=wAKkRGiFFblDOkPEKIgRdw",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/rebel_defi/status/1624083741046984705?s=20&t=wAKkRGiFFblDOkPEKIgRdw",
+          "description": "Great to see @kucoincom have started up a new Terra validator and redelegated 9.6M $LUNA from @Allnodes (sorry guys no one needs 5% of total voting power) 🗳️\n\nhttps://t.co/ePmGvb5GtW"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1073643295063953418",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1052577281257775214",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-12-14T13:26:19.792Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "TFM CTO in conversation with Ethan Frey 'the Father of Cosm Wasm' https://twitter.com/i/spaces/1OwxWwbZYPpxQ?s=20",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1052577281257775214",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1052510264672657431",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-12-14T09:00:01.793Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "One for the devs? But everybody's welcome! https://twitter.com/tfm_com/status/1602948559283830784?s=20&t=NfMJKJWuNyXhXqgKctaYVA",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/tfm_com/status/1602948559283830784?s=20&t=NfMJKJWuNyXhXqgKctaYVA",
+          "description": "Join us today as our CTO hosts Ethan Frey 👍\n\nWe'll be discussing his role in the origin and present development of CosmWasm, state of interchain and @wynddao 🔥\n\nhttps://t.co/YYJH1TPyug"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1052510264672657431",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1052435092691243078",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-12-14T04:01:19.396Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Strong support from Vlad for TFM proposal.",
+      "attachments": [
+        {
+          "filename": "Screenshot_2022-12-13_at_21.31.37.png",
+          "url": "https://cdn.discordapp.com/attachments/976145389814157322/1052435092364066867/Screenshot_2022-12-13_at_21.31.37.png?ex=6b1829cf&is=6b16d84f&hm=5d0407f1a0620e7e4c2b38508b438f760d885c60d603be5b4c1863c5e72028d3&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": "1052238681022410833",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1052435092691243078",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1052221625182990366",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-12-13T13:53:04.776Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "TFM funding proposal live on Agora. Endevouring to reach out to each validator team here. If you have any questions, comments or criticisms, we welcome discussion here or on Agora. My DMs are open. Thank you for your consideration. https://agora.terra.money/discussion/7852-tfm-grant-proposal",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": "Commonwealth",
+          "url": "https://agora.terra.money/discussion/7852-tfm-grant-proposal",
+          "description": "Discuss, organize, and grow decentralized communities"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1052221625182990366",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1049980603983990845",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-12-07T09:28:03.686Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "At Orbital Command we do our best to evaluate each proposal on its merits https://twitter.com/orbital_command/status/1600420313874907136?s=20&t=EbmPQO-Uuch2u8NJTwhGbA",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/orbital_command/status/1600420313874907136?s=20&t=EbmPQO-Uuch2u8NJTwhGbA",
+          "description": "Orbital Command have voted YES to the @eris_protocol Community funding proposal 🗳️\n\nDetails of our decision in short 🧵👇\n\nUseful AMA for anyone yet to make up their mind 🤔\n\n🔊 https://t.co/NjP0XSAxz3"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1049980603983990845",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1049569728936550420",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-12-06T06:15:23.441Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Orbital Command hasn't voted yet. Some validators don't want to see community funds being used for any proposals rn. Do Kwon has indicated he doesn't want to see community funds being used either.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1049382041977901136",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/1049569728936550420",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "1028325202926510121",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-10-08T15:17:13.736Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "<@859451332460019732> This link from Station seems to be broken. https://docs.terra.money/Tutorials/Get-started/Terra-Station-desktop.html",
+      "attachments": [
+        {
+          "filename": "Screenshot_2022-10-08_at_16.15.09.png",
+          "url": "https://cdn.discordapp.com/attachments/976127575158042650/1028325203106865273/Screenshot_2022-10-08_at_16.15.09.png?ex=6b181f79&is=6b16cdf9&hm=d9ca41c04fab29b11e3408c9cfffb138214b22f357b437b3f6f58d01a9e586a7&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1028325202926510121",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1025728178246930513",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-10-01T11:17:34.802Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Thanks, that worked. Are you even on Twitter? Want to give you a shout out 🙏  Next step is to work out if there is anything I can do with my ATOM and OSMO on Terra 😆",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "1025434036744765560",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1025728178246930513",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "1025428519175585823",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-09-30T15:26:50.512Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "In TerraStation, I was able to add ATOM and OSMO via the \"Add tokens\" menu.\n\nNow I'm trying to IBC some ATOM to Terra and I don't know what to do.\n\nI've tried https://satellite.money/ but from both Cosmos Hub and Osmosis, I don't get the option to transfer ATOM to Terra.\n\nQuite possibly I am just being a n00b. Can anyone tell me if it's possible to IBC ATOM and OSMO to Terra? If so, how do I do it?",
+      "attachments": [
+        {
+          "filename": "Screenshot_2022-09-30_at_16.24.44.png",
+          "url": "https://cdn.discordapp.com/attachments/976127575158042650/1025428519238504468/Screenshot_2022-09-30_at_16.24.44.png?ex=6b1821ba&is=6b16d03a&hm=fec97d984393df50d5023eb6194d8077992168be3c128b82dd4c52c0dd18de57&"
+        }
+      ],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/1025428519175585823",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "992140365220032594",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-30T18:51:36.145Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "@hereI would encourage all validators who have not contributed to the discussion on Agora to do so. Share your thoughts to allow the community, whether they delegate to you or not, to see where you stand.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/992140365220032594",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "992083839415484466",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-30T15:06:59.343Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Is Do saying NO to 5%?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "992071327190110279",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/992083839415484466",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991762077028986931",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T17:48:25.212Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "That's why shady validators should be exposed and ones who provide value should be welcomed.\n\nEasy to have delegations from community pool to validators below 0.77% voting power who have demonstrated they provide value to the community.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "991761327745929266",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991762077028986931",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991760809942319144",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T17:43:23.115Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "The Punisher 😭 \n\nI heard you host a number of validators ser, taking 1% from each, as well as your own. That's a nice business model. But some of us are in a different position.\n\nI have a 5% share in OC. with 20M LUNA delegated, I get the rewards from 1M. At 14% APY, that's 140,000 LUNA. At 10% commission, I make 14,000 LUNA/year. Take off my share of the hosting fees, I'll be on about 12,000 LUNA/year = 1,000 LUNA/month.\n\nI don't see this as greed at all. Easy to pass judgement when you're sitting pretty.\n\nI do respect you. But on this issue, I think you are mistaken.\n\np.s. I put up some of the deposit.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "991750526469419018",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991760809942319144",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991637119053348904",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T09:31:52.909Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "At current prices, I think 10% is reasonable. Once LUNA above $5, I would happily go down to 5%",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "991636140677398528",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991637119053348904",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991636639858294784",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T09:29:58.660Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "From proposal (https://agora.terra.money/discussion/5473-software-update-minimum-commission)\n\n> Proposed code enhanced to allow Commission Percent changes via governance. No initial amount will be the permanent \"floor\" commission.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991636639858294784",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991633796925493268",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T09:18:40.852Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Strong work <@313971503945482240> for putting this proposal up. Thanks to everyone who helped us pass the deposit threshold. Respect to Ceres and <@595522084130652171> who have already voted YES. I will be advocating for a YES vote from OC.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991633796925493268",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991602348378046475",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T07:13:42.934Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Disagree. Think your proposal is strong. But Min Commission is ready to go.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "991602009738317874",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991602348378046475",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991602141657579540",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T07:12:53.648Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I did. My point is why is <@313971503945482240> re-polling?\n\nThe proposal is for 10%. Les Goh.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "991599938599391234",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991602141657579540",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991599066557456464",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-29T07:00:40.487Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "The proposal from <@859451332460019732> was for 10% minimum commission. LUNA price has fallen since then.\n\nThere was agreement in general to this proposal. At current prices, 10% is appropriate imo.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/991599066557456464",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "991093184077627402",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-27T21:30:28.705Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "<@456226577798135808> has met with Skip.Money. I heard their timeline to launch is 6 months out.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/991093184077627402",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "991089501348696136",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-27T21:15:50.674Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Where is this from ser? Not something we have agreed to at OC 🤣",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "990978424581554176",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/991089501348696136",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "990677733367484586",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-26T17:59:37.537Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "How do we see exactly how much is in the community pool?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "990631757273526334",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/990677733367484586",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "990512401763946516",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-26T07:02:39.411Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Quite possibly my lack of understanding about how blockchain technology works, but I assumed funds on the blockchain would require an address.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "990509851543224371",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/990512401763946516",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "990511744927563786",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-26T07:00:02.809Z",
+      "edited_timestamp": "2022-06-26T07:00:55.253Z",
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "https://twitter.com/lurkaroundfind/status/1530267970072723456?s=20&t=zLXEEhbULgGYoz0eViGA3Q",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/lurkaroundfind/status/1530267970072723456?s=20&t=zLXEEhbULgGYoz0eViGA3Q",
+          "description": "8/11 Terra 2 is a fully mature layer 1 blockchain: devs, community, protocols, brand, etc. Scale.\n\nNow look at the new LUNA distribution. 70% airdrop, 20% community fund, 10% to protocol devs. Decentralization.\n\nNothing for the team, nothing for VCs, nothing for a foundation."
+        }
+      ],
+      "referenced_message_id": "990506164510928906",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/990511744927563786",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "990504123575205960",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-26T06:29:45.737Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "What is the community pool wallet address? Who controls the funds in the community pool?\n\n<@263895744556040192> can you help ser?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/990504123575205960",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "987777880039780412",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-18T17:56:38.627Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Which as far as I am aware has nothing to do with Terra.\n\nWhen 4M LUNA genesis delegation was up for grabs, no wonder there were a few who gamed the system. \n\nSmart…but shady af.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "987772192378990662",
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/987777880039780412",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "987728569667043338",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-18T14:40:42.118Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "IMO, an individual or group running multiple nodes and not being 100% transparent about it, is shady af.\n\nThe only reason people are doing this (and thanks to the work started by <@202445319596670977> we are beginning to find out about some of these nodes) is because genesis validators started off with millions of LUNA in delegations. As a business decision, I understand the attraction.\n\nI can't see any benefit to the Terra ecosystem to one entity running multiple nodes and pretending to be separate entities. Plenty of personal benefit mind you.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/987728569667043338",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "986522592200507392",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-06-15T06:48:34.684Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Difference is, those guys are already earning more than enough.",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "986435655062155284",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/986522592200507392",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "984886789305147402",
+      "channel_id": "976143718786682913",
+      "timestamp": "2022-06-10T18:28:28.882Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "https://twitter.com/R3d_Herring/status/1535282909602406401?s=20&t=y0cDc-QhVnTvR7s-8Wo9DQ",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/R3d_Herring/status/1535282909602406401?s=20&t=y0cDc-QhVnTvR7s-8Wo9DQ",
+          "description": "1/15\nWe noticed something shady going on and once again we are going to call it out.\n\nBased on our analysis, we have reasons to believe @staderlabs is not acting in good faith again. They were previously called out for showing \"fake\"/higher returns back in Terra Classic.\n\n🧵"
+        }
+      ],
+      "referenced_message_id": "984720789343461376",
+      "url": "https://discord.com/channels/976127574252060703/976143718786682913/984886789305147402",
+      "channel_name": "🔵│node-operators"
+    },
+    {
+      "id": "983600259563393055",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-06-07T05:16:16.289Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Juno fren asking which project you represent?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "983012737804300348",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/983600259563393055",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "983085431417602088",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-06-05T19:10:31.694Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "I have a fren who runs a Juno validator. If I can give him a reason, hopefully he'll be able to do it. What can I tell him?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "983012737804300348",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/983085431417602088",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "982895921069191168",
+      "channel_id": "980042524024512592",
+      "timestamp": "2022-06-05T06:37:28.906Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Did you get your snapshots?",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "981737790276509726",
+      "url": "https://discord.com/channels/976127574252060703/980042524024512592/982895921069191168",
+      "channel_name": "🌉│relayers"
+    },
+    {
+      "id": "981995305933344768",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-02T18:58:45.525Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "As far as my limited understanding goes, when I expanded the contract text, it looked legit. https://app.phoenixfi.so/pools tells me I have deposited LP tokens. Hopefully, funds are safu 👨‍🌾",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/981995305933344768",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "981978211288231956",
+      "channel_id": "976127575158042650",
+      "timestamp": "2022-06-02T17:50:49.844Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "What does it mean when 'Execute contract' is highlighted red in TerraStation extension...seems a bit red flag like to me. \n\nhttps://twitter.com/rebel_defi/status/1532410384862351363?s=20&t=eLcV2A48-cQ1RJfbzWEINA",
+      "attachments": [],
+      "embeds": [
+        {
+          "title": null,
+          "url": "https://twitter.com/rebel_defi/status/1532410384862351363?s=20&t=eLcV2A48-cQ1RJfbzWEINA",
+          "description": "Not so sure about the red 'Execute contract' warning when I'm trying to swap some $LUNA on @PhoenixFinan 🤷‍♂️"
+        }
+      ],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042650/981978211288231956",
+      "channel_name": "💬│general-chat"
+    },
+    {
+      "id": "981267819150852166",
+      "channel_id": "976145389814157322",
+      "timestamp": "2022-05-31T18:47:59.160Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "Sleep well ser 🙏",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": "981267480846675998",
+      "url": "https://discord.com/channels/976127574252060703/976145389814157322/981267819150852166",
+      "channel_name": "🗯│governance-discussion"
+    },
+    {
+      "id": "981238943775350784",
+      "channel_id": "976127575158042646",
+      "timestamp": "2022-05-31T16:53:14.734Z",
+      "edited_timestamp": null,
+      "author": {
+        "id": "727571567587885118",
+        "username": "rebel_defi",
+        "global_name": "Rebel Defi"
+      },
+      "content": "",
+      "attachments": [],
+      "embeds": [],
+      "referenced_message_id": null,
+      "url": "https://discord.com/channels/976127574252060703/976127575158042646/981238943775350784",
+      "channel_name": "👋🏼│newcomers"
+    }
+  ]
+}

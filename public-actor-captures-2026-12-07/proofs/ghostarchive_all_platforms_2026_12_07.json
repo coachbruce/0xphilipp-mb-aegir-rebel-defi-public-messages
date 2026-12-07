@@ -1,0 +1,327 @@
+{
+  "updated_utc": "2026-12-07T17:09:50.602472+00:00",
+  "total_targets": 32,
+  "pinned_ok": 4,
+  "items": [
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100954",
+      "actor": "0xPhilipp",
+      "date": "2026-12-07",
+      "summary": "Claims sv67pq6 (60/10/10/10) is '3-of-5 -> 3-of-4 multisig'",
+      "source_url": "https://t.me/Lion_DAO/100954?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100953",
+      "actor": "0xPhilipp",
+      "date": "2026-12-07",
+      "summary": "Calls #4863 'illegal action' over 'contested ownership'",
+      "source_url": "https://t.me/Lion_DAO/100953?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100936",
+      "actor": "Rebel_Defi",
+      "date": "2026-12-06",
+      "summary": "Pressures signing A309 as 'retainer for Standing Supervisor'",
+      "source_url": "https://t.me/Lion_DAO/100936?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100903",
+      "actor": "MB_Aejir",
+      "date": "2026-12-06",
+      "summary": "Lectures validator on 'setting aside personal relationships'",
+      "source_url": "https://t.me/Lion_DAO/100903?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100665",
+      "actor": "Rebel_Defi",
+      "date": "2026-12-04",
+      "summary": "Frames A309 as paying law firm TTA retainer",
+      "source_url": "https://t.me/Lion_DAO/100665?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100658",
+      "actor": "MB_Aejir",
+      "date": "2026-12-04",
+      "summary": "Claims A309 is 'standard retainer payment for PF own law firm'",
+      "source_url": "https://t.me/Lion_DAO/100658?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#100652",
+      "actor": "MB_Aejir",
+      "date": "2026-12-04",
+      "summary": "Claims TTA requested initial payment awaiting A309 signature",
+      "source_url": "https://t.me/Lion_DAO/100652?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#99749",
+      "actor": "Rebel_Defi",
+      "date": "2026-11-20",
+      "summary": "Misrepresents Think Tank 4-of-6 veto as affirmative 3-YES approval",
+      "source_url": "https://t.me/Lion_DAO/99749?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#95673",
+      "actor": "0xPhilipp",
+      "date": "2025-11-18",
+      "summary": "Admits PF held ~20% TLA locks and deployed them into Votion",
+      "source_url": "https://t.me/Lion_DAO/95673?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#95627",
+      "actor": "Rebel_Defi",
+      "date": "2025-11-18",
+      "summary": "Boost DAO 3rd-person theater: 'Boost DAO bribing... their TG'",
+      "source_url": "https://t.me/Lion_DAO/95627?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#81938",
+      "actor": "Rebel_Defi",
+      "date": "2024-10-10",
+      "summary": "Links github.com/erisprotocol/contracts-ve3 (now deleted/404)",
+      "source_url": "https://t.me/Lion_DAO/81938?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#79225",
+      "actor": "0xPhilipp",
+      "date": "2024-09-03",
+      "summary": "States 50/50 Lion DAO validator revenue share",
+      "source_url": "https://t.me/Lion_DAO/79225?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @Lion_DAO",
+      "ref": "#73557",
+      "actor": "0xPhilipp",
+      "date": "2024-06-01",
+      "summary": "Pledges Lion DAO validator will auto-abstain on gov proposals",
+      "source_url": "https://t.me/Lion_DAO/73557?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#36400",
+      "actor": "Rebel_Defi",
+      "date": "2026-11-29",
+      "summary": "Defends closed-source contracts citing 'AI exploits'",
+      "source_url": "https://t.me/eris_protocol/36400?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#36086",
+      "actor": "Rebel_Defi",
+      "date": "2026-10-23",
+      "summary": "Claims PF has 'recusal procedures' for grant recipients",
+      "source_url": "https://t.me/eris_protocol/36086?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#36027",
+      "actor": "0xPhilipp",
+      "date": "2026-10-18",
+      "summary": "Understates ERIS grants as '700k' (vs $1.27M+ actual)",
+      "source_url": "https://t.me/eris_protocol/36027?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#35698",
+      "actor": "0xPhilipp",
+      "date": "2026-10-15",
+      "summary": "Boost DAO 3rd-person theater: 'asked every team for roadmap'",
+      "source_url": "https://t.me/eris_protocol/35698?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#33629",
+      "actor": "Rebel_Defi",
+      "date": "2026-06-01",
+      "summary": "Boost DAO 3rd-person theater: 'They seem to be charging fees'",
+      "source_url": "https://t.me/eris_protocol/33629?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#30401",
+      "actor": "0xPhilipp",
+      "date": "2025-11-22",
+      "summary": "Boost DAO 3rd-person theater: 'part of their terra deployment grant'",
+      "source_url": "https://t.me/eris_protocol/30401?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#24172",
+      "actor": "0xPhilipp",
+      "date": "2025-01-24",
+      "summary": "Boost DAO 3rd-person theater: 'i havent had time to look fully'",
+      "source_url": "https://t.me/eris_protocol/24172?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Telegram @eris_protocol",
+      "ref": "#8240",
+      "actor": "0xPhilipp",
+      "date": "2023-06-20",
+      "summary": "Direct admission: 'I am running the Lion DAO validator for them'",
+      "source_url": "https://t.me/eris_protocol/8240?embed=1",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Discourse Forum",
+      "ref": "Topic #104 HTML",
+      "actor": "forum.phoenix.money",
+      "date": "2026-12-03",
+      "summary": "Proposal to transfer TLA and Treasury upgrade authority to PD Stewardship",
+      "source_url": "https://forum.phoenix.money/t/104",
+      "status": 200,
+      "ghost_url": "https://ghostarchive.org/archive/41YZP"
+    },
+    {
+      "platform": "Discourse Forum",
+      "ref": "Topic #111 HTML",
+      "actor": "forum.phoenix.money",
+      "date": "2026-12-05",
+      "summary": "Establishing Independent Alliance Liquidity Infrastructure",
+      "source_url": "https://forum.phoenix.money/t/111",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Discourse Forum",
+      "ref": "Post #139 rev 3",
+      "actor": "0xPhilipp",
+      "date": "2026-10-16",
+      "summary": "Topic #47 Post #1 rev 3: rewrites '2-2 deadlock' -> 'serious Stewardship dysfunction'",
+      "source_url": "https://forum.phoenix.money/posts/139/revisions/3.json",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Medium @eris_protocol",
+      "ref": "TLA Ownership Transfer",
+      "actor": "0xPhilipp / ERIS",
+      "date": "2026-12-04",
+      "summary": "ERIS Protocol \u2014 TLA Ownership Transfer (announcing sv67pq6 & fee)",
+      "source_url": "https://medium.com/@eris_protocol/eris-protocol-tla-ownership-transfer-470479a94ec7",
+      "status": 200,
+      "ghost_url": "https://ghostarchive.org/archive/0AZhR"
+    },
+    {
+      "platform": "Medium @eris_protocol",
+      "ref": "Changes to Amp Gov",
+      "actor": "0xPhilipp / ERIS",
+      "date": "2026-12-03",
+      "summary": "ERIS Protocol \u2014 Changes to Amp Governance (shutdown announcement)",
+      "source_url": "https://medium.com/@eris_protocol/eris-protocol-changes-to-amp-governance-d98b792b84cc",
+      "status": 200,
+      "ghost_url": "https://ghostarchive.org/archive/kNUyJ"
+    },
+    {
+      "platform": "Medium @eris_protocol",
+      "ref": "Year in Review 2025-26",
+      "actor": "0xPhilipp / ERIS",
+      "date": "2026-10-24",
+      "summary": "ERIS Protocol \u2014 A Year in Review (2025-2026)",
+      "source_url": "https://medium.com/@eris_protocol/eris-protocol-a-year-in-review-2025-2026-2973e303bed0",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "Medium @eris_protocol",
+      "ref": "Terra Liquidity Alliance",
+      "actor": "0xPhilipp / ERIS",
+      "date": "2024-05-28",
+      "summary": "Original Terra Liquidity Alliance announcement & commitments",
+      "source_url": "https://medium.com/@eris_protocol/terra-liquidity-alliance-8502ae9a12dd",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "X / Twitter (fxtwitter)",
+      "ref": "@eris_protocol/1885630313612837210",
+      "actor": "@eris_protocol",
+      "date": "2025-02-01",
+      "summary": "ERIS 3rd-person tweet: 'thrilled to see @Boost_DAO launching on Terra'",
+      "source_url": "https://api.fxtwitter.com/eris_protocol/status/1885630313612837210",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "X / Twitter (fxtwitter)",
+      "ref": "@Boost_DAO/1884587322441711675",
+      "actor": "@Boost_DAO",
+      "date": "2025-01-29",
+      "summary": "Boost DAO Ignite launch thanking @phoenix_dir (concealing PF insider control)",
+      "source_url": "https://api.fxtwitter.com/Boost_DAO/status/1884587322441711675",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    },
+    {
+      "platform": "GitHub",
+      "ref": "0xphilipp/kryptix.app",
+      "actor": "0xPhilipp",
+      "date": "2026-12-07",
+      "summary": "kryptix.app repo containing HRB 277150 / Philipp Mager imprint",
+      "source_url": "https://github.com/0xphilipp/kryptix.app",
+      "status": 200,
+      "ghost_url": "https://ghostarchive.org/archive/VNrsk"
+    },
+    {
+      "platform": "Telegram Channel",
+      "ref": "@boost_dao web",
+      "actor": "Boost DAO",
+      "date": "2026-12-07",
+      "summary": "Public Boost DAO Telegram channel web preview (posts #1-#10)",
+      "source_url": "https://t.me/s/boost_dao",
+      "status": 200,
+      "error": "Unexpected redirect: https://ghostarchive.org/archive2"
+    }
+  ]
+}

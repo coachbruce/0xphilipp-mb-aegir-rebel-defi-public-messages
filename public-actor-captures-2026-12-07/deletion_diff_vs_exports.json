@@ -1,0 +1,62 @@
+[
+  {
+    "comparison": "Eris Protocol Chat (vs 2026-10-16 export)",
+    "actor": "0xPhilipp",
+    "archived_count": 4579,
+    "live_count": 4834,
+    "missing_from_live_count": 0,
+    "missing_ids": [],
+    "missing_samples": [],
+    "new_since_export": 255
+  },
+  {
+    "comparison": "Eris Protocol Chat (vs 2026-10-16 export)",
+    "actor": "Rebel_Defi",
+    "archived_count": 1379,
+    "live_count": 1450,
+    "missing_from_live_count": 0,
+    "missing_ids": [],
+    "missing_samples": [],
+    "new_since_export": 71
+  },
+  {
+    "comparison": "Eris Protocol Chat (vs 2026-10-16 export)",
+    "actor": "MB_Aejir",
+    "archived_count": 34,
+    "live_count": 37,
+    "missing_from_live_count": 0,
+    "missing_ids": [],
+    "missing_samples": [],
+    "new_since_export": 3
+  },
+  {
+    "comparison": "Terra Network - $LUNA (vs 2026-11-24 export)",
+    "actor": "0xPhilipp",
+    "archived_count": 986,
+    "live_count": 1163,
+    "missing_from_live_count": 0,
+    "missing_ids": [],
+    "missing_samples": [],
+    "new_since_export": 177
+  },
+  {
+    "comparison": "Terra Network - $LUNA (vs 2026-11-24 export)",
+    "actor": "Rebel_Defi",
+    "archived_count": 1830,
+    "live_count": 2070,
+    "missing_from_live_count": 0,
+    "missing_ids": [],
+    "missing_samples": [],
+    "new_since_export": 240
+  },
+  {
+    "comparison": "Terra Network - $LUNA (vs 2026-11-24 export)",
+    "actor": "MB_Aejir",
+    "archived_count": 777,
+    "live_count": 807,
+    "missing_from_live_count": 0,
+    "missing_ids": [],
+    "missing_samples": [],
+    "new_since_export": 30
+  }
+]

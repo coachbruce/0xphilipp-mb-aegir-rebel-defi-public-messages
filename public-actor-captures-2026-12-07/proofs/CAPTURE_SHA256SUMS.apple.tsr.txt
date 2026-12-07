@@ -1,0 +1,19 @@
+Status info:
+Status: Granted.
+Status description: Operation Okay
+Failure info: unspecified
+
+TST info:
+Version: 1
+Policy OID: 1.2.3
+Hash Algorithm: sha256
+Message data:
+    0000 - 0b c6 39 d6 e8 b8 ca b7-cd ee fb a6 01 4a fa c2   ..9..........J..
+    0010 - 77 24 f9 3a 5c 2c e2 b1-8e 3f 78 6a 48 82 e6 fc   w$.:\,...?xjH...
+Serial number: 0x0F649BB93ABFD88A
+Time stamp: Dec  7 17:16:11 2026 GMT
+Accuracy: 0x01 seconds, unspecified millis, unspecified micros
+Ordering: no
+Nonce: unspecified
+TSA: unspecified
+Extensions:

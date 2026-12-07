@@ -1,0 +1,7 @@
+Status info:
+Status: Rejected.
+Status description: Error during serial number generation.
+Failure info: the additional information requested could not be understood or is not available
+
+TST info:
+Not included.

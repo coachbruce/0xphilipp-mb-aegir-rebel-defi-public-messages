@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" prefix="og: http://ogp.me/ns#">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo-optimized.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boost DAO</title>
+
+    <meta property="og:title" content="Boost DAO" />
+    <meta property="og:description" content="Igniting token trades and yield." />
+    <meta property="og:url" content="https://www.boostdao.io" />
+    <meta property="og:image" content="https://www.boostdao.io/boostdao.jpg" />
+    <script type="module" crossorigin src="/assets/index-CoqQNJiF.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-Cxj-z9Ur.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CCM04EAq.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

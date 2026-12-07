@@ -1,0 +1,597 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 13,
+        "name": null,
+        "username": "rose",
+        "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+        "created_at": "2025-10-08T10:37:25.584Z",
+        "cooked": "<p>(Replace this first paragraph with a brief description of your new category. This guidance will appear in the category selection area, so try to keep it below 200 characters.)</p>\n<p>Use the following paragraphs for a longer description, or to establish category guidelines or rules:</p>\n<ul>\n<li>\n<p>Why should people use this category? What is it for?</p>\n</li>\n<li>\n<p>How exactly is this different than the other categories we already have?</p>\n</li>\n<li>\n<p>What should topics in this category generally contain?</p>\n</li>\n<li>\n<p>Do we need this category? Can we merge with another category, or subcategory?</p>\n</li>\n</ul>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 1,
+        "updated_at": "2025-10-08T10:37:25.584Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 1,
+        "reads": 2,
+        "readers_count": 1,
+        "score": 5.4,
+        "yours": false,
+        "topic_id": 12,
+        "topic_slug": "about-the-ideas-category",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 7,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/about-the-ideas-category/12/1",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      }
+    ],
+    "stream": [
+      13
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      424
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Post-Quantum Era",
+      "id": 77,
+      "title": "Post-Quantum Era",
+      "slug": "post-quantum-era",
+      "posts_count": 4,
+      "reply_count": 2,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2026-11-16T16:23:00.314Z",
+      "last_posted_at": "2026-11-17T09:17:33.384Z",
+      "bumped": true,
+      "bumped_at": "2026-11-17T09:17:33.384Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Preparing Terra for the Post-Quantum Era  Network Security and potential Wallet Migration \nI believe it is time for Terra to start seriously discussing how we prepare the blockchain for the next generation of security th&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 3,
+      "views": 92,
+      "category_id": 6,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 79,
+            "username": "Vegas",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 1,
+            "username": "vini",
+            "name": "Vini",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Sustainable tokenomics and building on revenue generating POL deployment",
+      "id": 28,
+      "title": "Sustainable tokenomics and building on revenue generating POL deployment",
+      "slug": "sustainable-tokenomics-and-building-on-revenue-generating-pol-deployment",
+      "posts_count": 6,
+      "reply_count": 2,
+      "highest_post_number": 6,
+      "image_url": null,
+      "created_at": "2026-02-21T14:52:43.946Z",
+      "last_posted_at": "2026-02-26T12:43:12.198Z",
+      "bumped": true,
+      "bumped_at": "2026-02-26T12:43:12.198Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Proposal: Automated Burn &amp; Compound Mechanism with Inflation Adjustments\nOverview\nThis proposal builds upon the existing community pool deployment in the ampLUNA/USDC and LUNA/ampLUNA liquidity pools. Its primary objecti&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 1,
+          "name": "liquidity",
+          "slug": "liquidity"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 218,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 10,
+            "username": "Unhappy",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/unhappy/{size}/31_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Astroport \u00d7 Eris Collaboration &amp; Development: for discussion. Should be read in conjunction with proposals submitted 24/1 and 27/1",
+      "id": 24,
+      "title": "Astroport \u00d7 Eris Collaboration & Development: for discussion. Should be read in conjunction with proposals submitted 24/1 and 27/1",
+      "slug": "astroport-x-eris-collaboration-development-for-discussion-should-be-read-in-conjunction-with-proposals-submitted-24-1-and-27-1",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-01-27T04:36:36.275Z",
+      "last_posted_at": "2026-01-27T04:36:36.405Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T04:36:36.405Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Astroport \u00d7 Eris Collaboration &amp; Development: for discussion. \nReduce duplication, increase liquidity, increase volume (options for debate) \nPart 1 \u2014 TL;DR \nThis is the \u201ccollaboration &amp; development\u201d pillar. It should be n&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 62,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Add dedi\u0307cated lst category",
+      "id": 46,
+      "title": "Add dedi\u0307cated lst category",
+      "slug": "add-dedi-cated-lst-category",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-10-12T06:07:03.911Z",
+      "last_posted_at": "2026-10-19T13:53:09.338Z",
+      "bumped": true,
+      "bumped_at": "2026-10-19T13:53:09.338Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Title: Proposal: Addition of a Dedicated \u201cLST Section\u201d and Optimizing Stake Reward Allocation to 40% \nHello Phoenix Community, \nI would like to propose a structural update aimed at accelerating our platform\u2019s growth, sig&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 95,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Philipp\u2019s removal and a three-month plan for Phoenix Foundation Stewardship Path Forward",
+      "id": 63,
+      "title": "Philipp\u2019s removal and a three-month plan for Phoenix Foundation Stewardship Path Forward",
+      "slug": "philipp-s-removal-and-a-three-month-plan-for-phoenix-foundation-stewardship-path-forward",
+      "posts_count": 14,
+      "reply_count": 7,
+      "highest_post_number": 14,
+      "image_url": "https://forum.phoenix.money/uploads/default/optimized/1X/b0fd0e939beaa97dc204b11e8d4d4c98171ea28b_2_1024x295.png",
+      "created_at": "2026-10-30T23:00:02.082Z",
+      "last_posted_at": "2026-12-03T17:50:57.357Z",
+      "bumped": true,
+      "bumped_at": "2026-12-03T17:50:57.357Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "This draft seeks support for Philipp stepping down as a Phoenix Foundation director and Stewardship Multisig member, alongside a three-month plan to restore accountable governance. \nThe community is already working on so&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 252,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 96,
+            "username": "Seb",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/s/8edcca/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 95,
+            "username": "Raider",
+            "name": "",
+            "avatar_template": "/user_avatar/forum.phoenix.money/raider/{size}/119_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "About the Ideas category",
+  "id": 12,
+  "title": "About the Ideas category",
+  "posts_count": 1,
+  "created_at": "2025-10-08T10:37:25.574Z",
+  "views": 9,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": null,
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "about-the-ideas-category",
+  "category_id": 6,
+  "word_count": null,
+  "deleted_at": null,
+  "user_id": 7,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": "2025-10-08T10:37:25.569Z",
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_12",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": true,
+  "current_post_number": 1,
+  "highest_post_number": 1,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 7,
+        "username": "rose",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 7,
+      "username": "rose",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png"
+    },
+    "last_poster": {
+      "id": 7,
+      "username": "rose",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png"
+    }
+  },
+  "bookmarks": [],
+  "_all_posts_hydrated": [
+    {
+      "id": 13,
+      "name": null,
+      "username": "rose",
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+      "created_at": "2025-10-08T10:37:25.584Z",
+      "cooked": "<p>(Replace this first paragraph with a brief description of your new category. This guidance will appear in the category selection area, so try to keep it below 200 characters.)</p>\n<p>Use the following paragraphs for a longer description, or to establish category guidelines or rules:</p>\n<ul>\n<li>\n<p>Why should people use this category? What is it for?</p>\n</li>\n<li>\n<p>How exactly is this different than the other categories we already have?</p>\n</li>\n<li>\n<p>What should topics in this category generally contain?</p>\n</li>\n<li>\n<p>Do we need this category? Can we merge with another category, or subcategory?</p>\n</li>\n</ul>",
+      "post_number": 1,
+      "post_type": 1,
+      "posts_count": 1,
+      "updated_at": "2025-10-08T10:37:25.584Z",
+      "reply_count": 0,
+      "reply_to_post_number": null,
+      "quote_count": 0,
+      "incoming_link_count": 1,
+      "reads": 2,
+      "readers_count": 1,
+      "score": 5.4,
+      "yours": false,
+      "topic_id": 12,
+      "topic_slug": "about-the-ideas-category",
+      "display_username": null,
+      "primary_group_name": null,
+      "flair_name": null,
+      "flair_url": null,
+      "flair_bg_color": null,
+      "flair_color": null,
+      "flair_group_id": null,
+      "badges_granted": [],
+      "version": 1,
+      "can_edit": false,
+      "can_delete": false,
+      "can_recover": false,
+      "can_see_hidden_post": false,
+      "can_wiki": false,
+      "read": true,
+      "user_title": null,
+      "bookmarked": false,
+      "actions_summary": [],
+      "moderator": true,
+      "admin": true,
+      "staff": true,
+      "user_id": 7,
+      "hidden": false,
+      "trust_level": 2,
+      "deleted_at": null,
+      "user_deleted": false,
+      "edit_reason": null,
+      "can_view_edit_history": true,
+      "wiki": false,
+      "post_url": "/t/about-the-ideas-category/12/1",
+      "reactions": [],
+      "current_user_reaction": null,
+      "reaction_users_count": 0,
+      "current_user_used_main_reaction": false,
+      "can_accept_answer": false,
+      "can_unaccept_answer": false,
+      "accepted_answer": false,
+      "topic_accepted_answer": null,
+      "can_vote": false
+    }
+  ]
+}

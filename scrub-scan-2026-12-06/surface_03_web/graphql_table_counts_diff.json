@@ -1,0 +1,65 @@
+[
+  {
+    "table": "addresses",
+    "query": "aggregateAddress",
+    "baseline_count": 762,
+    "live_count": 762,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "collections",
+    "query": "aggregateCollection",
+    "baseline_count": 10,
+    "live_count": 10,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "launches",
+    "query": "aggregateLaunch",
+    "baseline_count": 550,
+    "live_count": 550,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "scores",
+    "query": "aggregateScore",
+    "baseline_count": 6056,
+    "live_count": 6056,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "teams",
+    "query": "aggregateTeam",
+    "baseline_count": 8,
+    "live_count": 8,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "teamscores",
+    "query": "aggregateTeam",
+    "baseline_count": 183,
+    "live_count": 8,
+    "status": "CHANGED (183 -> 8)"
+  },
+  {
+    "table": "tokens",
+    "query": "aggregateToken",
+    "baseline_count": 351,
+    "live_count": 351,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "traits",
+    "query": "aggregateTrait",
+    "baseline_count": 1676,
+    "live_count": 1676,
+    "status": "UNCHANGED"
+  },
+  {
+    "table": "whitelists",
+    "query": "aggregateWhitelist",
+    "baseline_count": 65,
+    "live_count": 65,
+    "status": "UNCHANGED"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "scan_utc": "2026-12-06T22:00:39.231462+00:00",
+  "endpoints": {
+    "https://api.boostdao.io/graphql": {
+      "status": 200,
+      "body": "{\"data\":{\"__typename\":\"Query\"}}\n",
+      "sha256": "411fbc8e9ef684280a5bc80b67edc31b0b1faab109e584f3e97a18aa97aff733"
+    },
+    "https://api.votion.money/graphql": {
+      "status": null,
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    "https://api.creda.finance/graphql": {
+      "status": 404,
+      "body": "{\"statusCode\":404,\"message\":\"Cannot POST /graphql\",\"stack\":\"NotFoundException: Cannot POST /graphql\\n    at callback (/node_modules/@nestjs/core/router/routes-resolver.js:77:19)\\n    at /node_modules/@nestjs/core/router/router-proxy.js:9:23\\n    at Layer.handleRequest (/node_modules/router/lib/layer"
+    },
+    "https://backend.erisprotocol.com/graphql": {
+      "status": 200,
+      "body": "{\"data\":{\"__typename\":\"Query\"}}\n",
+      "sha256": "411fbc8e9ef684280a5bc80b67edc31b0b1faab109e584f3e97a18aa97aff733"
+    },
+    "https://backend.phoenix.money/graphql": {
+      "status": 200,
+      "body": "{\"data\":{\"__typename\":\"Query\"}}\n",
+      "sha256": "411fbc8e9ef684280a5bc80b67edc31b0b1faab109e584f3e97a18aa97aff733"
+    }
+  }
+}

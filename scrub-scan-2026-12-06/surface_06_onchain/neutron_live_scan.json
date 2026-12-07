@@ -1,0 +1,123 @@
+{
+  "scan_utc": "2026-12-06T22:01:12.349627+00:00",
+  "lcd": "https://neutron-api.polkachu.com",
+  "height": "62527782",
+  "time": "2026-12-06T22:00:57.251707490Z",
+  "contracts": [
+    {
+      "label": "boost_dao_core",
+      "address": "neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43",
+      "code_id": "1855",
+      "admin": "neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43",
+      "diffs": {}
+    },
+    {
+      "label": "boost_dao_staking",
+      "address": "neutron19740eh6mqdmgudy0y9at3a3sr54juu0p4lurt7asd5yx74wslycqrsdpy2",
+      "code_id": "1865",
+      "admin": "neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43",
+      "diffs": {}
+    },
+    {
+      "label": "boost_treasury",
+      "address": "neutron1th9pqj2an2uyu80qwk0w9uvm0funyw679fj48u3vaqkv89vg3ttsn6eugz",
+      "code_id": "2887",
+      "admin": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "diffs": {}
+    },
+    {
+      "label": "ignite_neutron_1",
+      "address": "neutron1926ks2plcsnz45p6nk9gr02p5xc6a5a23jvpwq8ljzdhpk0k9fmsljfqr5",
+      "code_id": "4982",
+      "admin": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "diffs": {}
+    },
+    {
+      "label": "ignite_neutron_2",
+      "address": "neutron1e0n8uu8cz36z5yvexra2ay5z2akgy30r2d5ampsfd83m9gq7wa4qw0gjlh",
+      "code_id": "4982",
+      "admin": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "diffs": {}
+    },
+    {
+      "label": "boost_contract_3",
+      "address": "neutron16d4a7q3wfkkawj4jwyzz6g97xtmj0crkyn06ev74fu4xsgkwnreswzfpcy",
+      "code_id": "1912",
+      "admin": "neutron1f9ru08tyafwjhftrupnwljkaxwrqsvhy05fdmv06d627xlwpgfrs8lztt9",
+      "diffs": {}
+    }
+  ],
+  "drift": [],
+  "boost_dao_proposals": {
+    "baseline_count": 21,
+    "live_latest": [
+      {
+        "id": 21,
+        "status": "executed",
+        "title": "Unlock xASTRO (2 weeks) + unwrap xASTRO to ASTRO"
+      },
+      {
+        "id": 20,
+        "status": "executed",
+        "title": "Transfer FUEL for OTC+Liquidity to Operations Wallet"
+      },
+      {
+        "id": 19,
+        "status": "executed",
+        "title": "Lock xASTRO"
+      },
+      {
+        "id": 18,
+        "status": "executed",
+        "title": "Lock xASTRO + change vote"
+      },
+      {
+        "id": 17,
+        "status": "executed",
+        "title": "Lock xASTRO"
+      }
+    ]
+  },
+  "superbolt_proposals": [
+    {
+      "id": 43,
+      "status": "executed",
+      "title": "Distribute Treasury"
+    },
+    {
+      "id": 42,
+      "status": "executed",
+      "title": "Rebel Defi expenses Dec"
+    },
+    {
+      "id": 41,
+      "status": "executed",
+      "title": "Distribute Treasury"
+    },
+    {
+      "id": 40,
+      "status": "executed",
+      "title": "Rebel Defi expenses Oct, Nov"
+    },
+    {
+      "id": 39,
+      "status": "executed",
+      "title": "Figma expenses May-June 2025"
+    }
+  ],
+  "fuel_supply": {
+    "baseline": {
+      "amount": {
+        "denom": "factory/neutron1zl2htquajn50vxu5ltz0y5hf2qzvkgnjaaza2rssef268xplq6vsjuruxm/fuel",
+        "amount": "99859353300701"
+      }
+    },
+    "live": {
+      "amount": {
+        "denom": "factory/neutron1zl2htquajn50vxu5ltz0y5hf2qzvkgnjaaza2rssef268xplq6vsjuruxm/fuel",
+        "amount": "99859353300701"
+      }
+    },
+    "changed": false
+  }
+}
