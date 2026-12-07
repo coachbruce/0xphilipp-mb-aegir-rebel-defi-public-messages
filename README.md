@@ -4,7 +4,7 @@ Complete, independently verifiable public message archive for **0xPhilipp**, **M
 - A plain-English summary comparing key public statements against on-chain Terra/Neutron records
 - `40` clean screenshots (Discord + Telegram)
 - `137` Wayback Machine + `4` Ghostarchive independent third-party snapshots
-- `28` cryptographic TLS proofs (zkTLS) proving origin servers served exact quotes
+- `50` offline-verifiable cryptographic TLS proofs (zkTLS) — **`28`** public Telegram/Forum/Terra/X + **`22`** Discord (`discord.com`) proving origin servers served exact quotes
 - A Dec 6 audit checking for edits, deletions, and on-chain changes across the Terra forum, GitHub, websites, socials, and blockchains
 - Official cryptographic timestamps (DigiCert, Sectigo, Apple, DFN, and Bitcoin OpenTimestamps)
 
@@ -14,8 +14,8 @@ Complete, independently verifiable public message archive for **0xPhilipp**, **M
 
 ## What Is in Each Folder
 
-1. **[`01-messages-screenshots-and-proofs-2026-12-07/`](01-messages-screenshots-and-proofs-2026-12-07)** *(captured `2026-12-07 UTC`, 108 timestamped files)*
-   - All **13,171** public messages from **0xPhilipp**, **MB Aegir (`MB Aejir`)**, and **Rebel_Defi** across 4 public channels (both easy-to-read Markdown and raw JSON), plus the contradiction summary, 40 screenshots, 137 Wayback + 4 Ghostarchive links, and 28 cryptographic TLS proofs.
+1. **[`01-messages-screenshots-and-proofs-2026-12-07/`](01-messages-screenshots-and-proofs-2026-12-07)** *(captured `2026-12-07 UTC`, 108 base files + 24 Discord zkTLS files, independently timestamped)*
+   - All **13,171** public messages from **0xPhilipp**, **MB Aegir (`MB Aejir`)**, and **Rebel_Defi** across 4 public channels (both easy-to-read Markdown and raw JSON), plus the contradiction summary, 40 screenshots, 137 Wayback + 4 Ghostarchive links, and **50** cryptographic TLS proofs (`28` public + `22` Discord).
 2. **[`02-edits-deletions-and-onchain-audit-2026-12-06/`](02-edits-deletions-and-onchain-audit-2026-12-06)** *(captured `2026-12-06 UTC`, 205 timestamped files)*
    - Audit checking whether public posts, code, websites, or blockchain permissions were edited or deleted across the Terra Discourse forum (`forum.phoenix.money`), GitHub repositories, live project websites, X/Medium/Telegram, and the Terra (`phoenix-1`) / Neutron (`neutron-1`) blockchains — including the live on-chain execution of `sv67pq6` Proposal `A7` moving `0xPhilipp` from `60/100` (`60.00%`) to `60/90` (`66.67%`) voting weight.
 
@@ -40,7 +40,8 @@ Complete, independently verifiable public message archive for **0xPhilipp**, **M
 | **Key Contradictions Summary** — Side-by-side comparison of public Telegram & Discord quotes against on-chain Terra/Neutron votes, payouts, multisig weights, and forum edits | [`NEW_LIES_AND_CONTRADICTIONS_SUMMARY.md`](01-messages-screenshots-and-proofs-2026-12-07/NEW_LIES_AND_CONTRADICTIONS_SUMMARY.md) |
 | **Complete Message Counts & Source List** — Exact breakdown of channels, dates, and files | [`CAPTURE_MANIFEST.md`](01-messages-screenshots-and-proofs-2026-12-07/CAPTURE_MANIFEST.md) |
 | **Third-Party Web Archive Links (`137` Wayback Machine + `4` Ghostarchive)** — Independent copies of Telegram quotes, Terra/Neutron blockchain records, forum edit history, Medium posts, X posts, and GitHub pages | [`THIRD_PARTY_ARCHIVE_INDEX_2026_12_07.md`](01-messages-screenshots-and-proofs-2026-12-07/proofs/THIRD_PARTY_ARCHIVE_INDEX_2026_12_07.md) |
-| **Cryptographic TLS Proofs (`28 / 28` offline-verified)** — Independent notary-signed proofs (Reclaim zkTLS) proving Telegram, the Terra forum, Terra blockchain API, and X served exact quotes on Dec 7, 2026 | [`ZKTLS_ATTESTATION_INDEX.md`](01-messages-screenshots-and-proofs-2026-12-07/proofs/zktls_receipts/ZKTLS_ATTESTATION_INDEX.md) |
+| **Cryptographic TLS Proofs — Public Platforms (`28 / 28` verified)** — Independent notary-signed proofs (Reclaim zkTLS) proving Telegram, the Terra forum, Terra blockchain API, and X served exact quotes on Dec 7, 2026 | [`ZKTLS_ATTESTATION_INDEX.md`](01-messages-screenshots-and-proofs-2026-12-07/proofs/zktls_receipts/ZKTLS_ATTESTATION_INDEX.md) |
+| **Cryptographic TLS Proofs — Discord (`22 / 22` verified)** — Independent notary-signed proofs (Reclaim zkTLS, zero-knowledge header redaction) proving `discord.com` served 22 exact Terra Validators `#governance-discussion` messages by `0xPhilipp`, `Rebel_Defi`, and `MB Aejir` | [`DISCORD_ZKTLS_INDEX.md`](01-messages-screenshots-and-proofs-2026-12-07/proofs/zktls_discord_receipts/DISCORD_ZKTLS_INDEX.md) |
 | **Discord Screenshots (`21` PNGs)** — Clean, metadata-stripped screenshots from Terra Validators `#governance-discussion` | [`screenshots/discord_terra_validators/`](01-messages-screenshots-and-proofs-2026-12-07/screenshots/discord_terra_validators) |
 | **Telegram Screenshots (`19` PNGs)** — Clean, metadata-stripped screenshots from `Terra Network - $LUNA` (including Terra L1 Prop `#4862` PASSED notice) | [`screenshots/telegram_terra_network_luna/`](01-messages-screenshots-and-proofs-2026-12-07/screenshots/telegram_terra_network_luna) |
 | **Edits, Deletions & On-Chain Change Audit (`2026-12-06`)** — Full check across Discourse forum, GitHub, live websites, socials, Telegram, and Terra/Neutron blockchains | [`SCRUB_SCAN_REPORT.md`](02-edits-deletions-and-onchain-audit-2026-12-06/SCRUB_SCAN_REPORT.md) |
@@ -56,26 +57,32 @@ You do not have to trust the repository owner — every file, timestamp, and cry
 ### 1. Check All File Hashes (SHA-256)
 ```bash
 (cd 01-messages-screenshots-and-proofs-2026-12-07 && shasum -a 256 -c CAPTURE_SHA256SUMS.txt)
+(cd 01-messages-screenshots-and-proofs-2026-12-07/proofs/zktls_discord_receipts && shasum -a 256 -c DISCORD_ZKTLS_SHA256SUMS.txt)
 (cd 02-edits-deletions-and-onchain-audit-2026-12-06 && shasum -a 256 -c SCRUB_SCAN_SHA256SUMS.txt)
 ```
 
 ### 2. Verify Official Timestamps (DigiCert, Sectigo, Apple, DFN + Bitcoin OpenTimestamps)
-- **`01-messages-screenshots-and-proofs-2026-12-07/CAPTURE_SHA256SUMS.txt`**
+- **`01-messages-screenshots-and-proofs-2026-12-07/CAPTURE_SHA256SUMS.txt`** (`108` files)
   - SHA-256: `0bc639d6e8b8cab7cdeefba6014afac27724f93a5c2ce2b18e3f786a4882e6fc`
   - Timestamped: `2026-12-07 17:16:09–11 GMT`
-- **`02-edits-deletions-and-onchain-audit-2026-12-06/SCRUB_SCAN_SHA256SUMS.txt`**
+- **`01-messages-screenshots-and-proofs-2026-12-07/proofs/zktls_discord_receipts/DISCORD_ZKTLS_SHA256SUMS.txt`** (`24` files: all `22` Discord zkTLS receipts + indexes)
+  - SHA-256: `82ee936ffd0a80bbc311349120bfd1c4e9eb832e22d019c1bb1d5eb4234e6927`
+  - Timestamped: `2026-12-07 18:15:58–18:16:00 GMT`
+- **`02-edits-deletions-and-onchain-audit-2026-12-06/SCRUB_SCAN_SHA256SUMS.txt`** (`205` files)
   - SHA-256: `7eb4b441e0a79e4adac6e1cad5e15567c804dd487b56a1bdc96b73a8bff2d85b`
   - Timestamped: `2026-12-07 16:12:40 GMT`
 
 ```bash
 openssl ts -reply -in 01-messages-screenshots-and-proofs-2026-12-07/proofs/CAPTURE_SHA256SUMS.digicert.tsr -text
+openssl ts -reply -in 01-messages-screenshots-and-proofs-2026-12-07/proofs/zktls_discord_receipts/DISCORD_ZKTLS_SHA256SUMS.digicert.tsr -text
 openssl ts -reply -in 02-edits-deletions-and-onchain-audit-2026-12-06/proofs/SCRUB_SCAN_SHA256SUMS.digicert.tsr -text
 ```
 
-### 3. Verify All 28 Cryptographic TLS Proofs (zkTLS) Offline
+### 3. Verify All 50 Cryptographic TLS Proofs (zkTLS) Offline
 ```bash
 cd 01-messages-screenshots-and-proofs-2026-12-07/zktls_discord_kit
 npm install @reclaimprotocol/attestor-core @reclaimprotocol/tls
 node verify_zktls_receipts.mjs ../proofs/zktls_receipts
+node verify_zktls_receipts.mjs ../proofs/zktls_discord_receipts
 ```
-Every receipt verifies `getIdentifierFromClaimInfo(claim) === claim.identifier` and `secp256k1 ecrecover` against Reclaim Protocol's live production attestor (`0x244897572368eadf65bfbc5aec98d8e5443a9072`).
+All `50 / 50` receipts (`28` public + `22` Discord) verify `getIdentifierFromClaimInfo(claim) === claim.identifier` and `secp256k1 ecrecover` against Reclaim Protocol's live production attestor (`0x244897572368eadf65bfbc5aec98d8e5443a9072`).

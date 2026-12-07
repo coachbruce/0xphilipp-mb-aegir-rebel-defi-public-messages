@@ -1,0 +1,49 @@
+{
+  "sealed_utc": "2026-12-07T18:16:03.551933+00:00",
+  "manifest": "DISCORD_ZKTLS_SHA256SUMS.txt",
+  "manifest_sha256": "82ee936ffd0a80bbc311349120bfd1c4e9eb832e22d019c1bb1d5eb4234e6927",
+  "rfc3161_tokens": [
+    {
+      "authority": "dfn_germany",
+      "url": "http://zeitstempel.dfn.de",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 18:15:58 2026 GMT"
+    },
+    {
+      "authority": "digicert",
+      "url": "http://timestamp.digicert.com",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 18:15:59 2026 GMT"
+    },
+    {
+      "authority": "sectigo",
+      "url": "http://timestamp.sectigo.com",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 18:15:59 2026 GMT"
+    },
+    {
+      "authority": "apple",
+      "url": "http://timestamp.apple.com/ts01",
+      "ok": true,
+      "status": "Status: Granted.",
+      "timestamp": "Time stamp: Dec  7 18:16:00 2026 GMT"
+    }
+  ],
+  "opentimestamps": [
+    {
+      "calendar": "ots_bob",
+      "url": "https://b.pool.opentimestamps.org/digest",
+      "ok": true,
+      "bytes": 305
+    },
+    {
+      "calendar": "ots_finney",
+      "url": "https://finney.calendar.eternitywall.com/digest",
+      "ok": true,
+      "bytes": 291
+    }
+  ]
+}
