@@ -1,0 +1,12 @@
+Status info:
+Status: Granted.
+TST info:
+Version: 1
+Policy OID: 1.2.3.4.1
+Hash Algorithm: sha256
+Message data:
+    0000 - 97 ed 41 43 6d 07 46 4b-12 33 f7 a0 58 af 3c e8   ..ACm.FK.3..X.<.
+    0010 - c5 3a af 48 bf 76 22 2b-d0 18 93 0a e5 9a df 6c   .:.H.v"+.......l
+Serial number: 0x0B09BB14
+Time stamp: Dec 22 05:02:19.92 2026 GMT
+TSA: CN=www.freetsa.org/L=Wuerzburg/C=DE/ST=Bayern
