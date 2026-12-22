@@ -1,0 +1,31 @@
+{
+  "captured_utc": "2026-12-22T10:47:45.214Z",
+  "source": "telegram_public_supergroup",
+  "group": {
+    "key": "eris_protocol_chat",
+    "title": "Eris Protocol Chat",
+    "channel_id": 1410061465,
+    "username": "eris_protocol"
+  },
+  "actor": {
+    "key": "MB_Aejir",
+    "user_id": 554547296,
+    "username": "MBaejir",
+    "display_name": "mb aejir"
+  },
+  "previous_cutoff_id": 36138,
+  "total_reported_all_time": 38,
+  "captured_count": 1,
+  "messages": [
+    {
+      "id": 36895,
+      "date": 1797130011,
+      "date_utc": "2026-12-13T02:46:51.000Z",
+      "edit_date_utc": "2026-12-13T03:15:06.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Just imagine (the fantasy) of pfc/mouse/lunc validators et al putting in as much effort on initiatives to bring in new users and grow the ecosystem as they have on destroying it"
+    }
+  ]
+}

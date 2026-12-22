@@ -1,0 +1,26 @@
+{
+  "captured_utc": "2026-12-22T10:50:45.000Z",
+  "source": "discord_public_guild",
+  "guild": {
+    "id": "976127574252060703",
+    "name": "Terra Validators"
+  },
+  "actor": {
+    "key": "MB_Aejir",
+    "user_id": "821718084146298901",
+    "username": "mbaejir",
+    "global_name": "mb aejir"
+  },
+  "previous_cutoff_timestamp": "2026-11-23T03:36:46.672Z",
+  "total_reported": 49,
+  "captured_count": 1,
+  "messages": [
+    {
+      "id": "1582220181206208603",
+      "channel_id": "976145389814157322",
+      "timestamp": "2026-12-15T02:18:07.429000+00:00",
+      "edited_timestamp": null,
+      "content": "Sounds like you should apply to be a terra chat moderator, then again, you like to  tell people to stfu so would probably get rejected 😂"
+    }
+  ]
+}

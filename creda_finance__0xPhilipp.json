@@ -1,0 +1,214 @@
+{
+  "captured_utc": "2026-12-22T10:47:45.214Z",
+  "source": "telegram_public_supergroup",
+  "group": {
+    "key": "creda_finance",
+    "title": "Creda Finance",
+    "channel_id": 3450244507,
+    "username": "creda_finance"
+  },
+  "actor": {
+    "key": "0xPhilipp",
+    "user_id": 1571816874,
+    "username": "philipp_erisprotocol",
+    "display_name": "0xPhilipp | PF, ERIS"
+  },
+  "previous_cutoff_id": 3233,
+  "total_reported_all_time": 537,
+  "captured_count": 19,
+  "messages": [
+    {
+      "id": 3234,
+      "date": 1797249956,
+      "date_utc": "2026-12-14T12:05:56.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3232,
+      "reply_to_top_id": null,
+      "text": "When is your wallet launching?"
+    },
+    {
+      "id": 3244,
+      "date": 1797252616,
+      "date_utc": "2026-12-14T12:50:16.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3242,
+      "reply_to_top_id": null,
+      "text": "Stop spamming this channel"
+    },
+    {
+      "id": 3245,
+      "date": 1797252672,
+      "date_utc": "2026-12-14T12:51:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3243,
+      "reply_to_top_id": null,
+      "text": "You should bring some substance, but it seems you are just talk."
+    },
+    {
+      "id": 3253,
+      "date": 1797438542,
+      "date_utc": "2026-12-16T16:29:02.000Z",
+      "edit_date_utc": "2026-12-16T16:40:04.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3252,
+      "reply_to_top_id": null,
+      "text": "There is already an ampluna-Luna liquidity deployment. I will need to check. However ampluna limit is not only due to liquidity availability, but governance uncertainty. Validators don’t care about users and user funds and it could be withdrawn any time."
+    },
+    {
+      "id": 3256,
+      "date": 1797439370,
+      "date_utc": "2026-12-16T16:42:50.000Z",
+      "edit_date_utc": "2026-12-16T16:43:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "They have stolen Eris assets and are currently planing to steal PF assets."
+    },
+    {
+      "id": 3261,
+      "date": 1797439610,
+      "date_utc": "2026-12-16T16:46:50.000Z",
+      "edit_date_utc": "2026-12-16T16:47:03.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3259,
+      "reply_to_top_id": null,
+      "text": "It has been reported to PF and a notice to return the assets been sent with a deadline. This is being escalated through the appropriate channels."
+    },
+    {
+      "id": 3263,
+      "date": 1797439811,
+      "date_utc": "2026-12-16T16:50:11.000Z",
+      "edit_date_utc": "2026-12-16T16:50:39.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Until now, PF isn’t responsible as validators have just transferred it via executing self-help.\n\nPF has a choice to return and 2 directors have voted for it.\n\nIt is like someone steals your bike and puts it in someone else’s garden. Usually the garden owner would just return it."
+    },
+    {
+      "id": 3265,
+      "date": 1797439848,
+      "date_utc": "2026-12-16T16:50:48.000Z",
+      "edit_date_utc": "2026-12-16T16:50:58.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "If PF withholds ownership, then this is a different topic."
+    },
+    {
+      "id": 3274,
+      "date": 1797649433,
+      "date_utc": "2026-12-19T03:03:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 968,
+      "reply_to_top_id": null,
+      "text": "LUNA-ampLUNA deposit cap has been reduced to 0 due to TLA being shutdown.",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 3275,
+      "date": 1797649530,
+      "date_utc": "2026-12-19T03:05:30.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3274,
+      "reply_to_top_id": 968,
+      "text": ""
+    },
+    {
+      "id": 3282,
+      "date": 1797852542,
+      "date_utc": "2026-12-21T11:29:02.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 3281,
+      "reply_to_top_id": null,
+      "text": "There is almost no liquidity. We could try to get some liquidity on estima going and then think about the limits again"
+    },
+    {
+      "id": 3283,
+      "date": 1797852587,
+      "date_utc": "2026-12-21T11:29:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Or use direct arbLuna redemptions as liquidation mechanism and different parameters"
+    },
+    {
+      "id": 3287,
+      "date": 1797852865,
+      "date_utc": "2026-12-21T11:34:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Yeah emode wouldn’t be as dangerous, a specific arbLuna emode would be interesting, but I don’t know if it is possible with the current contracts. Emode doesn’t override limits at the moment, and this would probably need to be developed."
+    },
+    {
+      "id": 3289,
+      "date": 1797873114,
+      "date_utc": "2026-12-21T17:11:54.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I will need to evaluate the chain liquidity, it is a bit dangerous to increase when there is chain uncertainty."
+    },
+    {
+      "id": 3293,
+      "date": 1797873847,
+      "date_utc": "2026-12-21T17:24:07.000Z",
+      "edit_date_utc": "2026-12-21T17:24:19.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "The problem is the ecosystem needs to stabilize first. This liquidity can be gone in a week or a days notice."
+    },
+    {
+      "id": 3295,
+      "date": 1797873994,
+      "date_utc": "2026-12-21T17:26:34.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Based on estima numbers estima makes lst liquidity 20 times more efficient. So even small amounts of fixed liquidity there could already allow us to increase it."
+    },
+    {
+      "id": 3296,
+      "date": 1797926079,
+      "date_utc": "2026-12-22T07:54:39.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So anyone know a good token distribution of any other money market of how they launched their token?\n\nAnd how should the reserve assets cusd and ceur be managed? Can we get some brainstorming going for these?"
+    },
+    {
+      "id": 3304,
+      "date": 1797934940,
+      "date_utc": "2026-12-22T10:22:20.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "All very good ideas."
+    },
+    {
+      "id": 3305,
+      "date": 1797934955,
+      "date_utc": "2026-12-22T10:22:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "And mostly compatible"
+    }
+  ]
+}

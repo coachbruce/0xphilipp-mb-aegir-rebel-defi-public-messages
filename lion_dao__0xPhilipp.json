@@ -1,0 +1,1837 @@
+{
+  "captured_utc": "2026-12-22T10:47:45.214Z",
+  "source": "telegram_public_supergroup",
+  "group": {
+    "key": "lion_dao",
+    "title": "Lion DAO",
+    "channel_id": 1973697638,
+    "username": "Lion_DAO"
+  },
+  "actor": {
+    "key": "0xPhilipp",
+    "user_id": 1571816874,
+    "username": "philipp_erisprotocol",
+    "display_name": "0xPhilipp | PF, ERIS"
+  },
+  "previous_cutoff_id": 101146,
+  "total_reported_all_time": 900,
+  "captured_count": 178,
+  "messages": [
+    {
+      "id": 101495,
+      "date": 1797221249,
+      "date_utc": "2026-12-14T04:07:29.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I think it is still possible to withdraw via Kava."
+    },
+    {
+      "id": 101499,
+      "date": 1797221432,
+      "date_utc": "2026-12-14T04:10:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101497,
+      "reply_to_top_id": 101495,
+      "text": "Binance or Kucoin supports deposits I think"
+    },
+    {
+      "id": 101808,
+      "date": 1797490417,
+      "date_utc": "2026-12-17T06:53:37.000Z",
+      "edit_date_utc": "2026-12-17T07:34:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101806,
+      "reply_to_top_id": null,
+      "text": "Also asset security.\n\nAi having full source access often leads to exploits, as thousands of agents trying to exploit open source contract code 24/7.\n\nAnyone is welcome to run their projects how they like and deal with their own consequences."
+    },
+    {
+      "id": 101811,
+      "date": 1797500964,
+      "date_utc": "2026-12-17T09:49:24.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101810,
+      "reply_to_top_id": 101774,
+      "text": "When do you launch your first app on Terra?"
+    },
+    {
+      "id": 101814,
+      "date": 1797501053,
+      "date_utc": "2026-12-17T09:50:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101813,
+      "reply_to_top_id": 101774,
+      "text": "Basic disclaimer you can find on most defi apps."
+    },
+    {
+      "id": 101817,
+      "date": 1797501113,
+      "date_utc": "2026-12-17T09:51:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101816,
+      "reply_to_top_id": 101815,
+      "text": "He is just trolling"
+    },
+    {
+      "id": 101823,
+      "date": 1797501349,
+      "date_utc": "2026-12-17T09:55:49.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101819,
+      "reply_to_top_id": null,
+      "text": "https://selenium.finance/dashboard\n\nis your app broken?",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 101824,
+      "date": 1797501357,
+      "date_utc": "2026-12-17T09:55:57.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 101827,
+      "date": 1797501486,
+      "date_utc": "2026-12-17T09:58:06.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101826,
+      "reply_to_top_id": 101819,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 101828,
+      "date": 1797501507,
+      "date_utc": "2026-12-17T09:58:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101826,
+      "reply_to_top_id": 101819,
+      "text": "Nothing in panic mode, you are just talking nonsense."
+    },
+    {
+      "id": 101832,
+      "date": 1797501583,
+      "date_utc": "2026-12-17T09:59:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So you have never launched anything productive for Terra?"
+    },
+    {
+      "id": 101835,
+      "date": 1797501627,
+      "date_utc": "2026-12-17T10:00:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101810,
+      "reply_to_top_id": 101774,
+      "text": "You come in here with some unbased attacks."
+    },
+    {
+      "id": 101838,
+      "date": 1797501647,
+      "date_utc": "2026-12-17T10:00:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101834,
+      "reply_to_top_id": 101832,
+      "text": "You are currently running a 10% validator"
+    },
+    {
+      "id": 101841,
+      "date": 1797501708,
+      "date_utc": "2026-12-17T10:01:48.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Me and my team are the longest and most consistent builders from Terra, you are talking stupid things."
+    },
+    {
+      "id": 101842,
+      "date": 1797501745,
+      "date_utc": "2026-12-17T10:02:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Instead of wasting your time attacking, focus on building and launching something yourself."
+    },
+    {
+      "id": 101844,
+      "date": 1797501778,
+      "date_utc": "2026-12-17T10:02:58.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Yes you are fudding estima, I understood."
+    },
+    {
+      "id": 101846,
+      "date": 1797501791,
+      "date_utc": "2026-12-17T10:03:11.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "lmao"
+    },
+    {
+      "id": 101849,
+      "date": 1797501819,
+      "date_utc": "2026-12-17T10:03:39.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101824,
+      "reply_to_top_id": null,
+      "text": "screenshot of your app"
+    },
+    {
+      "id": 101853,
+      "date": 1797501870,
+      "date_utc": "2026-12-17T10:04:30.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101851,
+      "reply_to_top_id": null,
+      "text": "Cry me a river"
+    },
+    {
+      "id": 101855,
+      "date": 1797501918,
+      "date_utc": "2026-12-17T10:05:18.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101852,
+      "reply_to_top_id": null,
+      "text": "lmao, it is clear you dont understand any context or why estima was created or even why Astroport came back to Terra."
+    },
+    {
+      "id": 101857,
+      "date": 1797502066,
+      "date_utc": "2026-12-17T10:07:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Wasted time for me honestly"
+    },
+    {
+      "id": 101860,
+      "date": 1797502105,
+      "date_utc": "2026-12-17T10:08:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101859,
+      "reply_to_top_id": null,
+      "text": "wdym?"
+    },
+    {
+      "id": 101863,
+      "date": 1797502149,
+      "date_utc": "2026-12-17T10:09:09.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "you made an incorrect statement, so what do you mean?"
+    },
+    {
+      "id": 101865,
+      "date": 1797502162,
+      "date_utc": "2026-12-17T10:09:22.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101862,
+      "reply_to_top_id": 101774,
+      "text": "That is a regular dapp disclaimer."
+    },
+    {
+      "id": 101866,
+      "date": 1797502211,
+      "date_utc": "2026-12-17T10:10:11.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101862,
+      "reply_to_top_id": 101774,
+      "text": "Surely you have looked at the astroport one too."
+    },
+    {
+      "id": 101868,
+      "date": 1797502266,
+      "date_utc": "2026-12-17T10:11:06.000Z",
+      "edit_date_utc": "2026-12-17T10:16:52.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101824,
+      "reply_to_top_id": null,
+      "text": "dude your own app is offline, without any disclaimer to be found"
+    },
+    {
+      "id": 101871,
+      "date": 1797502334,
+      "date_utc": "2026-12-17T10:12:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "No, you are just disingenuous."
+    },
+    {
+      "id": 101875,
+      "date": 1797502484,
+      "date_utc": "2026-12-17T10:14:44.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101867,
+      "reply_to_top_id": null,
+      "text": "why should this be written, no defi app will write that. You are just trying to fud."
+    },
+    {
+      "id": 101877,
+      "date": 1797502611,
+      "date_utc": "2026-12-17T10:16:51.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101876,
+      "reply_to_top_id": null,
+      "text": "Have you read the Astroport disclaimer?"
+    },
+    {
+      "id": 101880,
+      "date": 1797502661,
+      "date_utc": "2026-12-17T10:17:41.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I guess you are larping. But yes you can have your own personal opinion."
+    },
+    {
+      "id": 101882,
+      "date": 1797502703,
+      "date_utc": "2026-12-17T10:18:23.000Z",
+      "edit_date_utc": "2026-12-17T10:18:30.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Andre is a good guy and he is doing the best he can in the situation he is, so no arguing there."
+    },
+    {
+      "id": 101888,
+      "date": 1797502786,
+      "date_utc": "2026-12-17T10:19:46.000Z",
+      "edit_date_utc": "2026-12-17T10:20:34.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Astroport liquidity would be 0 if we wouldnt have found the exploit in time. And it would also be 0 if we wouldnt have driven the liquidity initiatives."
+    },
+    {
+      "id": 101890,
+      "date": 1797502860,
+      "date_utc": "2026-12-17T10:21:00.000Z",
+      "edit_date_utc": "2026-12-17T10:21:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101817,
+      "reply_to_top_id": 101815,
+      "text": "He is just trolling"
+    },
+    {
+      "id": 101898,
+      "date": 1797510404,
+      "date_utc": "2026-12-17T12:26:44.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Max try contributing to terra first before talking shit about other people projects."
+    },
+    {
+      "id": 101900,
+      "date": 1797510734,
+      "date_utc": "2026-12-17T12:32:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Except for contributing hot air I haven’t seen you do squat"
+    },
+    {
+      "id": 101903,
+      "date": 1797511034,
+      "date_utc": "2026-12-17T12:37:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101902,
+      "reply_to_top_id": null,
+      "text": "Complete made up shit."
+    },
+    {
+      "id": 101906,
+      "date": 1797511183,
+      "date_utc": "2026-12-17T12:39:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101904,
+      "reply_to_top_id": null,
+      "text": "Like I said just hot air coming from you 🤷‍♂️"
+    },
+    {
+      "id": 101910,
+      "date": 1797511274,
+      "date_utc": "2026-12-17T12:41:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 100923,
+      "reply_to_top_id": 100888,
+      "text": "So true"
+    },
+    {
+      "id": 101913,
+      "date": 1797511331,
+      "date_utc": "2026-12-17T12:42:11.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You see the data, but your interpretations are pretty far off. But in your little troll cave you don’t understand what developers cost and what is required to launch defi protocols."
+    },
+    {
+      "id": 101916,
+      "date": 1797511404,
+      "date_utc": "2026-12-17T12:43:24.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "If it were 200$ to do, then show me, why haven’t you launched a single thing."
+    },
+    {
+      "id": 101919,
+      "date": 1797511448,
+      "date_utc": "2026-12-17T12:44:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101918,
+      "reply_to_top_id": null,
+      "text": "Yes true, you are just larping"
+    },
+    {
+      "id": 101923,
+      "date": 1797511480,
+      "date_utc": "2026-12-17T12:44:40.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Just larping in my english refers to yourself"
+    },
+    {
+      "id": 101925,
+      "date": 1797511506,
+      "date_utc": "2026-12-17T12:45:06.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Where is your apps?"
+    },
+    {
+      "id": 101932,
+      "date": 1797511585,
+      "date_utc": "2026-12-17T12:46:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaDocument"
+      }
+    },
+    {
+      "id": 101936,
+      "date": 1797511620,
+      "date_utc": "2026-12-17T12:47:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101930,
+      "reply_to_top_id": null,
+      "text": "Lol again just made up slander."
+    },
+    {
+      "id": 101940,
+      "date": 1797511659,
+      "date_utc": "2026-12-17T12:47:39.000Z",
+      "edit_date_utc": "2026-12-17T12:47:51.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 101941,
+      "date": 1797511678,
+      "date_utc": "2026-12-17T12:47:58.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101938,
+      "reply_to_top_id": null,
+      "text": "Lmao the only one who doesn’t use the chain is vini 😂"
+    },
+    {
+      "id": 101943,
+      "date": 1797511756,
+      "date_utc": "2026-12-17T12:49:16.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Anyways you are just clowning around, launch some apps on terra or I can’t take you serious."
+    },
+    {
+      "id": 101944,
+      "date": 1797511872,
+      "date_utc": "2026-12-17T12:51:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "If you are still just salty because of your denied grant, or because you are just jealous (for a team delivering for the chain) why don’t you post it on terra governance to get a grant there? Don’t know if they would vote for hot air grants though."
+    },
+    {
+      "id": 101946,
+      "date": 1797512023,
+      "date_utc": "2026-12-17T12:53:43.000Z",
+      "edit_date_utc": "2026-12-17T12:55:09.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Bunch of useless people storming the ecosystem. From nothing comes nothing.\n\nThey will now regroup and just come in as a group because they are all just minions when their daddy coach rug isn’t here."
+    },
+    {
+      "id": 101947,
+      "date": 1797512062,
+      "date_utc": "2026-12-17T12:54:22.000Z",
+      "edit_date_utc": "2026-12-17T12:55:16.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaDocument"
+      }
+    },
+    {
+      "id": 101956,
+      "date": 1797512783,
+      "date_utc": "2026-12-17T13:06:23.000Z",
+      "edit_date_utc": "2026-12-17T13:14:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101955,
+      "reply_to_top_id": 101774,
+      "text": "There he is, welcome back coach rug."
+    },
+    {
+      "id": 101957,
+      "date": 1797512814,
+      "date_utc": "2026-12-17T13:06:54.000Z",
+      "edit_date_utc": "2026-12-17T13:34:41.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101955,
+      "reply_to_top_id": 101774,
+      "text": "When you launch your own protocol, you can make your own decisions about how you run it."
+    },
+    {
+      "id": 101959,
+      "date": 1797512915,
+      "date_utc": "2026-12-17T13:08:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "what a banger",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 101960,
+      "date": 1797512975,
+      "date_utc": "2026-12-17T13:09:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Using coercion tactics and then deleting it. 😬"
+    },
+    {
+      "id": 101967,
+      "date": 1797513281,
+      "date_utc": "2026-12-17T13:14:41.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101955,
+      "reply_to_top_id": 101774,
+      "text": "Literal all statements here are misrepresentations with adding some data points to make it seem legit. In the end it is just manipulation tactics from our coach rug.\n\n- boostdao was disclosed inside PF\n- you wouldnt believe it how much money we threw at teams but nobody being interested.\n- TLA is being unlawfully seized, as we are the maintainers and operators, an orderly shutdown is the only responsible thing. Terra Governance can easily restart it, but ERIS wont be involved.\n- makes no sense and is just not true. PF hasn't even officially asked for the transfer or sent a notice.\n\n- lmao its literally just a launched new dApp. 😄"
+    },
+    {
+      "id": 101969,
+      "date": 1797513343,
+      "date_utc": "2026-12-17T13:15:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Lmao"
+    },
+    {
+      "id": 101971,
+      "date": 1797513346,
+      "date_utc": "2026-12-17T13:15:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "They are just lying publicly"
+    },
+    {
+      "id": 101973,
+      "date": 1797513395,
+      "date_utc": "2026-12-17T13:16:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "When are you going to launch something on Terra?"
+    },
+    {
+      "id": 101975,
+      "date": 1797513407,
+      "date_utc": "2026-12-17T13:16:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101968,
+      "reply_to_top_id": 101774,
+      "text": "Minion is back with daddy."
+    },
+    {
+      "id": 101976,
+      "date": 1797513475,
+      "date_utc": "2026-12-17T13:17:55.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101974,
+      "reply_to_top_id": 101774,
+      "text": "Still waiting on your first app on Terra"
+    },
+    {
+      "id": 101977,
+      "date": 1797513490,
+      "date_utc": "2026-12-17T13:18:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Max said its just a 200$ claude subscription away"
+    },
+    {
+      "id": 101978,
+      "date": 1797513535,
+      "date_utc": "2026-12-17T13:18:55.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101955,
+      "reply_to_top_id": 101774,
+      "text": "Okay, i put up the timer, I am feeling generous. I give you 24h to launch an app. Should be easy."
+    },
+    {
+      "id": 101982,
+      "date": 1797513634,
+      "date_utc": "2026-12-17T13:20:34.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Prove me wrong, you are just hot air."
+    },
+    {
+      "id": 101983,
+      "date": 1797513640,
+      "date_utc": "2026-12-17T13:20:40.000Z",
+      "edit_date_utc": "2026-12-17T13:26:14.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "24h to build an app"
+    },
+    {
+      "id": 101987,
+      "date": 1797514089,
+      "date_utc": "2026-12-17T13:28:09.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 101985,
+      "reply_to_top_id": null,
+      "text": "So you say you only need 9921 seconds? Ok, see you in 2h 45m"
+    },
+    {
+      "id": 102080,
+      "date": 1797552763,
+      "date_utc": "2026-12-18T00:12:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102078,
+      "reply_to_top_id": 102071,
+      "text": "My team received only $360k for the massive amount of work that went into all these projects? 🤔 And the larger grants came only after years of running RFP processes offering six-figure grants to other teams.\n\nYou also seem to have conveniently omitted the audit grants, who voted on them, and whether they ever went through the veto multisig. The only documented conflict-of-interest process we have.\n\nWhile you’re at it, you should also look into the $900k SCV grant, for which apparently nobody has seen any deliverables.\n\nMilestone payments are contractual obligations. Their approval is a neutral, objective yes-or-no decision based on whether the agreed deliverables have been met, not a matter of personal preference or political discretion."
+    },
+    {
+      "id": 102083,
+      "date": 1797553093,
+      "date_utc": "2026-12-18T00:18:13.000Z",
+      "edit_date_utc": "2026-12-18T00:18:33.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102082,
+      "reply_to_top_id": null,
+      "text": "Have you fixed your broken LST, or is it just another neglected weekend project?\n\nThat’s the only project that requires ‘repairs’."
+    },
+    {
+      "id": 102086,
+      "date": 1797553170,
+      "date_utc": "2026-12-18T00:19:30.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102084,
+      "reply_to_top_id": 102082,
+      "text": "That is slander."
+    },
+    {
+      "id": 102089,
+      "date": 1797553347,
+      "date_utc": "2026-12-18T00:22:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102088,
+      "reply_to_top_id": 102082,
+      "text": "You took 250k from terra in validator commission without contributing a single thing. All based on dead genesis stake."
+    },
+    {
+      "id": 102091,
+      "date": 1797553390,
+      "date_utc": "2026-12-18T00:23:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "360k for a fuckton of complex defi infrastructure with lots more risk, seems pretty cheap in comparison."
+    },
+    {
+      "id": 102094,
+      "date": 1797553413,
+      "date_utc": "2026-12-18T00:23:33.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102093,
+      "reply_to_top_id": 102082,
+      "text": "That’s why cosmos fails."
+    },
+    {
+      "id": 102097,
+      "date": 1797553461,
+      "date_utc": "2026-12-18T00:24:21.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Power hungry validators putting their own grift before the chain. All decisions are made by validators and as you see they can just fuckup any project they want."
+    },
+    {
+      "id": 102100,
+      "date": 1797553569,
+      "date_utc": "2026-12-18T00:26:09.000Z",
+      "edit_date_utc": "2026-12-18T00:26:20.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I also didn’t vote on my/eris grants, votion was also decided internally before it was put up, and as I put up literally 259 of 260 proposals I automatically signed it. I am also just a human."
+    },
+    {
+      "id": 102103,
+      "date": 1797553714,
+      "date_utc": "2026-12-18T00:28:34.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102102,
+      "reply_to_top_id": 102082,
+      "text": "That is a very interesting topic that should be properly debated on. What is a better mechanism for running a chain?"
+    },
+    {
+      "id": 102105,
+      "date": 1797553809,
+      "date_utc": "2026-12-18T00:30:09.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Ethereum is better in the regard that validators don’t make gov decisions."
+    },
+    {
+      "id": 102106,
+      "date": 1797553853,
+      "date_utc": "2026-12-18T00:30:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Proof of authority is interesting, but mostly good for corporate chains, and honestly many of them also failed in cosmos. See noble, neutron."
+    },
+    {
+      "id": 102109,
+      "date": 1797553964,
+      "date_utc": "2026-12-18T00:32:44.000Z",
+      "edit_date_utc": "2026-12-18T00:33:59.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I think most defi things trend towards tradfi things. Generally there are always parallels.\n\nMaybe some sort of democracy would be an interesting concept if you would be able to proof identity (in a safe way) and be a ‘citizen’ of the chain (whatever that would mean)"
+    },
+    {
+      "id": 102112,
+      "date": 1797554048,
+      "date_utc": "2026-12-18T00:34:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102107,
+      "reply_to_top_id": null,
+      "text": "I thought you understand businesses and business expenses for small teams."
+    },
+    {
+      "id": 102115,
+      "date": 1797554099,
+      "date_utc": "2026-12-18T00:34:59.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Why are you still so salty that spectrum left you in the dust, after they took how much from the chain? What was it they got? 300k?"
+    },
+    {
+      "id": 102116,
+      "date": 1797554138,
+      "date_utc": "2026-12-18T00:35:38.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Did they ever launch on terra2? I think it was just some minimal product so that they released anything."
+    },
+    {
+      "id": 102118,
+      "date": 1797554210,
+      "date_utc": "2026-12-18T00:36:50.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Lmao, what a load of nonsense"
+    },
+    {
+      "id": 102120,
+      "date": 1797554233,
+      "date_utc": "2026-12-18T00:37:13.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "They didn’t give a fuck about Terra and we launch compounding because they just didn’t after half a year."
+    },
+    {
+      "id": 102121,
+      "date": 1797554260,
+      "date_utc": "2026-12-18T00:37:40.000Z",
+      "edit_date_utc": "2026-12-18T00:37:45.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102119,
+      "reply_to_top_id": null,
+      "text": "I question your intentions."
+    },
+    {
+      "id": 102123,
+      "date": 1797554269,
+      "date_utc": "2026-12-18T00:37:49.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You haven’t been part of the terra ecosystem."
+    },
+    {
+      "id": 102125,
+      "date": 1797554291,
+      "date_utc": "2026-12-18T00:38:11.000Z",
+      "edit_date_utc": "2026-12-18T00:40:51.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You haven’t fought the last 4 years for its survival"
+    },
+    {
+      "id": 102127,
+      "date": 1797554410,
+      "date_utc": "2026-12-18T00:40:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102114,
+      "reply_to_top_id": 102107,
+      "text": "No that 500k was the number that went to solidcapa (solid, capa pairs) as incentives over the last 2 years."
+    },
+    {
+      "id": 102133,
+      "date": 1797554572,
+      "date_utc": "2026-12-18T00:42:52.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102131,
+      "reply_to_top_id": null,
+      "text": "What?"
+    },
+    {
+      "id": 102134,
+      "date": 1797554632,
+      "date_utc": "2026-12-18T00:43:52.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I am a long term supporter and participant in Lion dao. We had difference opinions but that is normal."
+    },
+    {
+      "id": 102135,
+      "date": 1797554645,
+      "date_utc": "2026-12-18T00:44:05.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "What have you contributed except hate?"
+    },
+    {
+      "id": 102136,
+      "date": 1797554677,
+      "date_utc": "2026-12-18T00:44:37.000Z",
+      "edit_date_utc": "2026-12-18T00:47:08.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Aren’t you off to Kujira?"
+    },
+    {
+      "id": 102142,
+      "date": 1797555583,
+      "date_utc": "2026-12-18T00:59:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102141,
+      "reply_to_top_id": null,
+      "text": "You are just making false allegations and spreading a smearing campaign."
+    },
+    {
+      "id": 102212,
+      "date": 1797606721,
+      "date_utc": "2026-12-18T15:12:01.000Z",
+      "edit_date_utc": "2026-12-21T04:24:51.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You are wrong PFC, you are suggesting stealing and misappropriating foundation assets."
+    },
+    {
+      "id": 102224,
+      "date": 1797608706,
+      "date_utc": "2026-12-18T15:45:06.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "That PF is a separate legal entity and Terra Governance has no control over it."
+    },
+    {
+      "id": 102229,
+      "date": 1797608923,
+      "date_utc": "2026-12-18T15:48:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So you now approve stealing assets from independent entities?"
+    },
+    {
+      "id": 102238,
+      "date": 1797609680,
+      "date_utc": "2026-12-18T16:01:20.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Can you read? Because what you highlighted is not the proposal that has been put up. Treasury is a very specific contract."
+    },
+    {
+      "id": 102311,
+      "date": 1797653496,
+      "date_utc": "2026-12-19T04:11:36.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102309,
+      "reply_to_top_id": 102305,
+      "text": "If you have any concrete bug report or issue please disclose so responsibly. Keyboard warrior using AI to slander and discredit."
+    },
+    {
+      "id": 102312,
+      "date": 1797653800,
+      "date_utc": "2026-12-19T04:16:40.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Value loss and price impact are different things. Using price impact estima would be even more efficient in the comparison, as it is only 0.2% in the case @Usaf01 shows. So around 15x more efficient."
+    },
+    {
+      "id": 102314,
+      "date": 1797654020,
+      "date_utc": "2026-12-19T04:20:20.000Z",
+      "edit_date_utc": "2026-12-19T04:20:28.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102313,
+      "reply_to_top_id": 102305,
+      "text": "You're just fudding nonsense"
+    },
+    {
+      "id": 102321,
+      "date": 1797654331,
+      "date_utc": "2026-12-19T04:25:31.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So you continue trolling around. Understood."
+    },
+    {
+      "id": 102324,
+      "date": 1797654411,
+      "date_utc": "2026-12-19T04:26:51.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Why do you hate context so much?"
+    },
+    {
+      "id": 102326,
+      "date": 1797654428,
+      "date_utc": "2026-12-19T04:27:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Where is the bug you are fudding here about?"
+    },
+    {
+      "id": 102330,
+      "date": 1797654481,
+      "date_utc": "2026-12-19T04:28:01.000Z",
+      "edit_date_utc": "2026-12-19T04:57:53.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You should start with bluna lol"
+    },
+    {
+      "id": 102333,
+      "date": 1797654587,
+      "date_utc": "2026-12-19T04:29:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "lmao the flaming, Osmosis foundation literally posting in the forum, nobody including you cares about the protocol you created."
+    },
+    {
+      "id": 102334,
+      "date": 1797654626,
+      "date_utc": "2026-12-19T04:30:26.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102309,
+      "reply_to_top_id": 102305,
+      "text": "So where is the evidence?"
+    },
+    {
+      "id": 102335,
+      "date": 1797654643,
+      "date_utc": "2026-12-19T04:30:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Just fabricating stuff as always"
+    },
+    {
+      "id": 102338,
+      "date": 1797654703,
+      "date_utc": "2026-12-19T04:31:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "ehhh, bluna has a fee, bluna staked long time with PFC until your greed got too high with 20% commission and I remember you putting up an audit proposal also $$$."
+    },
+    {
+      "id": 102340,
+      "date": 1797654724,
+      "date_utc": "2026-12-19T04:32:04.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "🥱"
+    },
+    {
+      "id": 102344,
+      "date": 1797654802,
+      "date_utc": "2026-12-19T04:33:22.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "app, you said smart contracts"
+    },
+    {
+      "id": 102345,
+      "date": 1797654819,
+      "date_utc": "2026-12-19T04:33:39.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "price value is oracle based."
+    },
+    {
+      "id": 102347,
+      "date": 1797654829,
+      "date_utc": "2026-12-19T04:33:49.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So you just fudded estima with nonsense?"
+    },
+    {
+      "id": 102350,
+      "date": 1797654872,
+      "date_utc": "2026-12-19T04:34:32.000Z",
+      "edit_date_utc": "2026-12-19T04:34:40.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102349,
+      "reply_to_top_id": 102347,
+      "text": "ofc I did properly check"
+    },
+    {
+      "id": 102351,
+      "date": 1797654886,
+      "date_utc": "2026-12-19T04:34:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I take smart contract risks seriously compared to PFC."
+    },
+    {
+      "id": 102352,
+      "date": 1797654897,
+      "date_utc": "2026-12-19T04:34:57.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "And user funds"
+    },
+    {
+      "id": 102353,
+      "date": 1797654920,
+      "date_utc": "2026-12-19T04:35:20.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "lmao, the wild west migrations of other entities contracts. That is some wild shit."
+    },
+    {
+      "id": 102354,
+      "date": 1797654942,
+      "date_utc": "2026-12-19T04:35:42.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "PFC uploading all that on chain and distributing and suggesting it to be applied, uff."
+    },
+    {
+      "id": 102355,
+      "date": 1797654946,
+      "date_utc": "2026-12-19T04:35:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "\"its all on chain\""
+    },
+    {
+      "id": 102367,
+      "date": 1797663399,
+      "date_utc": "2026-12-19T06:56:39.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Axelar desupported soon"
+    },
+    {
+      "id": 102368,
+      "date": 1797663420,
+      "date_utc": "2026-12-19T06:57:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "https://x.com/phoenix_dir/status/2130860111052881961?a=b-5n2cIBJt5_421GnU4&s=46",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 102371,
+      "date": 1797663451,
+      "date_utc": "2026-12-19T06:57:31.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "IBC exploit, and axelar team not being responsive afterwards to reinstate it."
+    },
+    {
+      "id": 102416,
+      "date": 1797821835,
+      "date_utc": "2026-12-21T02:57:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102414,
+      "reply_to_top_id": null,
+      "text": "Interesting how confidently you talk about legal exposure without any insight into the contractual arrangements, what was disclosed to PF, or who approved and signed grants."
+    },
+    {
+      "id": 102417,
+      "date": 1797821922,
+      "date_utc": "2026-12-21T02:58:42.000Z",
+      "edit_date_utc": "2026-12-21T03:00:13.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102415,
+      "reply_to_top_id": null,
+      "text": "Just to be clear, you have made very serious threats, which have been documented, and given that you have also shared personal information / doxxing about me, I have every reason to take them seriously."
+    },
+    {
+      "id": 102422,
+      "date": 1797822780,
+      "date_utc": "2026-12-21T03:13:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102421,
+      "reply_to_top_id": null,
+      "text": "How is bOsmo doing?"
+    },
+    {
+      "id": 102428,
+      "date": 1797825283,
+      "date_utc": "2026-12-21T03:54:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102425,
+      "reply_to_top_id": null,
+      "text": "This is a mix of outright lies, omitted context and deliberate misinterpretations, carefully crafted to give fabricated accusations credibility by mixing them with seemingly valid data."
+    },
+    {
+      "id": 102429,
+      "date": 1797825352,
+      "date_utc": "2026-12-21T03:55:52.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 102433,
+      "date": 1797827263,
+      "date_utc": "2026-12-21T04:27:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102424,
+      "reply_to_top_id": null,
+      "text": "We’ve already been operating longer than Terra Classic did before the crash, on a fraction of the budget. You said developers should be paid fairly, yet you’re asking us to commit to years of unpaid work.\n\nContinued support depends on the security of the chain, the safety of user funds and the economic viability of each project. You can’t actively undermine our ability to operate and then demand unconditional commitments to keep operating."
+    },
+    {
+      "id": 102437,
+      "date": 1797828745,
+      "date_utc": "2026-12-21T04:52:25.000Z",
+      "edit_date_utc": "2026-12-21T04:54:12.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102435,
+      "reply_to_top_id": null,
+      "text": "The numbers are pretty interesting and will prepare a medium on that."
+    },
+    {
+      "id": 102441,
+      "date": 1797832141,
+      "date_utc": "2026-12-21T05:49:01.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102438,
+      "reply_to_top_id": 102415,
+      "text": "Rarma, you might want to familiarise yourself with Australia's definition of doxxing. Sourcing publicly available personal information and linking it to financial data with malicious intent can still constitute doxxing.\n\nhttps://www.esafety.gov.au/industry/tech-trends-and-challenges/doxing",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 102453,
+      "date": 1797832918,
+      "date_utc": "2026-12-21T06:01:58.000Z",
+      "edit_date_utc": "2026-12-21T06:02:24.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102450,
+      "reply_to_top_id": 102442,
+      "text": "I think he doesn't understand how the pools work / intend to work, and he is just letting AI handle all his thinking, just inputing his little angry troll directions.\n\nProbably means that the value calculation is based on oracle price and when you trade an lst -1% that the outcoming value should be the new lst price. Nothing to do with the smart contracts though.\n\nBut that is just a design decision. If we would do it the other way around, he would also cry it is wrong.\n\nIf you buy 1000$ worth of LUNA in a low liquidity pool, and move the price of 1 LUNA to 10$, it doesnt mean that the resulting value is 10000$."
+    },
+    {
+      "id": 102455,
+      "date": 1797833102,
+      "date_utc": "2026-12-21T06:05:02.000Z",
+      "edit_date_utc": "2026-12-21T06:05:25.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102454,
+      "reply_to_top_id": 102442,
+      "text": "Like I said, you don't understand the pools. LST pools are redemption price correlated pools."
+    },
+    {
+      "id": 102458,
+      "date": 1797833153,
+      "date_utc": "2026-12-21T06:05:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 102461,
+      "date": 1797833271,
+      "date_utc": "2026-12-21T06:07:51.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102459,
+      "reply_to_top_id": 102458,
+      "text": "sure and they do"
+    },
+    {
+      "id": 102465,
+      "date": 1797833309,
+      "date_utc": "2026-12-21T06:08:29.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102463,
+      "reply_to_top_id": 102458,
+      "text": "yes in case of ampLUNA for slashing"
+    },
+    {
+      "id": 102466,
+      "date": 1797833316,
+      "date_utc": "2026-12-21T06:08:36.000Z",
+      "edit_date_utc": "2026-12-21T06:09:24.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "but ampROAR cant get slashed"
+    },
+    {
+      "id": 102468,
+      "date": 1797833497,
+      "date_utc": "2026-12-21T06:11:37.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102467,
+      "reply_to_top_id": null,
+      "text": "Or a rarma stupidly makes up random stuff in the internet."
+    },
+    {
+      "id": 102470,
+      "date": 1797833553,
+      "date_utc": "2026-12-21T06:12:33.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102469,
+      "reply_to_top_id": 102467,
+      "text": "I did look, but it is clear you dont understand the topic and cant give a proper example."
+    },
+    {
+      "id": 102471,
+      "date": 1797833613,
+      "date_utc": "2026-12-21T06:13:33.000Z",
+      "edit_date_utc": "2026-12-21T06:13:45.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "A whale dumping into a pool, changing the lst hub exchange rate. That's a new one 😅"
+    },
+    {
+      "id": 102475,
+      "date": 1797833822,
+      "date_utc": "2026-12-21T06:17:02.000Z",
+      "edit_date_utc": "2026-12-21T06:18:08.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Like I said, you cant even provide a coherent issue report and your text is just garbled mess that shows you dont understand how it works.\n\nIf you want to do a proper responsible disclosure you can dm me the whole context and what your AI interprets, and not your nonsense meatproxy.me stuff."
+    },
+    {
+      "id": 102478,
+      "date": 1797833927,
+      "date_utc": "2026-12-21T06:18:47.000Z",
+      "edit_date_utc": "2026-12-21T06:19:07.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "No, but your interpretation of the ai interpretation is playing \"message in a bottle\" / \"whisper chain\""
+    },
+    {
+      "id": 102479,
+      "date": 1797833994,
+      "date_utc": "2026-12-21T06:19:54.000Z",
+      "edit_date_utc": "2026-12-21T11:16:54.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "https://www.tiktok.com/@evaneramagic/video/7234177606118247726",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 102487,
+      "date": 1797870248,
+      "date_utc": "2026-12-21T16:24:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102486,
+      "reply_to_top_id": null,
+      "text": "Thanks for the report, however estima lst pools have an Auto pause which activates at a too high redemption rate drop."
+    },
+    {
+      "id": 102489,
+      "date": 1797870483,
+      "date_utc": "2026-12-21T16:28:03.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "When is your bluna fixed mate?"
+    },
+    {
+      "id": 102493,
+      "date": 1797870555,
+      "date_utc": "2026-12-21T16:29:15.000Z",
+      "edit_date_utc": "2026-12-21T16:29:19.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Didn’t the comm pool even pay for a bluna audit?"
+    },
+    {
+      "id": 102497,
+      "date": 1797870793,
+      "date_utc": "2026-12-21T16:33:13.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I didn’t he just posted nonsense about whales trading changing lst redemption prices."
+    },
+    {
+      "id": 102499,
+      "date": 1797870842,
+      "date_utc": "2026-12-21T16:34:02.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102486,
+      "reply_to_top_id": null,
+      "text": "And it is also clear that the idea was to spread fud."
+    },
+    {
+      "id": 102503,
+      "date": 1797870956,
+      "date_utc": "2026-12-21T16:35:56.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Well but your message still gets it pretty wrong as you don’t know the contracts 🤷‍♂️"
+    },
+    {
+      "id": 102505,
+      "date": 1797871024,
+      "date_utc": "2026-12-21T16:37:04.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You are again just instigating ai to come up with fud about estima because it is done by Eris."
+    },
+    {
+      "id": 102506,
+      "date": 1797871052,
+      "date_utc": "2026-12-21T16:37:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102504,
+      "reply_to_top_id": 102503,
+      "text": "Who said it was a team of 1 lol"
+    },
+    {
+      "id": 102509,
+      "date": 1797871210,
+      "date_utc": "2026-12-21T16:40:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102486,
+      "reply_to_top_id": null,
+      "text": "Can you point me to the onchain messages for this?"
+    },
+    {
+      "id": 102511,
+      "date": 1797871340,
+      "date_utc": "2026-12-21T16:42:20.000Z",
+      "edit_date_utc": "2026-12-21T16:42:30.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102510,
+      "reply_to_top_id": null,
+      "text": "Classy PFC, running multiple whacky protocols like bluna, bosmo and involved in a dead dex and marketplace."
+    },
+    {
+      "id": 102513,
+      "date": 1797871426,
+      "date_utc": "2026-12-21T16:43:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Even being salty when we have new really awesome defi apps on terra."
+    },
+    {
+      "id": 102517,
+      "date": 1797871577,
+      "date_utc": "2026-12-21T16:46:17.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Why are you so toxic?"
+    },
+    {
+      "id": 102518,
+      "date": 1797871624,
+      "date_utc": "2026-12-21T16:47:04.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Just build good stuff and focus on your own thing. But seems you want to destroy or steal what others built."
+    },
+    {
+      "id": 102519,
+      "date": 1797871652,
+      "date_utc": "2026-12-21T16:47:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "But haven’t seen any non abandoned project from you."
+    },
+    {
+      "id": 102521,
+      "date": 1797871674,
+      "date_utc": "2026-12-21T16:47:54.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "And? You don’t need to use it?"
+    },
+    {
+      "id": 102524,
+      "date": 1797871718,
+      "date_utc": "2026-12-21T16:48:38.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You are slandering"
+    },
+    {
+      "id": 102529,
+      "date": 1797871787,
+      "date_utc": "2026-12-21T16:49:47.000Z",
+      "edit_date_utc": "2026-12-21T16:50:03.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102525,
+      "reply_to_top_id": null,
+      "text": "You making suggestive comments. Complete and utter nonsense."
+    },
+    {
+      "id": 102530,
+      "date": 1797871819,
+      "date_utc": "2026-12-21T16:50:19.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "If you own a gun you can rob a bank"
+    },
+    {
+      "id": 102532,
+      "date": 1797871855,
+      "date_utc": "2026-12-21T16:50:55.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So we need to take all guns always."
+    },
+    {
+      "id": 102534,
+      "date": 1797871863,
+      "date_utc": "2026-12-21T16:51:03.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "If you own a knife you can also rob a bank"
+    },
+    {
+      "id": 102535,
+      "date": 1797871872,
+      "date_utc": "2026-12-21T16:51:12.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So we take all knifes away?"
+    },
+    {
+      "id": 102538,
+      "date": 1797871929,
+      "date_utc": "2026-12-21T16:52:09.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102533,
+      "reply_to_top_id": null,
+      "text": "Fighting for the good old audit tax."
+    },
+    {
+      "id": 102540,
+      "date": 1797871964,
+      "date_utc": "2026-12-21T16:52:44.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "When 900k audit grant investigation?"
+    },
+    {
+      "id": 102542,
+      "date": 1797872047,
+      "date_utc": "2026-12-21T16:54:07.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I always forget that you are an IT guy who believes he can code or run a product."
+    },
+    {
+      "id": 102548,
+      "date": 1797872263,
+      "date_utc": "2026-12-21T16:57:43.000Z",
+      "edit_date_utc": "2026-12-21T17:00:31.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102543,
+      "reply_to_top_id": null,
+      "text": "You know I know a guy that just puts up Wild West proposals and unaudited ai smart contract codes and proposals to hostile takeover foundation assets."
+    },
+    {
+      "id": 102549,
+      "date": 1797872413,
+      "date_utc": "2026-12-21T17:00:13.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102544,
+      "reply_to_top_id": 102542,
+      "text": "Enlighten me"
+    },
+    {
+      "id": 102554,
+      "date": 1797872597,
+      "date_utc": "2026-12-21T17:03:17.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You are the messenger but I would love to have a talk with your upper management."
+    },
+    {
+      "id": 102555,
+      "date": 1797872613,
+      "date_utc": "2026-12-21T17:03:33.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102553,
+      "reply_to_top_id": null,
+      "text": "Why would I exit?"
+    },
+    {
+      "id": 102558,
+      "date": 1797872678,
+      "date_utc": "2026-12-21T17:04:38.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Company has security protocols."
+    },
+    {
+      "id": 102560,
+      "date": 1797872745,
+      "date_utc": "2026-12-21T17:05:45.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Lol no way I have that installed 😅"
+    },
+    {
+      "id": 102561,
+      "date": 1797872821,
+      "date_utc": "2026-12-21T17:07:01.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Where is the audit of your ai slop code of the hostile takeover?"
+    },
+    {
+      "id": 102568,
+      "date": 1797873568,
+      "date_utc": "2026-12-21T17:19:28.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102562,
+      "reply_to_top_id": null,
+      "text": "This is your interpretation.\n\nClosed source is to make ai attacks harder, sure there will be a point in the future where decompiling will be just good enough and we might get closer to that situation. But at the moment the last year all hacks were pretty easy for ai to spot in the sources.\n\nShould a nft marketplaces with 10 NFTs listed worth < 100$ be audited for 20k?\n\nMsigs are good, nobody saying something differently. But during a launch with low liquidity it is not the right time to move it over. You can run your protocols as you like. Abandon them or whatever you do."
+    },
+    {
+      "id": 102570,
+      "date": 1797873647,
+      "date_utc": "2026-12-21T17:20:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "No, 0 ai"
+    },
+    {
+      "id": 102597,
+      "date": 1797916128,
+      "date_utc": "2026-12-22T05:08:48.000Z",
+      "edit_date_utc": "2026-12-22T05:09:17.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102592,
+      "reply_to_top_id": 102587,
+      "text": "These are foundation assets and not anyone’s piggybank."
+    },
+    {
+      "id": 102600,
+      "date": 1797920059,
+      "date_utc": "2026-12-22T06:14:19.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "@PFC_Validator as you are such a strong advocate of audits, can you refer me to the audit of the hostile migration of Phoenix Foundation funds and chain assets of $ 1.25M to unaudited smart contracts?"
+    },
+    {
+      "id": 102604,
+      "date": 1797933186,
+      "date_utc": "2026-12-22T09:53:06.000Z",
+      "edit_date_utc": "2026-12-22T09:53:39.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 102597,
+      "reply_to_top_id": 102587,
+      "text": "👆 you are currently voting on seizing control over 875k foundation assets. Do you understand the implications?"
+    },
+    {
+      "id": 102607,
+      "date": 1797935116,
+      "date_utc": "2026-12-22T10:25:16.000Z",
+      "edit_date_utc": "2026-12-22T10:25:25.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "True seizing assets not using the proper channels is not very honest. \n\nThe creation gov props are pretty specific which things terra governance can do. Like clawback funds from the treasury contract, or stop PF funding (which happened already)"
+    },
+    {
+      "id": 102608,
+      "date": 1797935214,
+      "date_utc": "2026-12-22T10:26:54.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "But applying ai generated unaudited contracts are not part of it 😅"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "last_sync_utc": "2026-12-22T10:47:45.214Z",
+  "backup_channel_id": 6093155604,
+  "strict_public_only": true,
+  "actors": {
+    "0xPhilipp": {
+      "user_id": 1571816874,
+      "username": "philipp_erisprotocol"
+    },
+    "MB_Aejir": {
+      "user_id": 554547296,
+      "username": "MBaejir"
+    },
+    "Rebel_Defi": {
+      "user_id": 1672013879,
+      "username": "Rebel_Defi"
+    }
+  },
+  "telegram_cutoffs": {
+    "terra_network_luna": {
+      "channel_id": 1767997115,
+      "title": "Terra Network - $LUNA",
+      "username": null,
+      "max_id_by_actor": {
+        "0xPhilipp": 249476,
+        "MB_Aejir": 251608,
+        "Rebel_Defi": 257770
+      }
+    },
+    "lion_dao": {
+      "channel_id": 1973697638,
+      "title": "Lion DAO",
+      "username": "Lion_DAO",
+      "max_id_by_actor": {
+        "0xPhilipp": 102608,
+        "MB_Aejir": 100923,
+        "Rebel_Defi": 100936
+      }
+    },
+    "eris_protocol_chat": {
+      "channel_id": 1410061465,
+      "title": "Eris Protocol Chat",
+      "username": "eris_protocol",
+      "max_id_by_actor": {
+        "0xPhilipp": 37209,
+        "MB_Aejir": 36895,
+        "Rebel_Defi": 36752
+      }
+    },
+    "creda_finance": {
+      "channel_id": 3450244507,
+      "title": "Creda Finance",
+      "username": "creda_finance",
+      "max_id_by_actor": {
+        "0xPhilipp": 3305,
+        "MB_Aejir": 665,
+        "Rebel_Defi": 2946
+      }
+    }
+  },
+  "counts_added_this_sync": {
+    "terra_network_luna": {
+      "0xPhilipp": 0,
+      "MB_Aejir": 0,
+      "Rebel_Defi": 3
+    },
+    "lion_dao": {
+      "0xPhilipp": 178,
+      "MB_Aejir": 0,
+      "Rebel_Defi": 0
+    },
+    "eris_protocol_chat": {
+      "0xPhilipp": 140,
+      "MB_Aejir": 1,
+      "Rebel_Defi": 1
+    },
+    "creda_finance": {
+      "0xPhilipp": 19,
+      "MB_Aejir": 6,
+      "Rebel_Defi": 400
+    }
+  },
+  "discord_cutoffs": {
+    "guild_id": "976127574252060703",
+    "guild_name": "Terra Validators",
+    "actors": {
+      "0xPhilipp": {
+        "user_id": "690642399222825031",
+        "last_id": "979635041128816680",
+        "last_timestamp": "2026-12-07T12:14:25.108Z",
+        "total_results": 215
+      },
+      "MB_Aejir": {
+        "user_id": "821718084146298901",
+        "last_id": "1582220181206208603",
+        "last_timestamp": "2026-12-15T02:18:07.429000+00:00",
+        "total_results": 49
+      },
+      "Rebel_Defi": {
+        "user_id": "727571567587885118",
+        "last_id": "981238943775350784",
+        "last_timestamp": "2026-11-29T06:08:47.980Z",
+        "total_results": 191
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+aab6759f4abe19e6bac6585fdbabad02ac19a55895cb6c39b483e48a89d5e099  05-public-tg-sync-2026-12-22/README.md
+79568de9cbbc1f54ce45c88394ad764c8f5218a376849bea7647a2b88965d9d6  05-public-tg-sync-2026-12-22/discord/terra_validators__MB_Aejir.json
+4072c33b9fd3998841e6b6a1c664c5238307580600f6a9e990249e85d8a60b0a  05-public-tg-sync-2026-12-22/readable_md/0xPhilipp_2026-12-08_to_2026-12-22.md
+4f40c2876883b13ef42926ce9d91052c540db03c32ef765d79560d3760bc1b03  05-public-tg-sync-2026-12-22/readable_md/ALL_PUBLIC_DELTA_2026-12-22.md
+402f381a7934d6562e76fdf991bf94f6eec8d82809215cffc07c79986511cf51  05-public-tg-sync-2026-12-22/readable_md/MB_Aejir_2026-12-08_to_2026-12-22.md
+8d43a828b34e453788919599ecfc0cfa12fd7d9c31b92436548917a080f02e52  05-public-tg-sync-2026-12-22/readable_md/Rebel_Defi_2026-12-08_to_2026-12-22.md
+c0bd86e28e4a7ba974071646d443cd54561f4aee37ea3db4f35085435382fe5f  05-public-tg-sync-2026-12-22/sync_state.json
+84e012a2a280a40a4e0dca2a961e929d681f08f0aa7fdbfc244b4d91d03d560b  05-public-tg-sync-2026-12-22/telegram/creda_finance__0xPhilipp.json
+2d8913b80fef169d407afacf2c19aacf1feeb5570891390d2e94e270bcb73d90  05-public-tg-sync-2026-12-22/telegram/creda_finance__MB_Aejir.json
+f896316260b28e04b5a482752a37c767d98da474f2c7c1a8175260847ebad039  05-public-tg-sync-2026-12-22/telegram/eris_protocol_chat__0xPhilipp.json
+0ab0deb624dc55e47172d189a475b909bcafb6aa4ce2b0fcef53601989fdf17e  05-public-tg-sync-2026-12-22/telegram/eris_protocol_chat__MB_Aejir.json
+0a2d1b5752a3ecc0968f142dfac1c8c9fbea53739f1a1eac639cbf42bd75d8b0  05-public-tg-sync-2026-12-22/telegram/eris_protocol_chat__Rebel_Defi.json
+08a3005be7bd30465cdb1d147840eac98153d4c999bae5bb042823649de0e5a1  05-public-tg-sync-2026-12-22/telegram/lion_dao__0xPhilipp.json
+a1288b41c15a80d6536da9b703ab780551cad7ff7decae39ca9ad664ed7bb4a9  05-public-tg-sync-2026-12-22/telegram/terra_network_luna__Rebel_Defi.json

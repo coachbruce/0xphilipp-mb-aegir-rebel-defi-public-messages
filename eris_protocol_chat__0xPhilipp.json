@@ -1,0 +1,1454 @@
+{
+  "captured_utc": "2026-12-22T10:47:45.214Z",
+  "source": "telegram_public_supergroup",
+  "group": {
+    "key": "eris_protocol_chat",
+    "title": "Eris Protocol Chat",
+    "channel_id": 1410061465,
+    "username": "eris_protocol"
+  },
+  "actor": {
+    "key": "0xPhilipp",
+    "user_id": 1571816874,
+    "username": "philipp_erisprotocol",
+    "display_name": "0xPhilipp | PF, ERIS"
+  },
+  "previous_cutoff_id": 36575,
+  "total_reported_all_time": 4974,
+  "captured_count": 140,
+  "messages": [
+    {
+      "id": 36679,
+      "date": 1796768057,
+      "date_utc": "2026-12-08T22:14:17.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Just woke up, will also take a look if I can find something / help with the analysis. Why was solid used in all of this?"
+    },
+    {
+      "id": 36680,
+      "date": 1796768268,
+      "date_utc": "2026-12-08T22:17:48.000Z",
+      "edit_date_utc": "2026-12-09T10:54:29.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36665,
+      "reply_to_top_id": 36612,
+      "text": "That’s absolutely not funny. It’s the only liquidity venue worth attacking. If I see any message from you suggesting that this attack comes from Eris, will I go after you for slandering."
+    },
+    {
+      "id": 36690,
+      "date": 1796769739,
+      "date_utc": "2026-12-08T22:42:19.000Z",
+      "edit_date_utc": "2026-12-08T22:52:56.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36685,
+      "reply_to_top_id": null,
+      "text": "I dont think injective will freeze funds for a $ 5k exploit"
+    },
+    {
+      "id": 36693,
+      "date": 1796769777,
+      "date_utc": "2026-12-08T22:42:57.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Im seeing it as:\nIn: 309 + 2224\nOut: 7320"
+    },
+    {
+      "id": 36695,
+      "date": 1796769821,
+      "date_utc": "2026-12-08T22:43:41.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "But these numbers are pretty weird and look a bit opportunistic, so maybe any relation can be found."
+    },
+    {
+      "id": 36703,
+      "date": 1796769921,
+      "date_utc": "2026-12-08T22:45:21.000Z",
+      "edit_date_utc": "2026-12-08T22:45:26.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Was this done with the weird LP deposit / withdraw logic? Deposit at current_price, withdraw at asset ratio?"
+    },
+    {
+      "id": 36716,
+      "date": 1796774747,
+      "date_utc": "2026-12-09T00:05:47.000Z",
+      "edit_date_utc": "2026-12-09T00:05:57.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36715,
+      "reply_to_top_id": null,
+      "text": "do you have a tx hash where he tried that on that ampLUNA-LUNA pair?"
+    },
+    {
+      "id": 36724,
+      "date": 1796775027,
+      "date_utc": "2026-12-09T00:10:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36717,
+      "reply_to_top_id": 36715,
+      "text": "but this shows all 3 pools being attacked, so it is not just a try, and \"saved\"."
+    },
+    {
+      "id": 36726,
+      "date": 1796775120,
+      "date_utc": "2026-12-09T00:12:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "i still dont understand why using capa at all"
+    },
+    {
+      "id": 36727,
+      "date": 1796775185,
+      "date_utc": "2026-12-09T00:13:05.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "only using their contracts to chain messages?"
+    },
+    {
+      "id": 36731,
+      "date": 1796775282,
+      "date_utc": "2026-12-09T00:14:42.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "i dont think that this is even needed?"
+    },
+    {
+      "id": 36738,
+      "date": 1796775360,
+      "date_utc": "2026-12-09T00:16:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36734,
+      "reply_to_top_id": null,
+      "text": "which tx hash did he use flash_mint?"
+    },
+    {
+      "id": 36739,
+      "date": 1796775415,
+      "date_utc": "2026-12-09T00:16:55.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "https://chainsco.pe/terra2/tx/9785BA2E4E106A5444E5CAC47100434F687389A82570E78A0D2DC709AF8FF35D",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 36740,
+      "date": 1796775416,
+      "date_utc": "2026-12-09T00:16:56.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I see"
+    },
+    {
+      "id": 36743,
+      "date": 1796775743,
+      "date_utc": "2026-12-09T00:22:23.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I checked, no, they aren’t, but arbLuna will be reevaluated"
+    },
+    {
+      "id": 36746,
+      "date": 1796781685,
+      "date_utc": "2026-12-09T02:01:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36745,
+      "reply_to_top_id": 36743,
+      "text": "You want the boring legal reasoning, or just a short plan?"
+    },
+    {
+      "id": 36748,
+      "date": 1796785912,
+      "date_utc": "2026-12-09T03:11:52.000Z",
+      "edit_date_utc": "2026-12-09T03:39:18.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36745,
+      "reply_to_top_id": 36743,
+      "text": "- If the proposal passes, ERIS will ask PF to return unlawfully seized assets\n\n- If not returned ERIS will decommission the locks for 1 month, so that any user who disagrees with Terra Governance and the changed risk profile, will be able to withdraw independent of the lock end. In that timeframe, users wont be able to create new locks. After the timeframe, lock ends will be enabled again."
+    },
+    {
+      "id": 36750,
+      "date": 1796789832,
+      "date_utc": "2026-12-09T04:17:12.000Z",
+      "edit_date_utc": "2026-12-09T04:46:54.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36749,
+      "reply_to_top_id": 36743,
+      "text": "If they are returned we need to think of how to continue operating them in a responsible way. With all the hacks currently and without a chain foundation assets and liquidity providers leave terra."
+    },
+    {
+      "id": 36760,
+      "date": 1796816262,
+      "date_utc": "2026-12-09T11:37:42.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36758,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 36773,
+      "date": 1796904044,
+      "date_utc": "2026-12-10T12:00:44.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36770,
+      "reply_to_top_id": null,
+      "text": "Such a bad state of affairs in cosmos. 😵‍💫"
+    },
+    {
+      "id": 36774,
+      "date": 1796905789,
+      "date_utc": "2026-12-10T12:29:49.000Z",
+      "edit_date_utc": "2026-12-10T12:41:38.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36772,
+      "reply_to_top_id": null,
+      "text": "Phil the Cursed strikes again\n\nAnd it’s probably also my fault that I moved out liquidity before that lockdown, due to validators seizing assets on-chain."
+    },
+    {
+      "id": 36777,
+      "date": 1796906121,
+      "date_utc": "2026-12-10T12:35:21.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Yes"
+    },
+    {
+      "id": 36778,
+      "date": 1796906143,
+      "date_utc": "2026-12-10T12:35:43.000Z",
+      "edit_date_utc": "2026-12-10T12:53:22.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "but USDC transfers should not be impacted, as that is CCTP"
+    },
+    {
+      "id": 36779,
+      "date": 1796906150,
+      "date_utc": "2026-12-10T12:35:50.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "only PAXG + WBTC"
+    },
+    {
+      "id": 36782,
+      "date": 1796906190,
+      "date_utc": "2026-12-10T12:36:30.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "So now WBTC, PAXG, BNB (Axelar), USDT, EURE is gone"
+    },
+    {
+      "id": 36784,
+      "date": 1796906255,
+      "date_utc": "2026-12-10T12:37:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "And arbLUNA-LUNA LP too 🤦‍♂️"
+    },
+    {
+      "id": 36787,
+      "date": 1796906312,
+      "date_utc": "2026-12-10T12:38:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36785,
+      "reply_to_top_id": null,
+      "text": "Would be good to get an asset issuer on-chain, who just provides some minting / redemption service for stocks and any other RWAs."
+    },
+    {
+      "id": 36788,
+      "date": 1796906326,
+      "date_utc": "2026-12-10T12:38:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Independent of bridges and other ecos."
+    },
+    {
+      "id": 36789,
+      "date": 1796906333,
+      "date_utc": "2026-12-10T12:38:53.000Z",
+      "edit_date_utc": "2026-12-10T12:53:44.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Something like Ondo"
+    },
+    {
+      "id": 36791,
+      "date": 1796906367,
+      "date_utc": "2026-12-10T12:39:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "like Robinhood Chain"
+    },
+    {
+      "id": 36793,
+      "date": 1796906402,
+      "date_utc": "2026-12-10T12:40:02.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "our mechanism and tech is much better than them, just missing the right company to do this, and nobody is stepping up to get this done."
+    },
+    {
+      "id": 36794,
+      "date": 1796906436,
+      "date_utc": "2026-12-10T12:40:36.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Licenses and regulation probably would take 7 figures to do, and external issuers probably not interested in a small chain like terra."
+    },
+    {
+      "id": 36795,
+      "date": 1796906534,
+      "date_utc": "2026-12-10T12:42:14.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 36798,
+      "date": 1796907388,
+      "date_utc": "2026-12-10T12:56:28.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36797,
+      "reply_to_top_id": 36772,
+      "text": "Honestly it was 4-5 bigger liquidity providers"
+    },
+    {
+      "id": 36799,
+      "date": 1796907469,
+      "date_utc": "2026-12-10T12:57:49.000Z",
+      "edit_date_utc": "2026-12-10T13:00:13.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Martin explained it very well for the reasoning in the main terra chat. Uncertainty and disputes are dropping the trust in the ecosystem 📉"
+    },
+    {
+      "id": 36802,
+      "date": 1796907563,
+      "date_utc": "2026-12-10T12:59:23.000Z",
+      "edit_date_utc": "2026-12-10T12:59:41.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36801,
+      "reply_to_top_id": 36799,
+      "text": "With US bonds, yielding 4-5%, nobody gonna park USDC in DeFi for 7-8%. Thats totally not worth it."
+    },
+    {
+      "id": 36808,
+      "date": 1796907621,
+      "date_utc": "2026-12-10T13:00:21.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36803,
+      "reply_to_top_id": null,
+      "text": "i think even that meta is over. Is pump.fun still a thing? Thought prediction markets were all the hype."
+    },
+    {
+      "id": 36812,
+      "date": 1796907671,
+      "date_utc": "2026-12-10T13:01:11.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "ok fees look normal",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 36815,
+      "date": 1796907724,
+      "date_utc": "2026-12-10T13:02:04.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 36820,
+      "date": 1796907767,
+      "date_utc": "2026-12-10T13:02:47.000Z",
+      "edit_date_utc": "2026-12-10T13:02:56.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Young people getting fucked in the western world."
+    },
+    {
+      "id": 36821,
+      "date": 1796907779,
+      "date_utc": "2026-12-10T13:02:59.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Sorry not fucked, rugged"
+    },
+    {
+      "id": 36826,
+      "date": 1796907811,
+      "date_utc": "2026-12-10T13:03:31.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "not sure how it is in asian countries, but cant be worse than in europe"
+    },
+    {
+      "id": 36832,
+      "date": 1796907872,
+      "date_utc": "2026-12-10T13:04:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Germany is a gerontocracy"
+    },
+    {
+      "id": 36844,
+      "date": 1796908106,
+      "date_utc": "2026-12-10T13:08:26.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36843,
+      "reply_to_top_id": null,
+      "text": "If it wasnt so expensive to live in."
+    },
+    {
+      "id": 36845,
+      "date": 1796908118,
+      "date_utc": "2026-12-10T13:08:38.000Z",
+      "edit_date_utc": "2026-12-10T13:08:52.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Job in Switzerland, living in Asia would be nice."
+    },
+    {
+      "id": 36846,
+      "date": 1796908135,
+      "date_utc": "2026-12-10T13:08:55.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You got some remote McDonalds jobs for me?"
+    },
+    {
+      "id": 36847,
+      "date": 1796908180,
+      "date_utc": "2026-12-10T13:09:40.000Z",
+      "edit_date_utc": "2026-12-10T13:35:34.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 36854,
+      "date": 1796908543,
+      "date_utc": "2026-12-10T13:15:43.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36851,
+      "reply_to_top_id": null,
+      "text": "Hmm... I believe in meritocracy"
+    },
+    {
+      "id": 36867,
+      "date": 1797123869,
+      "date_utc": "2026-12-13T01:04:29.000Z",
+      "edit_date_utc": "2026-12-13T01:16:55.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "It is with a heavy heart that we announce that ERIS will cease its operations of TLA.\n\nDue to the hostile takeover of contract administration and the proposed unverified migrations, we strongly recommend that users withdraw their funds.\n\nGiven past validator voting behavior, we cannot rely on Proposal 4866 being rejected and have therefore decided to proactively initiate the wind-down to protect user assets.\n\nThank you to everyone who has supported and used TLA over the past two years. 🧡\n\nhttps://medium.com/@eris_protocol/eris-protocol-tla-decommissioning-and-user-asset-protection-f08fae59261c\n\nhttps://chainsco.pe/terra2/governance/proposal/4866",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 36868,
+      "date": 1797123872,
+      "date_utc": "2026-12-13T01:04:32.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36867,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 36897,
+      "date": 1797132529,
+      "date_utc": "2026-12-13T03:28:49.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36867,
+      "reply_to_top_id": null,
+      "text": "Also remember to withdraw your votion locks, as the decommission might break the locks. We will migrate the contracts after the decommissioning so that they can be properly withdrawn too."
+    },
+    {
+      "id": 36898,
+      "date": 1797132534,
+      "date_utc": "2026-12-13T03:28:54.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36897,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 36900,
+      "date": 1797132606,
+      "date_utc": "2026-12-13T03:30:06.000Z",
+      "edit_date_utc": "2026-12-13T03:30:21.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Read the blog post, the locks will be opened up soon. There will be a follow up announcement when you are able to withdraw them."
+    },
+    {
+      "id": 36901,
+      "date": 1797133862,
+      "date_utc": "2026-12-13T03:51:02.000Z",
+      "edit_date_utc": "2026-12-13T03:55:17.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "But hey, it looks like estima is almost ready to launch into beta 😅"
+    },
+    {
+      "id": 36908,
+      "date": 1797134942,
+      "date_utc": "2026-12-13T04:09:02.000Z",
+      "edit_date_utc": "2026-12-13T05:09:24.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36907,
+      "reply_to_top_id": null,
+      "text": "Not yet, but will be soon."
+    },
+    {
+      "id": 36960,
+      "date": 1797209993,
+      "date_utc": "2026-12-14T00:59:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36959,
+      "reply_to_top_id": null,
+      "text": "",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 36963,
+      "date": 1797218795,
+      "date_utc": "2026-12-14T03:26:35.000Z",
+      "edit_date_utc": "2026-12-14T03:35:52.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36867,
+      "reply_to_top_id": null,
+      "text": "TLA Locks are now decommissioned and users can withdraw their locks. Please do at your earliest convenience, as proposal 4866 might break TLA and leave funds inaccessible.\n\nhttps://www.erisprotocol.com/terra/liquidity-hub?tab=lock\n\nVotion lockups can also be withdrawn, and Votion frontend will be shutdown January 29th.\n\nhttps://votion.money/liquidity-alliance"
+    },
+    {
+      "id": 36964,
+      "date": 1797218942,
+      "date_utc": "2026-12-14T03:29:02.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36963,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 36978,
+      "date": 1797220870,
+      "date_utc": "2026-12-14T04:01:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36975,
+      "reply_to_top_id": null,
+      "text": "dm me"
+    },
+    {
+      "id": 36998,
+      "date": 1797348682,
+      "date_utc": "2026-12-15T15:31:22.000Z",
+      "edit_date_utc": "2026-12-21T08:08:31.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "🚀 Estima is live in Beta — and we want your feedback!\n\nEstima is a new liquidity layer and DEX for Terra. Give it a try, explore its features, and let us know what works, what doesn't, and what you'd like to see next or changed.\n\n⚠️ Disclaimer: Estima is new technology, and using DeFi protocols carries risk, including loss of funds. Always review your transactions before signing and never use more than you can afford to lose.\n\nFees & the ve(3,3) model\nWith the shutdown of TLA, we are unable to implement the originally envisioned ve(3,3) model. For now, 90% of trading fees go directly to liquidity providers, with the remaining 10% supporting operations.\n\nShould the Terra community wish for Estima to operate as a full ve(3,3) DEX, as originally envisioned under the Phoenix Foundation grant, we remain open to implementing this model, provided it is approved through a Terra governance proposal.\n\n👉 https://estima.markets/\n\nFeedback, bug reports, and feature requests are all welcome. Let's hear what you think! 🙏",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 36999,
+      "date": 1797348686,
+      "date_utc": "2026-12-15T15:31:26.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36998,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 37002,
+      "date": 1797352397,
+      "date_utc": "2026-12-15T16:33:17.000Z",
+      "edit_date_utc": "2026-12-15T17:00:45.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Well it’s a clmm orderbook dex, ideally looking and feeling like a cex. The price has just been started to be kept in sync with astroport."
+    },
+    {
+      "id": 37004,
+      "date": 1797352445,
+      "date_utc": "2026-12-15T16:34:05.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37003,
+      "reply_to_top_id": 36998,
+      "text": "Would require a terra gov proposal"
+    },
+    {
+      "id": 37006,
+      "date": 1797352515,
+      "date_utc": "2026-12-15T16:35:15.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "You mean volume profile?"
+    },
+    {
+      "id": 37010,
+      "date": 1797352584,
+      "date_utc": "2026-12-15T16:36:24.000Z",
+      "edit_date_utc": "2026-12-15T16:36:53.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Essentially over time it will track where the volume happens at what price points, which will make LP allocation much easier. If you can say something like allocate liquidity in the range where 90% of the last 30d volume was."
+    },
+    {
+      "id": 37011,
+      "date": 1797352618,
+      "date_utc": "2026-12-15T16:36:58.000Z",
+      "edit_date_utc": "2026-12-15T16:37:11.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37008,
+      "reply_to_top_id": null,
+      "text": "Lol that is just a gimmick that the website has audio cues on clicking and actions (and confetti)"
+    },
+    {
+      "id": 37012,
+      "date": 1797352668,
+      "date_utc": "2026-12-15T16:37:48.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Oh didn’t see your arrow in the first image."
+    },
+    {
+      "id": 37023,
+      "date": 1797370841,
+      "date_utc": "2026-12-15T21:40:41.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37019,
+      "reply_to_top_id": null,
+      "text": "Have you checked out the swap gui?"
+    },
+    {
+      "id": 37024,
+      "date": 1797370865,
+      "date_utc": "2026-12-15T21:41:05.000Z",
+      "edit_date_utc": "2026-12-16T01:06:40.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37022,
+      "reply_to_top_id": null,
+      "text": "Currently manual claim"
+    },
+    {
+      "id": 37025,
+      "date": 1797370913,
+      "date_utc": "2026-12-15T21:41:53.000Z",
+      "edit_date_utc": "2026-12-16T22:47:04.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37017,
+      "reply_to_top_id": null,
+      "text": "Only ai audited by multiple models"
+    },
+    {
+      "id": 37033,
+      "date": 1797389274,
+      "date_utc": "2026-12-16T02:47:54.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37032,
+      "reply_to_top_id": null,
+      "text": "Yes, integrating Estima into Skip:Go is something I would like to pursue.\n\nI haven't reached out to the Skip team yet, as my current priority is to complete the remaining grant deliverables, including documentation and testing reports.\n\nThere are also some outstanding contractual payments from the Phoenix Foundation for previous development work on the USDC migration tool. Before committing further development resources, I would like to ensure that the existing financial commitments to ERIS are settled and that the Estima milestones are paid as agreed."
+    },
+    {
+      "id": 37034,
+      "date": 1797393704,
+      "date_utc": "2026-12-16T04:01:44.000Z",
+      "edit_date_utc": "2026-12-16T04:11:54.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 36963,
+      "reply_to_top_id": 36867,
+      "text": "Important: TLA Shutdown Notice\n\nWith Terra Governance Proposal #4866 seeking to introduce unauthorized and unverified code changes to TLA contracts, ERIS will no longer be able to safely operate or maintain TLA.\n\nDespite being presented as a repair, the proposed changes risk breaking existing contract functionality and potentially rendering user funds inaccessible.\n\nWe strongly urge all users to withdraw their assets as soon as possible.\n\nLP rewards have been paused to discourage further deposits and encourage withdrawals in light of these risks.\n\nThe TLA frontend will remain available for one month to facilitate withdrawals, after which it will be taken offline. Direct on-chain withdrawals should remain possible, provided the proposed changes do not compromise withdrawal functionality.\n\nGovernance proposal:\nhttps://chainsco.pe/terra2/governance/proposal/4866"
+    },
+    {
+      "id": 37035,
+      "date": 1797393708,
+      "date_utc": "2026-12-16T04:01:48.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37034,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 37038,
+      "date": 1797407316,
+      "date_utc": "2026-12-16T07:48:36.000Z",
+      "edit_date_utc": "2026-12-16T08:36:27.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37037,
+      "reply_to_top_id": 36867,
+      "text": "It is still active"
+    },
+    {
+      "id": 37041,
+      "date": 1797412743,
+      "date_utc": "2026-12-16T09:19:03.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37039,
+      "reply_to_top_id": null,
+      "text": "You should be able to make it"
+    },
+    {
+      "id": 37042,
+      "date": 1797412774,
+      "date_utc": "2026-12-16T09:19:34.000Z",
+      "edit_date_utc": "2026-12-16T09:20:25.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "We might need to list Astro though"
+    },
+    {
+      "id": 37043,
+      "date": 1797412864,
+      "date_utc": "2026-12-16T09:21:04.000Z",
+      "edit_date_utc": "2026-12-16T15:45:45.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Is this astro?\nfactory/terra1k9j8rcyk87v5jvfla2m9wp200azegjz0eshl7n2pwv852a7ssceqsnn7pq/astro"
+    },
+    {
+      "id": 37047,
+      "date": 1797438647,
+      "date_utc": "2026-12-16T16:30:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Is Astro-> yastro convertion without a lockup? Then you are right that it might make sense to use in the lp instead and just make the router smart enough so that it can route through the convertion."
+    },
+    {
+      "id": 37050,
+      "date": 1797439254,
+      "date_utc": "2026-12-16T16:40:54.000Z",
+      "edit_date_utc": "2026-12-16T18:22:49.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Oh ok then better to have Luna-Astro and lst pool Astro-yastro"
+    },
+    {
+      "id": 37051,
+      "date": 1797439317,
+      "date_utc": "2026-12-16T16:41:57.000Z",
+      "edit_date_utc": "2026-12-16T18:06:36.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Estima lst pools are extremely efficient and lps provide liquidity in comparison to the redemption rate"
+    },
+    {
+      "id": 37065,
+      "date": 1797463143,
+      "date_utc": "2026-12-16T23:19:03.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37063,
+      "reply_to_top_id": 37017,
+      "text": "What are you even doing here, you haven’t contributed anything of value in years.\n\nYour generalization just shows your lack of understanding what my messages about ai are even about."
+    },
+    {
+      "id": 37066,
+      "date": 1797463178,
+      "date_utc": "2026-12-16T23:19:38.000Z",
+      "edit_date_utc": "2026-12-17T00:08:31.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37053,
+      "reply_to_top_id": 36867,
+      "text": "Just go to the inactive list, you can withdraw one by one"
+    },
+    {
+      "id": 37068,
+      "date": 1797477984,
+      "date_utc": "2026-12-17T03:26:24.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Filter Inactive and order descending on your deposit.",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 37075,
+      "date": 1797512349,
+      "date_utc": "2026-12-17T12:59:09.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Can you refresh? There were some refactoring in that part to try to get walletconnect working"
+    },
+    {
+      "id": 37077,
+      "date": 1797512720,
+      "date_utc": "2026-12-17T13:05:20.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "🤔"
+    },
+    {
+      "id": 37078,
+      "date": 1797512742,
+      "date_utc": "2026-12-17T13:05:42.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Request rejected sometimes happens when the browser tab is old and the keplr connection timed out"
+    },
+    {
+      "id": 37081,
+      "date": 1797514440,
+      "date_utc": "2026-12-17T13:34:00.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Can’t you scroll down? 🤔"
+    },
+    {
+      "id": 37083,
+      "date": 1797514675,
+      "date_utc": "2026-12-17T13:37:55.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "@Usaf01 which is currently the main ampROAR-roar pool so we can sync prices to estima?"
+    },
+    {
+      "id": 37084,
+      "date": 1797514697,
+      "date_utc": "2026-12-17T13:38:17.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37082,
+      "reply_to_top_id": null,
+      "text": "You should be able to, just move the price to +1% or something"
+    },
+    {
+      "id": 37086,
+      "date": 1797514737,
+      "date_utc": "2026-12-17T13:38:57.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "But I think we will integrate liquid stake token routing to our router so swaps will get routed to the staking contracts if the price would be too high."
+    },
+    {
+      "id": 37087,
+      "date": 1797514769,
+      "date_utc": "2026-12-17T13:39:29.000Z",
+      "edit_date_utc": "2026-12-17T13:41:02.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37085,
+      "reply_to_top_id": 37081,
+      "text": "Ah I think I saw that already , think we have a ticket for that open, will be fixed shortly"
+    },
+    {
+      "id": 37089,
+      "date": 1797514916,
+      "date_utc": "2026-12-17T13:41:56.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37088,
+      "reply_to_top_id": null,
+      "text": "0/0 because the price currently is at redemption rate"
+    },
+    {
+      "id": 37090,
+      "date": 1797514956,
+      "date_utc": "2026-12-17T13:42:36.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Exit at peg means it will create a band from the current price up to the peg and trade in that range"
+    },
+    {
+      "id": 37092,
+      "date": 1797514990,
+      "date_utc": "2026-12-17T13:43:10.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "But that probably should be disabled if the price is already at peg"
+    },
+    {
+      "id": 37094,
+      "date": 1797515006,
+      "date_utc": "2026-12-17T13:43:26.000Z",
+      "edit_date_utc": "2026-12-17T13:43:53.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37091,
+      "reply_to_top_id": null,
+      "text": "Yes but this will never fill 😅"
+    },
+    {
+      "id": 37096,
+      "date": 1797515066,
+      "date_utc": "2026-12-17T13:44:26.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "The special about the lst pools is that the tick grid moves with the redemption rate, so when the exchange rate rises your +1% rises"
+    },
+    {
+      "id": 37097,
+      "date": 1797515098,
+      "date_utc": "2026-12-17T13:44:58.000Z",
+      "edit_date_utc": "2026-12-17T13:45:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "That is why estima is very nice for lst pools. When you define 0- -5% it means it will always trade in that range"
+    },
+    {
+      "id": 37098,
+      "date": 1797515107,
+      "date_utc": "2026-12-17T13:45:07.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Super efficient clmm"
+    },
+    {
+      "id": 37101,
+      "date": 1797515168,
+      "date_utc": "2026-12-17T13:46:08.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37099,
+      "reply_to_top_id": null,
+      "text": "Terra still has chain owned liquidity which provides enough liquidity for these tokens. If this is being withdrawn we will need to set it to 0 and start liquidating."
+    },
+    {
+      "id": 37102,
+      "date": 1797515197,
+      "date_utc": "2026-12-17T13:46:37.000Z",
+      "edit_date_utc": "2026-12-17T13:46:43.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37100,
+      "reply_to_top_id": 37097,
+      "text": "We should probably also create a lst pool for arbLuna"
+    },
+    {
+      "id": 37103,
+      "date": 1797515242,
+      "date_utc": "2026-12-17T13:47:22.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "The main problem right now is a bit of a cold start problem. Without TLA and without a token the ve33 mechanism can’t be used."
+    },
+    {
+      "id": 37108,
+      "date": 1797515321,
+      "date_utc": "2026-12-17T13:48:41.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I don’t think we listed ampLP other than stablecoins?"
+    },
+    {
+      "id": 37109,
+      "date": 1797515325,
+      "date_utc": "2026-12-17T13:48:45.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Or am I mistaken"
+    },
+    {
+      "id": 37110,
+      "date": 1797515338,
+      "date_utc": "2026-12-17T13:48:58.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Oh it isnt"
+    },
+    {
+      "id": 37113,
+      "date": 1797515362,
+      "date_utc": "2026-12-17T13:49:22.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "We will need to remove that. Because the apy is 0 and -2% take rate"
+    },
+    {
+      "id": 37115,
+      "date": 1797515392,
+      "date_utc": "2026-12-17T13:49:52.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I mean it can stay because it can be liquidated but probably without a take rate, or a lower one"
+    },
+    {
+      "id": 37119,
+      "date": 1797515447,
+      "date_utc": "2026-12-17T13:50:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37104,
+      "reply_to_top_id": null,
+      "text": "Yes but it just defines where the grid steps are for clmm and the corresponding fee group."
+    },
+    {
+      "id": 37120,
+      "date": 1797515476,
+      "date_utc": "2026-12-17T13:51:16.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37118,
+      "reply_to_top_id": null,
+      "text": "You are right, best to withdraw this, it could be broken by the passing terra governance prop"
+    },
+    {
+      "id": 37122,
+      "date": 1797515488,
+      "date_utc": "2026-12-17T13:51:28.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "😩"
+    },
+    {
+      "id": 37124,
+      "date": 1797515538,
+      "date_utc": "2026-12-17T13:52:18.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37121,
+      "reply_to_top_id": null,
+      "text": "Yes"
+    },
+    {
+      "id": 37125,
+      "date": 1797515544,
+      "date_utc": "2026-12-17T13:52:24.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "It’s a complete mess"
+    },
+    {
+      "id": 37129,
+      "date": 1797515594,
+      "date_utc": "2026-12-17T13:53:14.000Z",
+      "edit_date_utc": "2026-12-17T13:54:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "That was the intended goal by the validator proposing this idiocy"
+    },
+    {
+      "id": 37132,
+      "date": 1797515626,
+      "date_utc": "2026-12-17T13:53:46.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37127,
+      "reply_to_top_id": 37104,
+      "text": "These are also broken coins with eureka being closed"
+    },
+    {
+      "id": 37133,
+      "date": 1797515645,
+      "date_utc": "2026-12-17T13:54:05.000Z",
+      "edit_date_utc": "2026-12-17T13:54:14.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37131,
+      "reply_to_top_id": null,
+      "text": "Ampluna, Luna, usdc still possible for now"
+    },
+    {
+      "id": 37137,
+      "date": 1797515720,
+      "date_utc": "2026-12-17T13:55:20.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "What a full mess. Even from cosmos labs just closing everything down instantly without allowing withdrawals."
+    },
+    {
+      "id": 37140,
+      "date": 1797515972,
+      "date_utc": "2026-12-17T13:59:32.000Z",
+      "edit_date_utc": "2026-12-17T14:00:20.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "Yeah doesn’t matter we can think about which pool we make the verified and preferred pool"
+    },
+    {
+      "id": 37142,
+      "date": 1797516447,
+      "date_utc": "2026-12-17T14:07:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "I think many of the things we can do are complex to do with solidity. Problem is also that this can lead to issues with swapping and slippage."
+    },
+    {
+      "id": 37144,
+      "date": 1797516656,
+      "date_utc": "2026-12-17T14:10:56.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37143,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 37153,
+      "date": 1797698424,
+      "date_utc": "2026-12-19T16:40:24.000Z",
+      "edit_date_utc": "2026-12-19T16:40:43.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37148,
+      "reply_to_top_id": null,
+      "text": "Does it revert if the amount is higher than the staked balance? No, it unstakes what's there. If the amount is worth more shares than the DAO holds, the contract caps it at the DAO's full share balance and pays out what those shares are worth at execution. So the take rate lowering the balance during voting won't make the unstake message fail.\n\nCan you unstake the full position without giving an amount? There is no \"unstake all\" message and the amount is required, but any amount above the staked balance works as one. \n\nIs setting the amount about 0.5% low the right approach? No, do the opposite. A lower amount can leave a small remainder staked, which would need another proposal to withdraw. Use the exact current balance."
+    },
+    {
+      "id": 37156,
+      "date": 1797831503,
+      "date_utc": "2026-12-21T05:38:23.000Z",
+      "edit_date_utc": "2026-12-21T05:50:07.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "If someone is interested how Estima handled the LUNA rally, here is some insightful article!\n\nhttps://medium.com/@eris_protocol/estima-small-pools-busy-day-the-first-luna-rally-75a9a8aa33cf",
+      "media": {
+        "type": "messageMediaWebPage"
+      }
+    },
+    {
+      "id": 37157,
+      "date": 1797831507,
+      "date_utc": "2026-12-21T05:38:27.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37156,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 37163,
+      "date": 1797840373,
+      "date_utc": "2026-12-21T08:06:13.000Z",
+      "edit_date_utc": "2026-12-21T08:07:06.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37160,
+      "reply_to_top_id": null,
+      "text": "good idea, but will take some work."
+    },
+    {
+      "id": 37167,
+      "date": 1797909867,
+      "date_utc": "2026-12-22T03:24:27.000Z",
+      "edit_date_utc": "2026-12-22T06:29:05.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": "No, I am thinking of converting this group into threads and just have an estima channel."
+    },
+    {
+      "id": 37170,
+      "date": 1797921021,
+      "date_utc": "2026-12-22T06:30:21.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 37171,
+      "date": 1797921021,
+      "date_utc": "2026-12-22T06:30:21.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "Estima Channel"
+    },
+    {
+      "id": 37176,
+      "date": 1797921095,
+      "date_utc": "2026-12-22T06:31:35.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "So we have a couple of options that I have thought about."
+    },
+    {
+      "id": 37178,
+      "date": 1797921155,
+      "date_utc": "2026-12-22T06:32:35.000Z",
+      "edit_date_utc": "2026-12-22T07:44:30.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "1. Go to governance to ask for activation, for fee capture to LUNA\n2. Launch own coin with proper ve3,3 mechanism, and just use same token allocation as aerodrome.\n3. Maybe consider a merger with another complementary DEX and join forces.\n\nJust some random thoughts I had."
+    },
+    {
+      "id": 37179,
+      "date": 1797921204,
+      "date_utc": "2026-12-22T06:33:24.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37177,
+      "reply_to_top_id": 37170,
+      "text": "no, anything can be reverted with some work required."
+    },
+    {
+      "id": 37180,
+      "date": 1797924238,
+      "date_utc": "2026-12-22T07:23:58.000Z",
+      "edit_date_utc": "2026-12-22T07:24:04.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "https://medium.com/@eris_protocol/estima-small-pools-busy-day-the-first-luna-rally-75a9a8aa33cf",
+      "media": {
+        "type": "messageMediaPhoto"
+      }
+    },
+    {
+      "id": 37188,
+      "date": 1797925326,
+      "date_utc": "2026-12-22T07:42:06.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "I think estima would be perfectly set to drive value to Luna, so this is honestly my preferred way as initially planned by the grant."
+    },
+    {
+      "id": 37189,
+      "date": 1797925360,
+      "date_utc": "2026-12-22T07:42:40.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "Luna doesn’t have any revenue at the moment."
+    },
+    {
+      "id": 37191,
+      "date": 1797925524,
+      "date_utc": "2026-12-22T07:45:24.000Z",
+      "edit_date_utc": "2026-12-22T08:04:17.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37190,
+      "reply_to_top_id": 37170,
+      "text": "Yeah but it is also the subset of Eris hater validators."
+    },
+    {
+      "id": 37192,
+      "date": 1797925547,
+      "date_utc": "2026-12-22T07:45:47.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "So as soon as Pfc will propose paying himself or cosmos labs money for whatever, it will pass 😂"
+    },
+    {
+      "id": 37193,
+      "date": 1797925554,
+      "date_utc": "2026-12-22T07:45:54.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "They are just hypocrites"
+    },
+    {
+      "id": 37194,
+      "date": 1797925596,
+      "date_utc": "2026-12-22T07:46:36.000Z",
+      "edit_date_utc": "2026-12-22T07:46:43.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "See how he is pushing the audit narrative, while literally most hacked protocols in cosmos was audited"
+    },
+    {
+      "id": 37200,
+      "date": 1797932425,
+      "date_utc": "2026-12-22T09:40:25.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "It would be a ve3.3 mechanism like TLA"
+    },
+    {
+      "id": 37201,
+      "date": 1797932431,
+      "date_utc": "2026-12-22T09:40:31.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "Same contracts support this mechanism"
+    },
+    {
+      "id": 37204,
+      "date": 1797935329,
+      "date_utc": "2026-12-22T10:28:49.000Z",
+      "edit_date_utc": "2026-12-22T10:28:57.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37202,
+      "reply_to_top_id": 37170,
+      "text": "It hasn’t launched, and it is more a question of strategy, as soon as a token is launched it will never be changed again, so terra would have lost their potential revenue."
+    },
+    {
+      "id": 37208,
+      "date": 1797936176,
+      "date_utc": "2026-12-22T10:42:56.000Z",
+      "edit_date_utc": null,
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "Yes, and that was the intention, but ve33 requires incentives, so token flow, and without TLA this isn’t there."
+    },
+    {
+      "id": 37209,
+      "date": 1797936246,
+      "date_utc": "2026-12-22T10:44:06.000Z",
+      "edit_date_utc": "2026-12-22T10:44:16.000Z",
+      "from_id": 1571816874,
+      "reply_to_msg_id": 37170,
+      "reply_to_top_id": null,
+      "text": "Also Vini & Rose currently withhold the mainnet launch milestone payment even though it is fully fulfilled. (Vote hasn’t ended yet though)"
+    }
+  ]
+}

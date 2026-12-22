@@ -1,0 +1,81 @@
+{
+  "captured_utc": "2026-12-22T10:47:45.214Z",
+  "source": "telegram_public_supergroup",
+  "group": {
+    "key": "creda_finance",
+    "title": "Creda Finance",
+    "channel_id": 3450244507,
+    "username": "creda_finance"
+  },
+  "actor": {
+    "key": "MB_Aejir",
+    "user_id": 554547296,
+    "username": "MBaejir",
+    "display_name": "mb aejir"
+  },
+  "previous_cutoff_id": 0,
+  "total_reported_all_time": 6,
+  "captured_count": 6,
+  "messages": [
+    {
+      "id": 156,
+      "date": 1765785592,
+      "date_utc": "2025-12-15T07:59:52.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": null,
+      "reply_to_top_id": null,
+      "text": ""
+    },
+    {
+      "id": 274,
+      "date": 1765801133,
+      "date_utc": "2025-12-15T12:18:53.000Z",
+      "edit_date_utc": null,
+      "from_id": 554547296,
+      "reply_to_msg_id": 268,
+      "reply_to_top_id": null,
+      "text": "Hey I think there is a Feedback channel for these kinds of suggestions ser🙏"
+    },
+    {
+      "id": 455,
+      "date": 1765869941,
+      "date_utc": "2025-12-16T07:25:41.000Z",
+      "edit_date_utc": "2025-12-16T07:29:05.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 217,
+      "reply_to_top_id": null,
+      "text": "Good discussion @trln007 @lifeisrealtime 👍"
+    },
+    {
+      "id": 466,
+      "date": 1765874026,
+      "date_utc": "2025-12-16T08:33:46.000Z",
+      "edit_date_utc": "2025-12-16T08:36:34.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 217,
+      "reply_to_top_id": null,
+      "text": "Would be surpised if those impacted are not significantly made whole, but its the reputational damage that is frustrating for Mars 🥲"
+    },
+    {
+      "id": 533,
+      "date": 1765891544,
+      "date_utc": "2025-12-16T13:25:44.000Z",
+      "edit_date_utc": "2025-12-16T14:25:09.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 217,
+      "reply_to_top_id": null,
+      "text": "Agree with this. Of course all feedback and suggestions on ways UX could be enhanced down the road appreciated too."
+    },
+    {
+      "id": 665,
+      "date": 1766011483,
+      "date_utc": "2025-12-17T22:44:43.000Z",
+      "edit_date_utc": "2025-12-17T22:48:50.000Z",
+      "from_id": 554547296,
+      "reply_to_msg_id": 635,
+      "reply_to_top_id": 217,
+      "text": "Madman in the house! 🫡💪🤝"
+    }
+  ]
+}
